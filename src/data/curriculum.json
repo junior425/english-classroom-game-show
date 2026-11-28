@@ -32354,6 +32354,909 @@
               "pictures": [],
               "listening": [],
               "speaking": []
+            },
+            {
+              "id": "L2U8T3",
+              "name": "8C - Grammar: Simple Past: Regular Verbs & Past Time Expressions",
+              "steal": [
+                {
+                  "prompt": "We use the simple past to talk about ___ actions and situations in the past.",
+                  "options": [
+                    "completed",
+                    "future",
+                    "continuing",
+                    "habitual present"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "With regular verbs, we add ___ to the base form of the verb.",
+                  "options": [
+                    "-ing",
+                    "-ed",
+                    "-er",
+                    "-s"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "work → ___",
+                  "options": [
+                    "worket",
+                    "workd",
+                    "workied",
+                    "worked"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "dance → ___ (verb ends in -e)",
+                  "options": [
+                    "danced",
+                    "dancied",
+                    "dansed",
+                    "danceed"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "study → ___ (consonant + y)",
+                  "options": [
+                    "studyed",
+                    "studyd",
+                    "studed",
+                    "studied"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "play → ___ (vowel + y)",
+                  "options": [
+                    "played",
+                    "pleyed",
+                    "plaied",
+                    "playd"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "stop → ___ (consonant + vowel + consonant)",
+                  "options": [
+                    "stoped",
+                    "stopt",
+                    "stopped",
+                    "stopied"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "plan → ___",
+                  "options": [
+                    "planed",
+                    "plant",
+                    "plannied",
+                    "planned"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We make the negative form of regular verbs with ___ + base form.",
+                  "options": [
+                    "wasn't",
+                    "didn't",
+                    "don't",
+                    "doesn't"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "I ___ the movie last night.",
+                  "options": [
+                    "not enjoyed",
+                    "didn't enjoy",
+                    "didn't enjoyed",
+                    "don't enjoyed"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "In his last job, Tony ___ at a bank.",
+                  "options": [
+                    "working",
+                    "worked",
+                    "works",
+                    "work"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "We ___ to the news on the radio.",
+                  "options": [
+                    "listened",
+                    "listen",
+                    "listens",
+                    "listening"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "She ___ in Berlin in a great apartment.",
+                  "options": [
+                    "living",
+                    "live",
+                    "lived",
+                    "lives"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Lena ___ to go out, but her friends were busy.",
+                  "options": [
+                    "want",
+                    "wants",
+                    "wanting",
+                    "wanted"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "They ___ tennis in the park yesterday.",
+                  "options": [
+                    "plays",
+                    "play",
+                    "played",
+                    "plaied"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "My parents ___ a movie online last night.",
+                  "options": [
+                    "watching",
+                    "watches",
+                    "watched",
+                    "watch"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I ___ reading my new book on the weekend.",
+                  "options": [
+                    "enjoyd",
+                    "enjoied",
+                    "enjoyed",
+                    "enjoy"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I ___ Spanish in Mexico a few years ago.",
+                  "options": [
+                    "studyed",
+                    "studied",
+                    "study",
+                    "studies"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Emma called me ___ morning.",
+                  "options": [
+                    "yesterday",
+                    "last",
+                    "ago",
+                    "in"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Cameron stayed with us ___ night.",
+                  "options": [
+                    "yesterday",
+                    "last",
+                    "ago",
+                    "in"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "We moved to Chicago eight years ___.",
+                  "options": [
+                    "last",
+                    "yesterday",
+                    "ago",
+                    "in"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "My dad opened a restaurant ___ the 1980s.",
+                  "options": [
+                    "at",
+                    "on",
+                    "in",
+                    "ago"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "___ 1969, a person walked on the moon for the first time.",
+                  "options": [
+                    "Ago",
+                    "On",
+                    "At",
+                    "In"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Look! We can say ___.",
+                  "options": [
+                    "\"yesterday evening\" or \"last evening\"",
+                    "only \"last evening\"",
+                    "only \"yesterday evening\"",
+                    "\"ago evening\""
+                  ],
+                  "answer": 0
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "My brother worked as a waiter in London for two years.",
+                  "correct": true
+                },
+                {
+                  "sentence": "In the past, children played with traditional toys.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I finished my exams last month.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I enjoyed the meal.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I didn't enjoy the movie last night.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We watched the movie together.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We didn't watch TV.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I played tennis yesterday morning.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I moved to Spain seven years ago.",
+                  "correct": true
+                },
+                {
+                  "sentence": "In the 1920s, clothes were very different from now.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Carmen finished college four months ago.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I visited China in 2013.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My brother wantted a bike for his birthday.",
+                  "correct": false,
+                  "fix": "My brother wanted a bike…",
+                  "explanation": "Just add -ed."
+                },
+                {
+                  "sentence": "She studyed Spanish in Mexico.",
+                  "correct": false,
+                  "fix": "She studied Spanish…",
+                  "explanation": "Consonant + y → -ied."
+                },
+                {
+                  "sentence": "The bus stoped at the station.",
+                  "correct": false,
+                  "fix": "The bus stopped…",
+                  "explanation": "Double the consonant."
+                },
+                {
+                  "sentence": "We danceed all night.",
+                  "correct": false,
+                  "fix": "We danced all night.",
+                  "explanation": "Ends in -e → add -d."
+                },
+                {
+                  "sentence": "Lucas didn't finished his homework last night.",
+                  "correct": false,
+                  "fix": "Lucas didn't finish his homework…",
+                  "explanation": "didn't + base form."
+                },
+                {
+                  "sentence": "My brother not wanted to go to the movies last night.",
+                  "correct": false,
+                  "fix": "My brother didn't want to go…",
+                  "explanation": "Use didn't."
+                },
+                {
+                  "sentence": "We moved to Chicago ago eight years.",
+                  "correct": false,
+                  "fix": "We moved to Chicago eight years ago.",
+                  "explanation": "ago goes after the time."
+                },
+                {
+                  "sentence": "Emma called me last morning.",
+                  "correct": false,
+                  "fix": "Emma called me yesterday morning.",
+                  "explanation": "yesterday + morning / afternoon."
+                },
+                {
+                  "sentence": "My family lived in Australia on the 1970s.",
+                  "correct": false,
+                  "fix": "…in the 1970s.",
+                  "explanation": "in + years / decades."
+                },
+                {
+                  "sentence": "I played tennis the last week.",
+                  "correct": false,
+                  "fix": "I played tennis last week.",
+                  "explanation": "No \"the\" before last."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "work → worked",
+                  "image": "/img/simple-past/rule-ed.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"work → worked\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Work → worked\" → A spelling rule for -ed."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"work → worked\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Work → worked\" → add -ed / -d."
+                    }
+                  ]
+                },
+                {
+                  "word": "dance → danced",
+                  "image": "/img/simple-past/rule-d.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"dance → danced\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Dance → danced\" → A spelling rule for -ed."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"dance → danced\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Dance → danced\" → add -ed / -d."
+                    }
+                  ]
+                },
+                {
+                  "word": "study → studied",
+                  "image": "/img/simple-past/rule-ied.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"study → studied\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Study → studied\" → A spelling rule for -ed."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"study → studied\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Study → studied\" → change y → -ied or double the consonant."
+                    }
+                  ]
+                },
+                {
+                  "word": "play → played",
+                  "image": "/img/simple-past/rule-yed.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"play → played\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Play → played\" → A spelling rule for -ed."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"play → played\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Play → played\" → add -ed / -d."
+                    }
+                  ]
+                },
+                {
+                  "word": "stop → stopped",
+                  "image": "/img/simple-past/rule-double.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"stop → stopped\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Stop → stopped\" → A spelling rule for -ed."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"stop → stopped\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Stop → stopped\" → change y → -ied or double the consonant."
+                    }
+                  ]
+                },
+                {
+                  "word": "I didn't enjoy the movie last night.",
+                  "image": "/img/simple-past/negative.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"I didn't enjoy the movie last night.\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"I didn't enjoy the movie last night.\" → The negative form."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"I didn't enjoy the movie last night.\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"I didn't enjoy the movie last night.\" → didn't + base form."
+                    }
+                  ]
+                },
+                {
+                  "word": "last night / last week / last year",
+                  "image": "/img/simple-past/last.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"last night / last week / last year\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Last night / last week / last year\" → A past time expression."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"last night / last week / last year\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Last night / last week / last year\" → last / yesterday / ago / in."
+                    }
+                  ]
+                },
+                {
+                  "word": "yesterday morning / afternoon / evening",
+                  "image": "/img/simple-past/yesterday.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"yesterday morning / afternoon / evening\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Yesterday morning / afternoon / evening\" → A past time expression."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"yesterday morning / afternoon / evening\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Yesterday morning / afternoon / evening\" → last / yesterday / ago / in."
+                    }
+                  ]
+                },
+                {
+                  "word": "two days ago / five years ago",
+                  "image": "/img/simple-past/ago.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"two days ago / five years ago\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Two days ago / five years ago\" → A past time expression."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"two days ago / five years ago\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Two days ago / five years ago\" → last / yesterday / ago / in."
+                    }
+                  ]
+                },
+                {
+                  "word": "in 1990 / in the 1930s / in the 18th century",
+                  "image": "/img/simple-past/in.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"in 1990 / in the 1930s / in the 18th century\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"In 1990 / in the 1930s / in the 18th century\" → A past time expression."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"in 1990 / in the 1930s / in the 18th century\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"In 1990 / in the 1930s / in the 18th century\" → last / yesterday / ago / in."
+                    }
+                  ]
+                },
+                {
+                  "word": "My brother worked as a waiter in London for two years.",
+                  "image": "/img/simple-past/waiter.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"My brother worked as a waiter in London for two years.\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"My brother worked as a waiter in London for two years.\" → An example sentence."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"My brother worked as a waiter in London for two years.\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"My brother worked as a waiter in London for two years.\" → add -ed / -d."
+                    }
+                  ]
+                },
+                {
+                  "word": "My brother wanted a bike for his birthday.",
+                  "image": "/img/simple-past/bike.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What does \"My brother wanted a bike for his birthday.\" show?",
+                      "options": [
+                        "A spelling rule for -ed",
+                        "The negative form",
+                        "A past time expression",
+                        "An example sentence"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"My brother wanted a bike for his birthday.\" → An example sentence."
+                    },
+                    {
+                      "prompt": "Which rule or pattern is \"My brother wanted a bike for his birthday.\"?",
+                      "options": [
+                        "add -ed / -d",
+                        "change y → -ied or double the consonant",
+                        "didn't + base form",
+                        "last / yesterday / ago / in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"My brother wanted a bike for his birthday.\" → add -ed / -d."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "My brother worked as a waiter in London for two years.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I didn’t enjoy the movie last night.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I moved to Spain seven years ago.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Carmen finished college four months ago.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "In his last job, Tony worked at a bank.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Where did Tony work?",
+                  "options": [
+                    "At a restaurant",
+                    "At a hospital",
+                    "At a bank",
+                    "At a school"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Lena wanted to go out, but her friends were busy.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Did Lena go out?",
+                  "options": [
+                    "Yes, alone",
+                    "Probably not – her friends were busy",
+                    "Yes, with her friends",
+                    "We don’t know"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "They played tennis in the park yesterday.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "When did they play tennis?",
+                  "options": [
+                    "Last week",
+                    "Yesterday",
+                    "In 1990",
+                    "Two days ago"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "My dad opened a restaurant in the 1980s.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When did he open the restaurant?",
+                  "options": [
+                    "Eight years ago",
+                    "Last year",
+                    "In the 1980s",
+                    "In the 1990s"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "In 1969, a person walked on the moon for the first time.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Which year did you hear?",
+                  "options": [
+                    "1996",
+                    "1969",
+                    "1979",
+                    "1960"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "We moved to Chicago eight years ago.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Which time expression did you hear?",
+                  "options": [
+                    "last year",
+                    "eight years ago",
+                    "yesterday",
+                    "in 2008"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Sam and Ellie celebrated Sam’s birthday at a restaurant two days ago.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Where did they celebrate?",
+                  "options": [
+                    "At school",
+                    "In the park",
+                    "At a restaurant",
+                    "At home"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Lucas didn’t finish his homework last night.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Is the sentence affirmative or negative?",
+                  "options": [
+                    "A question",
+                    "Affirmative",
+                    "Future",
+                    "Negative"
+                  ],
+                  "answer": 3
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Yesterday",
+                  "situation": "Tell your partner five things you did yesterday using regular verbs.",
+                  "mandatory": [
+                    "yesterday",
+                    "played",
+                    "watched"
+                  ],
+                  "taboo": [
+                    "today",
+                    "tomorrow"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Last Weekend",
+                  "situation": "Describe your last weekend. Use last and ago.",
+                  "mandatory": [
+                    "last weekend",
+                    "ago",
+                    "enjoyed"
+                  ],
+                  "taboo": [
+                    "today",
+                    "now"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "My First Job",
+                  "situation": "Talk about a job you (or someone you know) had in the past.",
+                  "mandatory": [
+                    "worked",
+                    "started",
+                    "finished"
+                  ],
+                  "taboo": [
+                    "now",
+                    "present"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "When I Was a Child",
+                  "situation": "Talk about things you did as a child. Use in + year or ago.",
+                  "mandatory": [
+                    "in",
+                    "ago",
+                    "played"
+                  ],
+                  "taboo": [
+                    "now"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Didn't Do It",
+                  "situation": "Say five things you didn’t do last week and why.",
+                  "mandatory": [
+                    "didn't",
+                    "last week",
+                    "wanted"
+                  ],
+                  "taboo": [
+                    "not"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Famous Dates",
+                  "situation": "Talk about three famous events in history using in + year.",
+                  "mandatory": [
+                    "in",
+                    "walked",
+                    "started"
+                  ],
+                  "taboo": [
+                    "today"
+                  ],
+                  "seconds": 60
+                }
+              ]
             }
           ]
         },
