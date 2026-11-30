@@ -10,6 +10,7 @@ import intermediate1 from './content/intermediate1.mjs'
 import intermediate2 from './content/intermediate2.mjs'
 import advanced1 from './content/advanced1.mjs'
 import advanced2 from './content/advanced2.mjs'
+import letsTalkUnit1Extras from './content/lets-talk-unit1-extras.mjs'
 import basic1Unit1Extras from './content/basic1-unit1-extras.mjs'
 import basic1Unit2cExtras from './content/basic1-unit2c-extras.mjs'
 import basic1Unit2Extras from './content/basic1-unit2-extras.mjs'
@@ -67,6 +68,7 @@ const EXTRAS = {
   'Basic 1': { 0: basic1Unit1Extras, 1: { ...basic1Unit2Extras, ...basic1Unit2cExtras }, 2: { ...basic1Unit3Extras, ...basic1Unit3aExtras }, 3: { ...basic1Unit4Extras, ...basic1Unit4cExtras }, 4: { ...basic1Unit5Extras, ...basic1Unit5cExtras }, 5: { ...basic1Unit6Extras, ...basic1Unit6cExtras }, 6: { ...basic1Unit7aExtras, ...basic1Unit7Extras, ...basic1Unit7cExtras }, 7: basic1Unit8Extras, 8: { ...basic1Unit9Extras, ...basic1Unit9cExtras }, 9: { ...basic1Unit10Extras, ...basic1Unit10cExtras } },
   'Basic 2': { 7: basic2Unit8cExtras, 10: basic2Unit11Extras },
   'Intermediate 1': { 7: intermediate1Unit8Extras, 5: { ...intermediate1Unit6Extras, ...intermediate1Unit6aExtras }, 6: { ...intermediate1Unit7Extras, ...intermediate1Unit7cExtras }, 8: { ...intermediate1Unit9Extras, ...intermediate1Unit9cdExtras }, 9: { ...intermediate1Unit10Extras, ...intermediate1Unit10cExtras }, 10: { ...intermediate1Unit11Extras, ...intermediate1Unit11cExtras }, 11: { ...intermediate1Unit12Extras, ...intermediate1Unit12cExtras } },
+  "Let's Talk": { 0: letsTalkUnit1Extras },
   'Advanced 1': { 2: advanced1Unit3Extras, 3: advanced1Unit4Extras, 4: { ...advanced1Unit5Extras, ...advanced1Unit5cExtras }, 5: { ...advanced1Unit6Extras, ...advanced1Unit6cExtras }, 6: { ...advanced1Unit7Extras, ...advanced1Unit7cExtras }, 7: advanced1Unit8Extras, 9: advanced1Unit10cExtras, 10: advanced1Unit11cExtras, 11: { ...advanced1Unit12aExtras, ...advanced1Unit12Extras, ...advanced1Unit12cExtras } },
 }
 
@@ -77,6 +79,7 @@ const LEVELS = [
   ['Intermediate 2', intermediate2],
   ['Advanced 1', advanced1],
   ['Advanced 2', advanced2],
+  ["Let's Talk", {}],
 ]
 
 // Deterministic shuffle (seeded by the prompt) so the correct answer is not always option A
@@ -193,7 +196,9 @@ for (const [lvl, topics] of Object.entries(listeningSpeaking)) {
 
 const levels = LEVELS.map(([name, content], li) => {
   const topicNames = Object.keys(content)
-  if (topicNames.length !== 24) throw new Error(`${name} has ${topicNames.length} topics, expected 24`)
+  // A level may be built from EXTRAS only (extras-only levels: no base topics, only the units that have content).
+  const extrasOnly = topicNames.length === 0
+  if (!extrasOnly && topicNames.length !== 24) throw new Error(`${name} has ${topicNames.length} topics, expected 24`)
   const toTopic = (id, topicName, data) => {
     validate(name, topicName, data)
     const extra = listeningSpeaking[name]?.[topicName] ?? {}
@@ -211,15 +216,17 @@ const levels = LEVELS.map(([name, content], li) => {
   return {
     id: `L${li + 1}`,
     name,
-    units: Array.from({ length: 12 }, (_, ui) => ({
-      id: `L${li + 1}U${ui + 1}`,
-      name: `Unit ${ui + 1}`,
-      topics: [
-        ...[0, 1].map((ti) => toTopic(`L${li + 1}U${ui + 1}T${ti + 1}`, topicNames[ui * 2 + ti], content[topicNames[ui * 2 + ti]])),
-        ...Object.entries(EXTRAS[name]?.[ui] ?? {}).map(([topicName, data], ei) =>
-          toTopic(`L${li + 1}U${ui + 1}T${ei + 3}`, topicName, data)),
-      ],
-    })),
+    units: Array.from({ length: 12 }, (_, ui) => ui)
+      .filter((ui) => !extrasOnly || EXTRAS[name]?.[ui])
+      .map((ui) => ({
+        id: `L${li + 1}U${ui + 1}`,
+        name: `Unit ${ui + 1}`,
+        topics: [
+          ...(extrasOnly ? [] : [0, 1].map((ti) => toTopic(`L${li + 1}U${ui + 1}T${ti + 1}`, topicNames[ui * 2 + ti], content[topicNames[ui * 2 + ti]]))),
+          ...Object.entries(EXTRAS[name]?.[ui] ?? {}).map(([topicName, data], ei) =>
+            toTopic(`L${li + 1}U${ui + 1}T${ei + (extrasOnly ? 1 : 3)}`, topicName, data)),
+        ],
+      })),
   }
 })
 

@@ -14,6 +14,56 @@ const comp = (text, voice, question, options, answer) => [text, voice, 'comprehe
 const role = (title, situation, mandatory, taboo = [], seconds = 60) => [title, situation, mandatory, taboo, seconds]
 
 export default {
+  "Let's Talk": {
+    '1A - Vocabulary: Attitudes and Emotions': {
+      listening: [
+        dict('During his speech the best man got carried away.'),
+        dict('She always manages to keep her cool.', 'en-GB'),
+        dict('I was over the moon with my test grades.'),
+        dict('My new boss comes across as really impatient.', 'en-GB'),
+        dict('My manager is very open-minded.'),
+        dict('He sounded a little sarcastic.', 'en-GB'),
+        comp('Ian had been feeling a little down all week, but he cheered up as soon as his girlfriend called.', 'en-US', 'How did Ian feel after the call?', ['Happier', 'Down', 'Jealous', 'Angry'], 0),
+        comp('Our neighbors bought a Porsche. My husband wants one too – honestly, he’s green with envy.', 'en-GB', 'How does the husband feel?', ['Very jealous', 'Over the moon', 'Down to earth', 'Thankful'], 0),
+        comp('Even when life gets tough, my mom looks on the bright side. She’s never negative.', 'en-US', 'What is the mom like?', ['Positive', 'Sarcastic', 'Impatient', 'Jealous'], 0),
+        comp('James throws himself into every project without thinking. He really needs to plan ahead more.', 'en-GB', 'What does James do?', ['Starts tasks quickly and enthusiastically', 'Plans everything carefully', 'Stays calm', 'Feels down'], 0),
+        comp('I was astonished that my teenage brother had cleaned his room without being asked to.', 'en-US', 'How did the speaker feel?', ['Very surprised', 'Disgusted', 'Thankful', 'Sarcastic'], 0),
+        comp('The instructors were very conscientious. They took notes, gave feedback and helped every student.', 'en-GB', 'What were the instructors like?', ['Hard-working and thorough', 'Sarcastic', 'Brave', 'Jealous'], 0),
+      ],
+      speaking: [
+        role('Mood Check', 'Describe how you felt this week using three idioms (over the moon, feel down, keep your cool…).', ['over the moon', 'feel down', 'keep my cool'], ['happy', 'sad'], 60),
+        role('Personality Portrait', 'Describe a friend or family member with three adjectives and examples.', ['down to earth', 'open-minded', 'comes across as'], ['nice'], 60),
+        role('Job Reference', 'You are a boss. Recommend an employee: say how they work and react under pressure.', ['conscientious', 'on the ball', 'keeps'], ['good'], 60),
+        role('Movie Review', 'Review a movie you saw: how it made you feel and what you thought of the characters.', ['astonished', 'disgusted', 'cheered me up'], ['like'], 45),
+        role('New Hobby', 'Tell your partner about a hobby you got into and how you threw yourself into it.', ['got into', 'threw myself into', 'got carried away'], ['hobby'], 60),
+        role('Agony Aunt', 'Your partner feels down and is green with envy. Give advice to look on the bright side.', ['bright side', 'cheer up', 'envy'], ['should'], 45),
+      ],
+    },
+    '1A - Grammar: The Present: Simple, Continuous and Perfect Aspects': {
+      listening: [
+        dict('It snows frequently in the winter here.'),
+        dict('I’m just walking out the door now.', 'en-GB'),
+        dict('I still haven’t received my exam results.'),
+        dict('She’s been studying, so she turned off her phone.', 'en-GB'),
+        dict('You’re always leaving the top off the toothpaste tube!'),
+        dict('How long have you belonged to this club?', 'en-GB'),
+        comp('He’s living with his parents at the moment, but he’ll get his own place soon.', 'en-US', 'Is the living situation permanent?', ['No, it’s temporary', 'Yes, permanent', 'He has moved out', 'He never lived there'], 0),
+        comp('I’ve been painting all morning. The living room is finished, but the kitchen isn’t.', 'en-GB', 'Is the painting finished?', ['Not completely', 'Yes, all of it', 'It hasn’t started', 'Only the kitchen'], 0),
+        comp('We’ve won the championship many times, and this year we’re playing better than ever.', 'en-US', 'How are they playing this year?', ['Better than ever', 'Worse', 'The same', 'They aren’t playing'], 0),
+        comp('I have three really great teachers this semester, but I’m having some doubts about the math course.', 'en-GB', 'What is the speaker having doubts about?', ['The math course', 'The teachers', 'The semester', 'A boyfriend'], 0),
+        comp('She’s moved away. She’s now living in San Francisco and she’s been working there for two months.', 'en-US', 'How long has she been working in San Francisco?', ['Two months', 'Two years', 'Fifteen years', 'A week'], 0),
+        comp('My younger brother annoys me most of the time. Right now he’s playing loud music again!', 'en-GB', 'What is the brother doing right now?', ['Playing loud music', 'Studying', 'Sleeping', 'Cleaning'], 0),
+      ],
+      speaking: [
+        role('Life Update', 'Give a friend a life update: a fact, something temporary, and something you’ve done recently.', ['usually', "I'm", "I've"], ['yesterday'], 60),
+        role('Annoying Habits', 'Complain about three annoying habits of a roommate or family member.', ['always', '-ing', 'drives me crazy'], ['hate'], 45),
+        role('How Long?', 'Interview your partner: how long they have lived, worked and studied where they are now.', ['How long have', 'for', 'since'], ['when'], 60),
+        role('Right Now vs Normally', 'Compare what you normally do on Sundays with what you’re doing this Sunday.', ['normally', 'this Sunday', "I'm"], ['will'], 45),
+        role('Still Not Done', 'Explain three things you’ve been doing lately that still aren’t finished.', ["I've been", 'still', "haven't"], ['finish'], 60),
+        role('Experiences', 'Share three experiences you’ve had in your life without saying when.', ["I've", 'many times', 'never'], ['ago'], 45),
+      ],
+    },
+  },
   'Basic 1': {
     '3A - Grammar: Simple Present (I, you, we, they)': {
       listening: [

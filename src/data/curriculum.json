@@ -104030,6 +104030,2133 @@
           ]
         }
       ]
+    },
+    {
+      "id": "L7",
+      "name": "Let's Talk",
+      "units": [
+        {
+          "id": "L7U1",
+          "name": "Unit 1",
+          "topics": [
+            {
+              "id": "L7U1T1",
+              "name": "1A - Vocabulary: Attitudes and Emotions",
+              "steal": [
+                {
+                  "prompt": "quickly and enthusiastically start a task = ___",
+                  "options": [
+                    "come across as",
+                    "get into (something)",
+                    "cheer up",
+                    "throw yourself into (something)"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "become (or make someone) happier when sad = ___",
+                  "options": [
+                    "get carried away",
+                    "cheer up",
+                    "keep your cool",
+                    "feel down"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "be depressed or unhappy = ___",
+                  "options": [
+                    "be over the moon",
+                    "be on the ball",
+                    "cheer up",
+                    "feel down"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "get excited or feel too much emotion = ___",
+                  "options": [
+                    "keep your cool",
+                    "come across as",
+                    "be down to earth",
+                    "get carried away"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "appear to have a certain characteristic = ___",
+                  "options": [
+                    "come across as",
+                    "throw yourself into",
+                    "get into",
+                    "look on the bright side"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "develop a new hobby or interest = ___",
+                  "options": [
+                    "feel down",
+                    "be green with envy",
+                    "get carried away",
+                    "get into (something)"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "feel extremely happy = ___",
+                  "options": [
+                    "feel down",
+                    "be over the moon",
+                    "be on the ball",
+                    "be down to earth"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "have a positive approach to life = ___",
+                  "options": [
+                    "keep your cool",
+                    "be green with envy",
+                    "look on the bright side",
+                    "come across as"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "be quick to respond to new ideas and information = ___",
+                  "options": [
+                    "be down to earth",
+                    "cheer up",
+                    "be on the ball",
+                    "be over the moon"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "stay calm in dangerous or emotional situations = ___",
+                  "options": [
+                    "keep your cool",
+                    "get carried away",
+                    "throw yourself into",
+                    "feel down"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "feel very jealous = ___",
+                  "options": [
+                    "be over the moon",
+                    "be on the ball",
+                    "be down to earth",
+                    "be green with envy"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "be practical, sensible, and friendly = ___",
+                  "options": [
+                    "be on the ball",
+                    "be down to earth",
+                    "get into",
+                    "come across as"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "During his speech the best man ___ and talked for over an hour.",
+                  "options": [
+                    "kept his cool",
+                    "got carried away",
+                    "felt down",
+                    "came across as"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "My neighbor's really nice, not at all like her husband, who's a little pretentious. She's very ___.",
+                  "options": [
+                    "down to earth",
+                    "over the moon",
+                    "green with envy",
+                    "on the ball"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Stock market traders have to ___ the whole time – quick to react to changes in the market.",
+                  "options": [
+                    "get carried away",
+                    "be over the moon",
+                    "feel down",
+                    "be on the ball"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Even when life gets really tough, my mom always ___. She's never negative.",
+                  "options": [
+                    "keeps her cool",
+                    "gets carried away",
+                    "looks on the bright side",
+                    "feels down"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "My new boss ___ being really impatient, but actually, she's not.",
+                  "options": [
+                    "comes across as",
+                    "cheers up",
+                    "gets into",
+                    "throws herself into"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "James tends to ___ a project without thinking. He needs to plan ahead more.",
+                  "options": [
+                    "throw himself into",
+                    "come across as",
+                    "get into",
+                    "cheer up"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "I've never seen her panic. She always manages to ___.",
+                  "options": [
+                    "feel down",
+                    "get carried away",
+                    "keep her cool",
+                    "be over the moon"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I was ___ with my test grades – I got all \"A\"s!",
+                  "options": [
+                    "green with envy",
+                    "down to earth",
+                    "on the ball",
+                    "over the moon"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Ian had been feeling a little down, but he ___ when his girlfriend called.",
+                  "options": [
+                    "cheered up",
+                    "came across as",
+                    "kept his cool",
+                    "got into"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Our next-door neighbors bought a Porsche. My husband wants one – he's ___.",
+                  "options": [
+                    "on the ball",
+                    "over the moon",
+                    "green with envy",
+                    "down to earth"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I slowly ___ playing the guitar after a friend taught me a few chords, and now I'm in a band!",
+                  "options": [
+                    "got into",
+                    "got carried away",
+                    "cheered up",
+                    "threw myself into"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "very surprised = ___",
+                  "options": [
+                    "disgusted",
+                    "sarcastic",
+                    "astonished",
+                    "thankful"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "pleased, grateful, and relieved = ___",
+                  "options": [
+                    "thankful",
+                    "courageous",
+                    "open-minded",
+                    "astonished"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "brave or unafraid = ___",
+                  "options": [
+                    "courageous",
+                    "thankful",
+                    "conscientious",
+                    "sarcastic"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "feeling strong unhappiness or disapproval = ___",
+                  "options": [
+                    "disgusted",
+                    "thankful",
+                    "astonished",
+                    "open-minded"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "willing to consider new ideas = ___",
+                  "options": [
+                    "courageous",
+                    "sarcastic",
+                    "conscientious",
+                    "open-minded"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "hard-working and thorough = ___",
+                  "options": [
+                    "conscientious",
+                    "disgusted",
+                    "astonished",
+                    "courageous"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "ironic, often when being critical = ___",
+                  "options": [
+                    "open-minded",
+                    "sarcastic",
+                    "thankful",
+                    "courageous"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "I was ___ that my teenage brother had cleaned his room without being asked to!",
+                  "options": [
+                    "disgusted",
+                    "sarcastic",
+                    "astonished",
+                    "conscientious"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "The instructors were very ___ during the course. They took notes, gave feedback, and helped all the students.",
+                  "options": [
+                    "conscientious",
+                    "sarcastic",
+                    "astonished",
+                    "disgusted"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Being ___ is about actively overcoming your fears.",
+                  "options": [
+                    "sarcastic",
+                    "thankful",
+                    "courageous",
+                    "open-minded"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "He said my haircut was \"amazing,\" but he sounded a little ___.",
+                  "options": [
+                    "astonished",
+                    "sarcastic",
+                    "courageous",
+                    "thankful"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "We're ___ the weather is getting better because we're going to the beach tomorrow.",
+                  "options": [
+                    "disgusted",
+                    "astonished",
+                    "thankful",
+                    "sarcastic"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "He was ___ to read about several robberies in his area in the news.",
+                  "options": [
+                    "thankful",
+                    "disgusted",
+                    "courageous",
+                    "open-minded"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "My manager is very ___ and listens to everyone’s opinion before she makes a decision.",
+                  "options": [
+                    "astonished",
+                    "disgusted",
+                    "open-minded",
+                    "sarcastic"
+                  ],
+                  "answer": 2
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "During his speech the best man got carried away and talked for over an hour.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My neighbor's really nice. She's very down to earth.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Stock market traders have to be on the ball the whole time.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Even when life gets really tough, my mom always looks on the bright side.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My new boss comes across as being really impatient, but actually, she's not.",
+                  "correct": true
+                },
+                {
+                  "sentence": "James tends to throw himself into a project without thinking.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I've never seen her panic. She always manages to keep her cool.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I was over the moon with my test grades.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Ian had been feeling a little down, but he cheered up when his girlfriend called.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My husband wants a Porsche – he's green with envy.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I slowly got into playing the guitar, and now I’m in a band!",
+                  "correct": true
+                },
+                {
+                  "sentence": "My manager is very open-minded and listens to everyone’s opinion.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The best man got carried out and talked for over an hour.",
+                  "correct": false,
+                  "fix": "The best man got carried away and talked for over an hour.",
+                  "explanation": "get carried away."
+                },
+                {
+                  "sentence": "She’s very down to the earth.",
+                  "correct": false,
+                  "fix": "She’s very down to earth.",
+                  "explanation": "down to earth (no the)."
+                },
+                {
+                  "sentence": "Traders have to be on the balls the whole time.",
+                  "correct": false,
+                  "fix": "Traders have to be on the ball the whole time.",
+                  "explanation": "on the ball."
+                },
+                {
+                  "sentence": "My mom always looks in the bright side.",
+                  "correct": false,
+                  "fix": "My mom always looks on the bright side.",
+                  "explanation": "look on the bright side."
+                },
+                {
+                  "sentence": "My new boss comes across like really impatient.",
+                  "correct": false,
+                  "fix": "My new boss comes across as really impatient.",
+                  "explanation": "come across as."
+                },
+                {
+                  "sentence": "She always manages to keep her cold.",
+                  "correct": false,
+                  "fix": "She always manages to keep her cool.",
+                  "explanation": "keep your cool."
+                },
+                {
+                  "sentence": "I was over the sun with my test grades.",
+                  "correct": false,
+                  "fix": "I was over the moon with my test grades.",
+                  "explanation": "over the moon."
+                },
+                {
+                  "sentence": "He’s green of envy.",
+                  "correct": false,
+                  "fix": "He’s green with envy.",
+                  "explanation": "green with envy."
+                },
+                {
+                  "sentence": "He said my haircut was amazing, but he sounded a little sarcasm.",
+                  "correct": false,
+                  "fix": "He sounded a little sarcastic.",
+                  "explanation": "adjective: sarcastic."
+                },
+                {
+                  "sentence": "I was astonishing that my brother had cleaned his room.",
+                  "correct": false,
+                  "fix": "I was astonished that my brother had cleaned his room.",
+                  "explanation": "astonished (how I felt)."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "throw yourself into (something)",
+                  "image": "/img/lets-talk-1a/throw-yourself-into.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"throw yourself into (something)\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Throw yourself into (something)\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"throw yourself into (something)\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Throw yourself into (something)\" → Phrasal verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "cheer up",
+                  "image": "/img/lets-talk-1a/cheer-up.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"cheer up\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Cheer up\" → Changing mood."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"cheer up\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Cheer up\" → Phrasal verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "feel down",
+                  "image": "/img/lets-talk-1a/feel-down.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"feel down\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Feel down\" → Negative."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"feel down\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Feel down\" → Phrasal verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "get carried away",
+                  "image": "/img/lets-talk-1a/get-carried-away.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"get carried away\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Get carried away\" → Changing mood."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"get carried away\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Get carried away\" → Phrasal verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "come across as",
+                  "image": "/img/lets-talk-1a/come-across-as.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"come across as\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Come across as\" → Neutral / depends."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"come across as\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Come across as\" → Phrasal verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "get into (something)",
+                  "image": "/img/lets-talk-1a/get-into.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"get into (something)\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Get into (something)\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"get into (something)\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Get into (something)\" → Phrasal verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "be over the moon",
+                  "image": "/img/lets-talk-1a/over-the-moon.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"be over the moon\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Be over the moon\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"be over the moon\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Be over the moon\" → Idiom with be."
+                    }
+                  ]
+                },
+                {
+                  "word": "look on the bright side",
+                  "image": "/img/lets-talk-1a/bright-side.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"look on the bright side\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Look on the bright side\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"look on the bright side\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Look on the bright side\" → Verb + preposition."
+                    }
+                  ]
+                },
+                {
+                  "word": "be on the ball",
+                  "image": "/img/lets-talk-1a/on-the-ball.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"be on the ball\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Be on the ball\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"be on the ball\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Be on the ball\" → Idiom with be."
+                    }
+                  ]
+                },
+                {
+                  "word": "keep your cool",
+                  "image": "/img/lets-talk-1a/keep-your-cool.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"keep your cool\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Keep your cool\" → Neutral / depends."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"keep your cool\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Keep your cool\" → Verb + preposition."
+                    }
+                  ]
+                },
+                {
+                  "word": "be green with envy",
+                  "image": "/img/lets-talk-1a/green-with-envy.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"be green with envy\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Be green with envy\" → Negative."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"be green with envy\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Be green with envy\" → Idiom with be."
+                    }
+                  ]
+                },
+                {
+                  "word": "be down to earth",
+                  "image": "/img/lets-talk-1a/down-to-earth.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"be down to earth\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Be down to earth\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"be down to earth\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Be down to earth\" → Idiom with be."
+                    }
+                  ]
+                },
+                {
+                  "word": "open-minded",
+                  "image": "/img/lets-talk-1a/open-minded.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"open-minded\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Open-minded\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"open-minded\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Open-minded\" → Adjective."
+                    }
+                  ]
+                },
+                {
+                  "word": "courageous",
+                  "image": "/img/lets-talk-1a/courageous.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"courageous\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Courageous\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"courageous\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Courageous\" → Adjective."
+                    }
+                  ]
+                },
+                {
+                  "word": "conscientious",
+                  "image": "/img/lets-talk-1a/conscientious.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"conscientious\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Conscientious\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"conscientious\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Conscientious\" → Adjective."
+                    }
+                  ]
+                },
+                {
+                  "word": "sarcastic",
+                  "image": "/img/lets-talk-1a/sarcastic.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"sarcastic\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Sarcastic\" → Negative."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"sarcastic\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Sarcastic\" → Adjective."
+                    }
+                  ]
+                },
+                {
+                  "word": "astonished",
+                  "image": "/img/lets-talk-1a/astonished.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"astonished\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Astonished\" → Neutral / depends."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"astonished\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Astonished\" → Adjective."
+                    }
+                  ]
+                },
+                {
+                  "word": "thankful",
+                  "image": "/img/lets-talk-1a/thankful.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"thankful\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Thankful\" → Positive."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"thankful\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Thankful\" → Adjective."
+                    }
+                  ]
+                },
+                {
+                  "word": "disgusted",
+                  "image": "/img/lets-talk-1a/disgusted.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"disgusted\" a positive, negative or neutral feeling / attitude?",
+                      "options": [
+                        "Positive",
+                        "Negative",
+                        "Neutral / depends",
+                        "Changing mood"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Disgusted\" → Negative."
+                    },
+                    {
+                      "prompt": "What kind of expression is \"disgusted\"?",
+                      "options": [
+                        "Phrasal verb",
+                        "Idiom with be",
+                        "Adjective",
+                        "Verb + preposition"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Disgusted\" → Adjective."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "During his speech the best man got carried away.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "She always manages to keep her cool.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I was over the moon with my test grades.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "My new boss comes across as really impatient.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "My manager is very open-minded.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "He sounded a little sarcastic.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Ian had been feeling a little down all week, but he cheered up as soon as his girlfriend called.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "How did Ian feel after the call?",
+                  "options": [
+                    "Jealous",
+                    "Happier",
+                    "Down",
+                    "Angry"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Our neighbors bought a Porsche. My husband wants one too – honestly, he’s green with envy.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "How does the husband feel?",
+                  "options": [
+                    "Over the moon",
+                    "Down to earth",
+                    "Very jealous",
+                    "Thankful"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Even when life gets tough, my mom looks on the bright side. She’s never negative.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What is the mom like?",
+                  "options": [
+                    "Sarcastic",
+                    "Impatient",
+                    "Jealous",
+                    "Positive"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "James throws himself into every project without thinking. He really needs to plan ahead more.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What does James do?",
+                  "options": [
+                    "Plans everything carefully",
+                    "Stays calm",
+                    "Starts tasks quickly and enthusiastically",
+                    "Feels down"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "I was astonished that my teenage brother had cleaned his room without being asked to.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "How did the speaker feel?",
+                  "options": [
+                    "Thankful",
+                    "Disgusted",
+                    "Very surprised",
+                    "Sarcastic"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "The instructors were very conscientious. They took notes, gave feedback and helped every student.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What were the instructors like?",
+                  "options": [
+                    "Hard-working and thorough",
+                    "Sarcastic",
+                    "Jealous",
+                    "Brave"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Mood Check",
+                  "situation": "Describe how you felt this week using three idioms (over the moon, feel down, keep your cool…).",
+                  "mandatory": [
+                    "over the moon",
+                    "feel down",
+                    "keep my cool"
+                  ],
+                  "taboo": [
+                    "happy",
+                    "sad"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Personality Portrait",
+                  "situation": "Describe a friend or family member with three adjectives and examples.",
+                  "mandatory": [
+                    "down to earth",
+                    "open-minded",
+                    "comes across as"
+                  ],
+                  "taboo": [
+                    "nice"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Job Reference",
+                  "situation": "You are a boss. Recommend an employee: say how they work and react under pressure.",
+                  "mandatory": [
+                    "conscientious",
+                    "on the ball",
+                    "keeps"
+                  ],
+                  "taboo": [
+                    "good"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Movie Review",
+                  "situation": "Review a movie you saw: how it made you feel and what you thought of the characters.",
+                  "mandatory": [
+                    "astonished",
+                    "disgusted",
+                    "cheered me up"
+                  ],
+                  "taboo": [
+                    "like"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "New Hobby",
+                  "situation": "Tell your partner about a hobby you got into and how you threw yourself into it.",
+                  "mandatory": [
+                    "got into",
+                    "threw myself into",
+                    "got carried away"
+                  ],
+                  "taboo": [
+                    "hobby"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Agony Aunt",
+                  "situation": "Your partner feels down and is green with envy. Give advice to look on the bright side.",
+                  "mandatory": [
+                    "bright side",
+                    "cheer up",
+                    "envy"
+                  ],
+                  "taboo": [
+                    "should"
+                  ],
+                  "seconds": 45
+                }
+              ]
+            },
+            {
+              "id": "L7U1T2",
+              "name": "1A - Grammar: The Present: Simple, Continuous and Perfect Aspects",
+              "steal": [
+                {
+                  "prompt": "Aspect adds meaning to the verb form. The ___ aspect can add meaning about the duration of an action.",
+                  "options": [
+                    "passive",
+                    "continuous",
+                    "simple",
+                    "perfect"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "The ___ aspect can mean the action is completed, or has an effect on a later situation.",
+                  "options": [
+                    "continuous",
+                    "simple",
+                    "perfect",
+                    "future"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "The ___ aspect doesn’t usually add meaning, but can express facts.",
+                  "options": [
+                    "perfect",
+                    "continuous",
+                    "perfect continuous",
+                    "simple"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We use the simple present for habitual situations and facts, often with ___.",
+                  "options": [
+                    "frequency adverbs",
+                    "now and at the moment",
+                    "already and yet",
+                    "for and since"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "It ___ frequently in the winter here.",
+                  "options": [
+                    "is snowing",
+                    "has been snowing",
+                    "snows",
+                    "has snowed"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "My younger brother ___ me most of the time.",
+                  "options": [
+                    "annoys",
+                    "has annoyed",
+                    "has been annoying",
+                    "is annoying"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Good weather ___ us up.",
+                  "options": [
+                    "is cheering",
+                    "has been cheering",
+                    "cheers",
+                    "has cheered"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "We use the present continuous for actions in progress or ___.",
+                  "options": [
+                    "temporary situations",
+                    "past experiences",
+                    "finished actions",
+                    "permanent facts"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "I'm just ___ out the door now.",
+                  "options": [
+                    "walked",
+                    "walking",
+                    "walk",
+                    "been walking"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "He ___ with his parents, but he'll get his own place soon.",
+                  "options": [
+                    "'s living",
+                    "has lived",
+                    "lived",
+                    "lives"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "I'm just ___ dinner in the oven.",
+                  "options": [
+                    "have put",
+                    "putting",
+                    "been putting",
+                    "put"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "The present continuous can also talk about things that happen frequently, especially ___.",
+                  "options": [
+                    "future plans",
+                    "finished events",
+                    "facts",
+                    "annoying habits"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You're always ___ the top off the toothpaste tube!",
+                  "options": [
+                    "leaving",
+                    "leave",
+                    "been leaving",
+                    "left"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Some verbs (think, have, see, feel) are ___ and are not usually continuous.",
+                  "options": [
+                    "modal verbs",
+                    "phrasal verbs",
+                    "action verbs",
+                    "state verbs"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "I ___ three really great teachers this semester. (state of having)",
+                  "options": [
+                    "have had",
+                    "am having",
+                    "have been having",
+                    "have"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "I'm ___ some doubts about my new boyfriend. (an action)",
+                  "options": [
+                    "having",
+                    "had",
+                    "been having",
+                    "have"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "We use the present perfect for past experiences or actions ___.",
+                  "options": [
+                    "with a specific time",
+                    "in the future",
+                    "in progress now",
+                    "without specifying when they happened"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We ___ the championship many times.",
+                  "options": [
+                    "won yesterday",
+                    "'ve won",
+                    "win",
+                    "are winning"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "I ___ that novel.",
+                  "options": [
+                    "'ve been reading",
+                    "read last week",
+                    "'ve read",
+                    "am reading"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I still ___ my exam results.",
+                  "options": [
+                    "don't receive",
+                    "am not receiving",
+                    "haven't received",
+                    "didn't receive"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "How long ___ you ___ to this club? — I’ve been a member for 15 years.",
+                  "options": [
+                    "are / belonging",
+                    "did / belong",
+                    "do / belong",
+                    "have / belonged"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "She ___ away. She's now living in San Francisco.",
+                  "options": [
+                    "moves",
+                    "'s been moving",
+                    "'s moving",
+                    "'s moved"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We use the present perfect continuous for longer, repeated actions still happening or ___.",
+                  "options": [
+                    "finished long ago",
+                    "habits and facts",
+                    "recently finished with an effect on the present",
+                    "future plans"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I ___ all morning. (I'm still painting, or I've recently finished.)",
+                  "options": [
+                    "painted",
+                    "paint",
+                    "am painting",
+                    "'ve been painting"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "She ___, so she turned off her phone.",
+                  "options": [
+                    "is studying",
+                    "'s been studying",
+                    "studied",
+                    "studies"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which sentence is about an annoying habit?",
+                  "options": [
+                    "You lost your keys.",
+                    "You're always losing your keys!",
+                    "You lose your keys.",
+                    "You've lost your keys."
+                  ],
+                  "answer": 1
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "It snows frequently in the winter here.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My younger brother annoys me most of the time.",
+                  "correct": true
+                },
+                {
+                  "sentence": "He's living with his parents, but he'll get his own place soon.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I'm just putting dinner in the oven.",
+                  "correct": true
+                },
+                {
+                  "sentence": "You're always leaving the top off the toothpaste tube!",
+                  "correct": true
+                },
+                {
+                  "sentence": "I'm having some doubts about my new boyfriend.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I have three really great teachers this semester.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We've won the championship many times.",
+                  "correct": true
+                },
+                {
+                  "sentence": "How long have you belonged to this club?",
+                  "correct": true
+                },
+                {
+                  "sentence": "She's moved away. She's now living in San Francisco.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I've been painting all morning.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She's been studying, so she turned off her phone.",
+                  "correct": true
+                },
+                {
+                  "sentence": "It is snowing frequently in the winter here.",
+                  "correct": false,
+                  "fix": "It snows frequently in the winter here.",
+                  "explanation": "Habit → simple present."
+                },
+                {
+                  "sentence": "I'm just walk out the door now.",
+                  "correct": false,
+                  "fix": "I'm just walking out the door now.",
+                  "explanation": "In progress → continuous."
+                },
+                {
+                  "sentence": "I'm having three really great teachers this semester.",
+                  "correct": false,
+                  "fix": "I have three really great teachers this semester.",
+                  "explanation": "State verb → simple."
+                },
+                {
+                  "sentence": "You always leave the top off the toothpaste tube! (complaint)",
+                  "correct": false,
+                  "fix": "You're always leaving the top off the toothpaste tube!",
+                  "explanation": "Annoying habit → always + -ing."
+                },
+                {
+                  "sentence": "We won the championship many times.",
+                  "correct": false,
+                  "fix": "We've won the championship many times.",
+                  "explanation": "No time given → present perfect."
+                },
+                {
+                  "sentence": "I still didn't receive my exam results.",
+                  "correct": false,
+                  "fix": "I still haven't received my exam results.",
+                  "explanation": "still … haven’t → present perfect."
+                },
+                {
+                  "sentence": "How long do you belong to this club?",
+                  "correct": false,
+                  "fix": "How long have you belonged to this club?",
+                  "explanation": "How long → present perfect."
+                },
+                {
+                  "sentence": "I've painted all morning and I'm still not finished.",
+                  "correct": false,
+                  "fix": "I've been painting all morning and I'm still not finished.",
+                  "explanation": "Still happening → perfect continuous."
+                },
+                {
+                  "sentence": "She's moving away. She's now living in San Francisco.",
+                  "correct": false,
+                  "fix": "She's moved away. She's now living in San Francisco.",
+                  "explanation": "Completed change → present perfect."
+                },
+                {
+                  "sentence": "My brother is annoying me most of the time.",
+                  "correct": false,
+                  "fix": "My brother annoys me most of the time.",
+                  "explanation": "most of the time → simple present."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "It snows frequently in the winter here.",
+                  "image": "/img/lets-talk-1a/simple-present.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"It snows frequently in the winter here.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"It snows frequently in the winter here.\" → Simple present."
+                    },
+                    {
+                      "prompt": "What does \"It snows frequently in the winter here.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"It snows frequently in the winter here.\" → Habit or fact."
+                    }
+                  ]
+                },
+                {
+                  "word": "Good weather cheers us up.",
+                  "image": "/img/lets-talk-1a/simple-present.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"Good weather cheers us up.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Good weather cheers us up.\" → Simple present."
+                    },
+                    {
+                      "prompt": "What does \"Good weather cheers us up.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Good weather cheers us up.\" → Habit or fact."
+                    }
+                  ]
+                },
+                {
+                  "word": "I'm just walking out the door now.",
+                  "image": "/img/lets-talk-1a/present-continuous.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"I'm just walking out the door now.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"I'm just walking out the door now.\" → Present continuous."
+                    },
+                    {
+                      "prompt": "What does \"I'm just walking out the door now.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"I'm just walking out the door now.\" → In progress / temporary / annoying habit."
+                    }
+                  ]
+                },
+                {
+                  "word": "He's living with his parents, but he'll get his own place soon.",
+                  "image": "/img/lets-talk-1a/present-continuous.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"He's living with his parents, but he'll get his own place soon.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"He's living with his parents, but he'll get his own place soon.\" → Present continuous."
+                    },
+                    {
+                      "prompt": "What does \"He's living with his parents, but he'll get his own place soon.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"He's living with his parents, but he'll get his own place soon.\" → In progress / temporary / annoying habit."
+                    }
+                  ]
+                },
+                {
+                  "word": "You're always leaving the top off the toothpaste tube!",
+                  "image": "/img/lets-talk-1a/always-ing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"You're always leaving the top off the toothpaste tube!\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"You're always leaving the top off the toothpaste tube!\" → Present continuous."
+                    },
+                    {
+                      "prompt": "What does \"You're always leaving the top off the toothpaste tube!\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"You're always leaving the top off the toothpaste tube!\" → In progress / temporary / annoying habit."
+                    }
+                  ]
+                },
+                {
+                  "word": "I have three really great teachers this semester.",
+                  "image": "/img/lets-talk-1a/state-verb.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"I have three really great teachers this semester.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I have three really great teachers this semester.\" → Simple present."
+                    },
+                    {
+                      "prompt": "What does \"I have three really great teachers this semester.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I have three really great teachers this semester.\" → Habit or fact."
+                    }
+                  ]
+                },
+                {
+                  "word": "I still haven't received my exam results.",
+                  "image": "/img/lets-talk-1a/present-perfect.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"I still haven't received my exam results.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"I still haven't received my exam results.\" → Present perfect."
+                    },
+                    {
+                      "prompt": "What does \"I still haven't received my exam results.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"I still haven't received my exam results.\" → Past → now, time not specified."
+                    }
+                  ]
+                },
+                {
+                  "word": "We've won the championship many times.",
+                  "image": "/img/lets-talk-1a/present-perfect.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"We've won the championship many times.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"We've won the championship many times.\" → Present perfect."
+                    },
+                    {
+                      "prompt": "What does \"We've won the championship many times.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"We've won the championship many times.\" → Past → now, time not specified."
+                    }
+                  ]
+                },
+                {
+                  "word": "I've been a member for 15 years.",
+                  "image": "/img/lets-talk-1a/present-perfect.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"I've been a member for 15 years.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"I've been a member for 15 years.\" → Present perfect."
+                    },
+                    {
+                      "prompt": "What does \"I've been a member for 15 years.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"I've been a member for 15 years.\" → Past → now, time not specified."
+                    }
+                  ]
+                },
+                {
+                  "word": "She's been studying, so she turned off her phone.",
+                  "image": "/img/lets-talk-1a/present-perfect-continuous.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"She's been studying, so she turned off her phone.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"She's been studying, so she turned off her phone.\" → Present perfect continuous."
+                    },
+                    {
+                      "prompt": "What does \"She's been studying, so she turned off her phone.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"She's been studying, so she turned off her phone.\" → Long or repeated action, still happening or just finished."
+                    }
+                  ]
+                },
+                {
+                  "word": "I've been painting all morning.",
+                  "image": "/img/lets-talk-1a/present-perfect-continuous.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"I've been painting all morning.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"I've been painting all morning.\" → Present perfect continuous."
+                    },
+                    {
+                      "prompt": "What does \"I've been painting all morning.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"I've been painting all morning.\" → Long or repeated action, still happening or just finished."
+                    }
+                  ]
+                },
+                {
+                  "word": "I'm having some doubts about my new boyfriend.",
+                  "image": "/img/lets-talk-1a/present-continuous.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which present form is \"I'm having some doubts about my new boyfriend.\"?",
+                      "options": [
+                        "Simple present",
+                        "Present continuous",
+                        "Present perfect",
+                        "Present perfect continuous"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"I'm having some doubts about my new boyfriend.\" → Present continuous."
+                    },
+                    {
+                      "prompt": "What does \"I'm having some doubts about my new boyfriend.\" express?",
+                      "options": [
+                        "Habit or fact",
+                        "In progress / temporary / annoying habit",
+                        "Past → now, time not specified",
+                        "Long or repeated action, still happening or just finished"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"I'm having some doubts about my new boyfriend.\" → In progress / temporary / annoying habit."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "It snows frequently in the winter here.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I’m just walking out the door now.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I still haven’t received my exam results.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "She’s been studying, so she turned off her phone.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "You’re always leaving the top off the toothpaste tube!",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "How long have you belonged to this club?",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "He’s living with his parents at the moment, but he’ll get his own place soon.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Is the living situation permanent?",
+                  "options": [
+                    "Yes, permanent",
+                    "He never lived there",
+                    "He has moved out",
+                    "No, it’s temporary"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "I’ve been painting all morning. The living room is finished, but the kitchen isn’t.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Is the painting finished?",
+                  "options": [
+                    "Yes, all of it",
+                    "Only the kitchen",
+                    "Not completely",
+                    "It hasn’t started"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "We’ve won the championship many times, and this year we’re playing better than ever.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "How are they playing this year?",
+                  "options": [
+                    "Worse",
+                    "Better than ever",
+                    "They aren’t playing",
+                    "The same"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "I have three really great teachers this semester, but I’m having some doubts about the math course.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What is the speaker having doubts about?",
+                  "options": [
+                    "The math course",
+                    "The teachers",
+                    "A boyfriend",
+                    "The semester"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "She’s moved away. She’s now living in San Francisco and she’s been working there for two months.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "How long has she been working in San Francisco?",
+                  "options": [
+                    "Two years",
+                    "A week",
+                    "Two months",
+                    "Fifteen years"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "My younger brother annoys me most of the time. Right now he’s playing loud music again!",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What is the brother doing right now?",
+                  "options": [
+                    "Playing loud music",
+                    "Sleeping",
+                    "Cleaning",
+                    "Studying"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Life Update",
+                  "situation": "Give a friend a life update: a fact, something temporary, and something you’ve done recently.",
+                  "mandatory": [
+                    "usually",
+                    "I'm",
+                    "I've"
+                  ],
+                  "taboo": [
+                    "yesterday"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Annoying Habits",
+                  "situation": "Complain about three annoying habits of a roommate or family member.",
+                  "mandatory": [
+                    "always",
+                    "-ing",
+                    "drives me crazy"
+                  ],
+                  "taboo": [
+                    "hate"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "How Long?",
+                  "situation": "Interview your partner: how long they have lived, worked and studied where they are now.",
+                  "mandatory": [
+                    "How long have",
+                    "for",
+                    "since"
+                  ],
+                  "taboo": [
+                    "when"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Right Now vs Normally",
+                  "situation": "Compare what you normally do on Sundays with what you’re doing this Sunday.",
+                  "mandatory": [
+                    "normally",
+                    "this Sunday",
+                    "I'm"
+                  ],
+                  "taboo": [
+                    "will"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Still Not Done",
+                  "situation": "Explain three things you’ve been doing lately that still aren’t finished.",
+                  "mandatory": [
+                    "I've been",
+                    "still",
+                    "haven't"
+                  ],
+                  "taboo": [
+                    "finish"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Experiences",
+                  "situation": "Share three experiences you’ve had in your life without saying when.",
+                  "mandatory": [
+                    "I've",
+                    "many times",
+                    "never"
+                  ],
+                  "taboo": [
+                    "ago"
+                  ],
+                  "seconds": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
