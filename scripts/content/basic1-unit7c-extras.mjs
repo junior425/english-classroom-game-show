@@ -1,0 +1,90 @@
+// Extra topic for Basic 1 / Unit 7 taken from the coursebook page 7C Time expressions.
+// (7C Simple past: regular verbs is covered in basic1-unit7-extras.mjs.) Listening / speaking cards live in listening-speaking.mjs.
+const img = (name) => `/img/time-expressions/${name}.svg`
+
+const pictureSorts = {
+  word: {
+    prompt: 'Which word goes with "{word}"?',
+    options: ['last / ago / yesterday', 'at', 'on', 'in'],
+    explain: '"{Word}" → {value}.',
+  },
+  kind: {
+    prompt: 'What kind of time is "{word}"?',
+    options: ['Clock time', 'Day or date', 'Year or decade', 'Recent past (no at / on / in)'],
+    explain: '"{Word}" → {value}.',
+  },
+}
+
+const pictures = [
+  ['last night, last week, last year', img('last'), { word: 'last / ago / yesterday', kind: 'Recent past (no at / on / in)' }],
+  ['two days ago, four years ago', img('ago'), { word: 'last / ago / yesterday', kind: 'Recent past (no at / on / in)' }],
+  ['yesterday morning, yesterday evening', img('yesterday'), { word: 'last / ago / yesterday', kind: 'Recent past (no at / on / in)' }],
+  ['at 9:00, at 11:30, at midnight', img('at-times'), { word: 'at', kind: 'Clock time' }],
+  ['on Monday, on Tuesdays, on the weekend', img('on-days'), { word: 'on', kind: 'Day or date' }],
+  ['on January 1, on April 24, on December 11', img('on-dates'), { word: 'on', kind: 'Day or date' }],
+  ['in 1985, in 2001, in 2018', img('in-years'), { word: 'in', kind: 'Year or decade' }],
+  ['in the 1960s, in the 1990s, in the 2010s', img('in-decades'), { word: 'in', kind: 'Year or decade' }],
+  ['I studied English yesterday morning.', img('yesterday'), { word: 'last / ago / yesterday', kind: 'Recent past (no at / on / in)' }],
+  ['Samantha meets her friends at 6:30 after work.', img('at-times'), { word: 'at', kind: 'Clock time' }],
+  ['I lived in Madrid in the 1980s.', img('in-decades'), { word: 'in', kind: 'Year or decade' }],
+  ['My grandmother was a teacher 50 years ago.', img('ago'), { word: 'last / ago / yesterday', kind: 'Recent past (no at / on / in)' }],
+]
+
+export default {
+  '7C - Vocabulary: Time Expressions': {
+    pictureSorts,
+    pictures,
+    q: [
+      ['___ night, ___ week, ___ year', ['last', 'ago', 'yesterday', 'on'], 0],
+      ['two days ___, three weeks ___, four years ___', ['ago', 'last', 'in', 'at'], 0],
+      ['___ morning, ___ afternoon, ___ evening (the day before today)', ['yesterday', 'last', 'ago', 'on'], 0],
+      ['We use ___ with times: ___ 9:00, ___ 11:30, ___ midnight.', ['at', 'on', 'in', 'ago'], 0],
+      ['We use ___ with days: ___ Monday, ___ Tuesdays, ___ the weekend.', ['on', 'at', 'in', 'last'], 0],
+      ['We use ___ with dates: ___ January 1, ___ April 24.', ['on', 'in', 'at', 'ago'], 0],
+      ['We use ___ with years: ___ 1985, ___ 2001, ___ 2018.', ['in', 'on', 'at', 'last'], 0],
+      ['We use ___ with decades: ___ the 1960s, ___ the 1990s.', ['in', 'on', 'at', 'ago'], 0],
+      ['I studied English ___ morning. Then I watched TV.', ['yesterday', 'last', 'ago', 'at'], 0],
+      ['We enjoyed your party ___ night. It was great!', ['last', 'yesterday', 'ago', 'in'], 0],
+      ['Samantha meets her friends ___ 6:30 after work.', ['at', 'on', 'in', 'last'], 0],
+      ['I lived in Madrid ___ the 1980s. It was an interesting time.', ['in', 'on', 'at', 'ago'], 0],
+      ['My brother traveled to Europe ___ year.', ['last', 'yesterday', 'ago', 'in'], 0],
+      ['I started my new job ___ November 3.', ['on', 'in', 'at', 'last'], 0],
+      ['My grandmother was a teacher 50 years ___.', ['ago', 'last', 'yesterday', 'in'], 0],
+      ['I usually finish work early ___ Fridays.', ['on', 'in', 'at', 'last'], 0],
+      ['Which is correct?', ['last night', 'yesterday night', 'the last night', 'ago night'], 0],
+      ['Which is correct?', ['yesterday morning', 'last morning', 'ago morning', 'in yesterday'], 0],
+      ['Which is correct?', ['two days ago', 'ago two days', 'two days last', 'in two days ago'], 0],
+      ['Which is correct?', ['on the weekend', 'in the weekend', 'at weekend', 'the weekend ago'], 0],
+      ['Which is correct?', ['at midnight', 'on midnight', 'in midnight', 'last midnight'], 0],
+      ['Which is correct?', ['in 2001', 'on 2001', 'at 2001', 'the 2001'], 0],
+      ['Which is correct?', ['in the 1990s', 'on the 1990s', 'at the 1990s', 'in 1990s'], 0],
+      ['"Ago" goes ___ the period of time.', ['after', 'before', 'between', 'instead of'], 0],
+      ['Monday, Tuesday and the weekend are ___.', ['days', 'dates', 'years', 'decades'], 0],
+      ['The 1960s and the 2010s are ___.', ['decades', 'years', 'dates', 'times'], 0],
+    ],
+    s: [
+      ['I studied English yesterday morning. Then I watched TV.', true],
+      ['We enjoyed your party last night. It was great!', true],
+      ['Samantha meets her friends at 6:30 after work.', true],
+      ['I lived in Madrid in the 1980s.', true],
+      ['My brother traveled to Europe last year.', true],
+      ['I started my new job on November 3.', true],
+      ['My grandmother was a teacher 50 years ago.', true],
+      ['I usually finish work early on Fridays.', true],
+      ['The movie started at midnight.', true],
+      ['They visited Canada three weeks ago.', true],
+      ['She was born in 2001.', true],
+      ['We enjoyed your party yesterday night.', false, 'We enjoyed your party last night.', 'last night (not yesterday night).'],
+      ['I studied English last morning.', false, 'I studied English yesterday morning.', 'yesterday morning.'],
+      ['Samantha meets her friends on 6:30.', false, 'Samantha meets her friends at 6:30.', 'Times → at.'],
+      ['I lived in Madrid on the 1980s.', false, 'I lived in Madrid in the 1980s.', 'Decades → in.'],
+      ['My brother traveled to Europe the last year.', false, 'My brother traveled to Europe last year.', 'last year (no the).'],
+      ['I started my new job in November 3.', false, 'I started my new job on November 3.', 'Dates → on.'],
+      ['My grandmother was a teacher ago 50 years.', false, 'My grandmother was a teacher 50 years ago.', 'ago goes after the time.'],
+      ['I finish work early in Fridays.', false, 'I finish work early on Fridays.', 'Days → on.'],
+      ['The movie started in midnight.', false, 'The movie started at midnight.', 'at midnight.'],
+      ['She was born on 2001.', false, 'She was born in 2001.', 'Years → in.'],
+      ['We played soccer at the weekend last.', false, 'We played soccer on the weekend.', 'on the weekend.'],
+    ],
+  },
+}

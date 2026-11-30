@@ -26075,6 +26075,912 @@
                   "seconds": 60
                 }
               ]
+            },
+            {
+              "id": "L1U7T5",
+              "name": "7C - Vocabulary: Time Expressions",
+              "steal": [
+                {
+                  "prompt": "___ night, ___ week, ___ year",
+                  "options": [
+                    "last",
+                    "on",
+                    "yesterday",
+                    "ago"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "two days ___, three weeks ___, four years ___",
+                  "options": [
+                    "ago",
+                    "at",
+                    "in",
+                    "last"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "___ morning, ___ afternoon, ___ evening (the day before today)",
+                  "options": [
+                    "yesterday",
+                    "on",
+                    "ago",
+                    "last"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "We use ___ with times: ___ 9:00, ___ 11:30, ___ midnight.",
+                  "options": [
+                    "ago",
+                    "at",
+                    "in",
+                    "on"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "We use ___ with days: ___ Monday, ___ Tuesdays, ___ the weekend.",
+                  "options": [
+                    "last",
+                    "on",
+                    "at",
+                    "in"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "We use ___ with dates: ___ January 1, ___ April 24.",
+                  "options": [
+                    "ago",
+                    "on",
+                    "at",
+                    "in"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "We use ___ with years: ___ 1985, ___ 2001, ___ 2018.",
+                  "options": [
+                    "on",
+                    "at",
+                    "last",
+                    "in"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We use ___ with decades: ___ the 1960s, ___ the 1990s.",
+                  "options": [
+                    "on",
+                    "at",
+                    "in",
+                    "ago"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I studied English ___ morning. Then I watched TV.",
+                  "options": [
+                    "at",
+                    "ago",
+                    "yesterday",
+                    "last"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "We enjoyed your party ___ night. It was great!",
+                  "options": [
+                    "last",
+                    "ago",
+                    "in",
+                    "yesterday"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Samantha meets her friends ___ 6:30 after work.",
+                  "options": [
+                    "on",
+                    "in",
+                    "at",
+                    "last"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I lived in Madrid ___ the 1980s. It was an interesting time.",
+                  "options": [
+                    "at",
+                    "on",
+                    "ago",
+                    "in"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "My brother traveled to Europe ___ year.",
+                  "options": [
+                    "last",
+                    "ago",
+                    "yesterday",
+                    "in"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "I started my new job ___ November 3.",
+                  "options": [
+                    "at",
+                    "on",
+                    "in",
+                    "last"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "My grandmother was a teacher 50 years ___.",
+                  "options": [
+                    "yesterday",
+                    "ago",
+                    "last",
+                    "in"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "I usually finish work early ___ Fridays.",
+                  "options": [
+                    "last",
+                    "in",
+                    "on",
+                    "at"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "yesterday night",
+                    "last night",
+                    "the last night",
+                    "ago night"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "last morning",
+                    "yesterday morning",
+                    "ago morning",
+                    "in yesterday"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "ago two days",
+                    "two days ago",
+                    "two days last",
+                    "in two days ago"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "in the weekend",
+                    "on the weekend",
+                    "at weekend",
+                    "the weekend ago"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "on midnight",
+                    "at midnight",
+                    "in midnight",
+                    "last midnight"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "on 2001",
+                    "in 2001",
+                    "at 2001",
+                    "the 2001"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "on the 1990s",
+                    "in the 1990s",
+                    "at the 1990s",
+                    "in 1990s"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "\"Ago\" goes ___ the period of time.",
+                  "options": [
+                    "instead of",
+                    "before",
+                    "between",
+                    "after"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Monday, Tuesday and the weekend are ___.",
+                  "options": [
+                    "years",
+                    "dates",
+                    "decades",
+                    "days"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "The 1960s and the 2010s are ___.",
+                  "options": [
+                    "dates",
+                    "decades",
+                    "years",
+                    "times"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "I studied English yesterday morning. Then I watched TV.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We enjoyed your party last night. It was great!",
+                  "correct": true
+                },
+                {
+                  "sentence": "Samantha meets her friends at 6:30 after work.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I lived in Madrid in the 1980s.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My brother traveled to Europe last year.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I started my new job on November 3.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My grandmother was a teacher 50 years ago.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I usually finish work early on Fridays.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The movie started at midnight.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They visited Canada three weeks ago.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She was born in 2001.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We enjoyed your party yesterday night.",
+                  "correct": false,
+                  "fix": "We enjoyed your party last night.",
+                  "explanation": "last night (not yesterday night)."
+                },
+                {
+                  "sentence": "I studied English last morning.",
+                  "correct": false,
+                  "fix": "I studied English yesterday morning.",
+                  "explanation": "yesterday morning."
+                },
+                {
+                  "sentence": "Samantha meets her friends on 6:30.",
+                  "correct": false,
+                  "fix": "Samantha meets her friends at 6:30.",
+                  "explanation": "Times → at."
+                },
+                {
+                  "sentence": "I lived in Madrid on the 1980s.",
+                  "correct": false,
+                  "fix": "I lived in Madrid in the 1980s.",
+                  "explanation": "Decades → in."
+                },
+                {
+                  "sentence": "My brother traveled to Europe the last year.",
+                  "correct": false,
+                  "fix": "My brother traveled to Europe last year.",
+                  "explanation": "last year (no the)."
+                },
+                {
+                  "sentence": "I started my new job in November 3.",
+                  "correct": false,
+                  "fix": "I started my new job on November 3.",
+                  "explanation": "Dates → on."
+                },
+                {
+                  "sentence": "My grandmother was a teacher ago 50 years.",
+                  "correct": false,
+                  "fix": "My grandmother was a teacher 50 years ago.",
+                  "explanation": "ago goes after the time."
+                },
+                {
+                  "sentence": "I finish work early in Fridays.",
+                  "correct": false,
+                  "fix": "I finish work early on Fridays.",
+                  "explanation": "Days → on."
+                },
+                {
+                  "sentence": "The movie started in midnight.",
+                  "correct": false,
+                  "fix": "The movie started at midnight.",
+                  "explanation": "at midnight."
+                },
+                {
+                  "sentence": "She was born on 2001.",
+                  "correct": false,
+                  "fix": "She was born in 2001.",
+                  "explanation": "Years → in."
+                },
+                {
+                  "sentence": "We played soccer at the weekend last.",
+                  "correct": false,
+                  "fix": "We played soccer on the weekend.",
+                  "explanation": "on the weekend."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "last night, last week, last year",
+                  "image": "/img/time-expressions/last.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"last night, last week, last year\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Last night, last week, last year\" → last / ago / yesterday."
+                    },
+                    {
+                      "prompt": "What kind of time is \"last night, last week, last year\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Last night, last week, last year\" → Recent past (no at / on / in)."
+                    }
+                  ]
+                },
+                {
+                  "word": "two days ago, four years ago",
+                  "image": "/img/time-expressions/ago.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"two days ago, four years ago\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Two days ago, four years ago\" → last / ago / yesterday."
+                    },
+                    {
+                      "prompt": "What kind of time is \"two days ago, four years ago\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Two days ago, four years ago\" → Recent past (no at / on / in)."
+                    }
+                  ]
+                },
+                {
+                  "word": "yesterday morning, yesterday evening",
+                  "image": "/img/time-expressions/yesterday.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"yesterday morning, yesterday evening\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Yesterday morning, yesterday evening\" → last / ago / yesterday."
+                    },
+                    {
+                      "prompt": "What kind of time is \"yesterday morning, yesterday evening\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Yesterday morning, yesterday evening\" → Recent past (no at / on / in)."
+                    }
+                  ]
+                },
+                {
+                  "word": "at 9:00, at 11:30, at midnight",
+                  "image": "/img/time-expressions/at-times.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"at 9:00, at 11:30, at midnight\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"At 9:00, at 11:30, at midnight\" → at."
+                    },
+                    {
+                      "prompt": "What kind of time is \"at 9:00, at 11:30, at midnight\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"At 9:00, at 11:30, at midnight\" → Clock time."
+                    }
+                  ]
+                },
+                {
+                  "word": "on Monday, on Tuesdays, on the weekend",
+                  "image": "/img/time-expressions/on-days.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"on Monday, on Tuesdays, on the weekend\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"On Monday, on Tuesdays, on the weekend\" → on."
+                    },
+                    {
+                      "prompt": "What kind of time is \"on Monday, on Tuesdays, on the weekend\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"On Monday, on Tuesdays, on the weekend\" → Day or date."
+                    }
+                  ]
+                },
+                {
+                  "word": "on January 1, on April 24, on December 11",
+                  "image": "/img/time-expressions/on-dates.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"on January 1, on April 24, on December 11\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"On January 1, on April 24, on December 11\" → on."
+                    },
+                    {
+                      "prompt": "What kind of time is \"on January 1, on April 24, on December 11\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"On January 1, on April 24, on December 11\" → Day or date."
+                    }
+                  ]
+                },
+                {
+                  "word": "in 1985, in 2001, in 2018",
+                  "image": "/img/time-expressions/in-years.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"in 1985, in 2001, in 2018\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"In 1985, in 2001, in 2018\" → in."
+                    },
+                    {
+                      "prompt": "What kind of time is \"in 1985, in 2001, in 2018\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"In 1985, in 2001, in 2018\" → Year or decade."
+                    }
+                  ]
+                },
+                {
+                  "word": "in the 1960s, in the 1990s, in the 2010s",
+                  "image": "/img/time-expressions/in-decades.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"in the 1960s, in the 1990s, in the 2010s\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"In the 1960s, in the 1990s, in the 2010s\" → in."
+                    },
+                    {
+                      "prompt": "What kind of time is \"in the 1960s, in the 1990s, in the 2010s\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"In the 1960s, in the 1990s, in the 2010s\" → Year or decade."
+                    }
+                  ]
+                },
+                {
+                  "word": "I studied English yesterday morning.",
+                  "image": "/img/time-expressions/yesterday.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"I studied English yesterday morning.\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I studied English yesterday morning.\" → last / ago / yesterday."
+                    },
+                    {
+                      "prompt": "What kind of time is \"I studied English yesterday morning.\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"I studied English yesterday morning.\" → Recent past (no at / on / in)."
+                    }
+                  ]
+                },
+                {
+                  "word": "Samantha meets her friends at 6:30 after work.",
+                  "image": "/img/time-expressions/at-times.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"Samantha meets her friends at 6:30 after work.\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Samantha meets her friends at 6:30 after work.\" → at."
+                    },
+                    {
+                      "prompt": "What kind of time is \"Samantha meets her friends at 6:30 after work.\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Samantha meets her friends at 6:30 after work.\" → Clock time."
+                    }
+                  ]
+                },
+                {
+                  "word": "I lived in Madrid in the 1980s.",
+                  "image": "/img/time-expressions/in-decades.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"I lived in Madrid in the 1980s.\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"I lived in Madrid in the 1980s.\" → in."
+                    },
+                    {
+                      "prompt": "What kind of time is \"I lived in Madrid in the 1980s.\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"I lived in Madrid in the 1980s.\" → Year or decade."
+                    }
+                  ]
+                },
+                {
+                  "word": "My grandmother was a teacher 50 years ago.",
+                  "image": "/img/time-expressions/ago.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which word goes with \"My grandmother was a teacher 50 years ago.\"?",
+                      "options": [
+                        "last / ago / yesterday",
+                        "at",
+                        "on",
+                        "in"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"My grandmother was a teacher 50 years ago.\" → last / ago / yesterday."
+                    },
+                    {
+                      "prompt": "What kind of time is \"My grandmother was a teacher 50 years ago.\"?",
+                      "options": [
+                        "Clock time",
+                        "Day or date",
+                        "Year or decade",
+                        "Recent past (no at / on / in)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"My grandmother was a teacher 50 years ago.\" → Recent past (no at / on / in)."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "We enjoyed your party last night.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I studied English yesterday morning.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "My grandmother was a teacher fifty years ago.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Samantha meets her friends at six thirty.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I started my new job on November third.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I lived in Madrid in the 1980s.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "My brother traveled to Europe last year, and I visited him two months ago.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "When did the speaker visit?",
+                  "options": [
+                    "two months ago",
+                    "on Monday",
+                    "yesterday",
+                    "last year"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "The class starts at nine and finishes at eleven thirty.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When does the class finish?",
+                  "options": [
+                    "at 11:30",
+                    "on Tuesday",
+                    "at midnight",
+                    "at 9:00"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "We always have a barbecue on the weekend, usually on Sundays.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "When do they have a barbecue?",
+                  "options": [
+                    "in 2018",
+                    "at midnight",
+                    "on Sundays",
+                    "on Mondays"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "I was born in 1985, and my sister was born in 2001.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When was the sister born?",
+                  "options": [
+                    "in the 1990s",
+                    "last year",
+                    "in 2001",
+                    "in 1985"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "My parents met in the 1990s and got married on April 24.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "When did they get married?",
+                  "options": [
+                    "yesterday",
+                    "on April 24",
+                    "at 9:00",
+                    "in the 1990s"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "I didn’t sleep well. I went to bed at midnight and got up at five.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When did the speaker go to bed?",
+                  "options": [
+                    "at five",
+                    "at midnight",
+                    "on the weekend",
+                    "last week"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "My Yesterday",
+                  "situation": "Tell your partner three things you did yesterday with the times.",
+                  "mandatory": [
+                    "yesterday",
+                    "at",
+                    "then"
+                  ],
+                  "taboo": [
+                    "today"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Important Dates",
+                  "situation": "Say three important dates in your life: year, date and what happened.",
+                  "mandatory": [
+                    "in",
+                    "on",
+                    "ago"
+                  ],
+                  "taboo": [
+                    "when"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Last Week",
+                  "situation": "Describe your last week: what you did on each day.",
+                  "mandatory": [
+                    "last week",
+                    "on Monday",
+                    "on the weekend"
+                  ],
+                  "taboo": [
+                    "Saturday"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Time Traveler",
+                  "situation": "Imagine you lived in another decade. Say when and what life was like.",
+                  "mandatory": [
+                    "in the",
+                    "ago",
+                    "lived"
+                  ],
+                  "taboo": [
+                    "now"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Interview",
+                  "situation": "Ask your partner when they started school, work and English classes.",
+                  "mandatory": [
+                    "When did",
+                    "in",
+                    "ago"
+                  ],
+                  "taboo": [
+                    "today"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "My Routine Times",
+                  "situation": "Say at what time you do four things every day and on which days.",
+                  "mandatory": [
+                    "at",
+                    "on",
+                    "every"
+                  ],
+                  "taboo": [
+                    "o’clock"
+                  ],
+                  "seconds": 45
+                }
+              ]
             }
           ]
         },

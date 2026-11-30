@@ -860,6 +860,30 @@ export default {
           ['traveled', 'stayed', 'tried'], ['trip', 'vacation'], 60),
       ],
     },
+    '7C - Vocabulary: Time Expressions': {
+      listening: [
+        dict('We enjoyed your party last night.'),
+        dict('I studied English yesterday morning.', 'en-GB'),
+        dict('My grandmother was a teacher fifty years ago.'),
+        dict('Samantha meets her friends at six thirty.', 'en-GB'),
+        dict('I started my new job on November third.'),
+        dict('I lived in Madrid in the 1980s.', 'en-GB'),
+        comp('My brother traveled to Europe last year, and I visited him two months ago.', 'en-US', 'When did the speaker visit?', ['two months ago', 'last year', 'yesterday', 'on Monday'], 0),
+        comp('The class starts at nine and finishes at eleven thirty.', 'en-GB', 'When does the class finish?', ['at 11:30', 'at 9:00', 'at midnight', 'on Tuesday'], 0),
+        comp('We always have a barbecue on the weekend, usually on Sundays.', 'en-US', 'When do they have a barbecue?', ['on Sundays', 'on Mondays', 'at midnight', 'in 2018'], 0),
+        comp('I was born in 1985, and my sister was born in 2001.', 'en-GB', 'When was the sister born?', ['in 2001', 'in 1985', 'in the 1990s', 'last year'], 0),
+        comp('My parents met in the 1990s and got married on April 24.', 'en-US', 'When did they get married?', ['on April 24', 'in the 1990s', 'yesterday', 'at 9:00'], 0),
+        comp('I didn’t sleep well. I went to bed at midnight and got up at five.', 'en-GB', 'When did the speaker go to bed?', ['at midnight', 'at five', 'last week', 'on the weekend'], 0),
+      ],
+      speaking: [
+        role('My Yesterday', 'Tell your partner three things you did yesterday with the times.', ['yesterday', 'at', 'then'], ['today'], 45),
+        role('Important Dates', 'Say three important dates in your life: year, date and what happened.', ['in', 'on', 'ago'], ['when'], 60),
+        role('Last Week', 'Describe your last week: what you did on each day.', ['last week', 'on Monday', 'on the weekend'], ['Saturday'], 60),
+        role('Time Traveler', 'Imagine you lived in another decade. Say when and what life was like.', ['in the', 'ago', 'lived'], ['now'], 45),
+        role('Interview', 'Ask your partner when they started school, work and English classes.', ['When did', 'in', 'ago'], ['today'], 60),
+        role('My Routine Times', 'Say at what time you do four things every day and on which days.', ['at', 'on', 'every'], ['o’clock'], 45),
+      ],
+    },
     '10A - Vocabulary: Free-time Activities': {
       listening: [
         dict('We’re going to a concert tonight.'),
