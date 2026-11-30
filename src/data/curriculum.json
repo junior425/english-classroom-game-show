@@ -21658,6 +21658,1994 @@
                   "seconds": 60
                 }
               ]
+            },
+            {
+              "id": "L1U6T6",
+              "name": "6C - Vocabulary: Rooms and Furniture",
+              "steal": [
+                {
+                  "prompt": "You cook in this room.",
+                  "options": [
+                    "office",
+                    "bathroom",
+                    "kitchen",
+                    "bedroom"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "You sleep in this room.",
+                  "options": [
+                    "living room",
+                    "kitchen",
+                    "bathroom",
+                    "bedroom"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You take a shower in this room.",
+                  "options": [
+                    "office",
+                    "bathroom",
+                    "kitchen",
+                    "bedroom"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "You watch TV and relax with your family in this room.",
+                  "options": [
+                    "closet",
+                    "bathroom",
+                    "living room",
+                    "shower"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "You work at a desk with a computer in this room.",
+                  "options": [
+                    "bathroom",
+                    "office",
+                    "kitchen",
+                    "bedroom"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "You keep milk, eggs and cold food in it.",
+                  "options": [
+                    "closet",
+                    "stove",
+                    "refrigerator",
+                    "shelves"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "You cook on it. It is hot.",
+                  "options": [
+                    "stove",
+                    "lamp",
+                    "sofa",
+                    "refrigerator"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You eat dinner at it.",
+                  "options": [
+                    "bathtub",
+                    "window",
+                    "table",
+                    "bed"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "You sit on it in the living room. It is big and soft.",
+                  "options": [
+                    "toilet",
+                    "desk",
+                    "chair",
+                    "sofa"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You sit on it at a table or desk.",
+                  "options": [
+                    "chair",
+                    "window",
+                    "bed",
+                    "lamp"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You sleep in it.",
+                  "options": [
+                    "bed",
+                    "desk",
+                    "bathtub",
+                    "closet"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You put your clothes in it.",
+                  "options": [
+                    "lamp",
+                    "stove",
+                    "closet",
+                    "toilet"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "You put books on them.",
+                  "options": [
+                    "beds",
+                    "stoves",
+                    "windows",
+                    "shelves"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You work and write at it.",
+                  "options": [
+                    "stove",
+                    "bathtub",
+                    "bed",
+                    "desk"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "It gives light in the evening.",
+                  "options": [
+                    "lamp",
+                    "chair",
+                    "closet",
+                    "window"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You open it to see outside and get fresh air.",
+                  "options": [
+                    "refrigerator",
+                    "window",
+                    "shower",
+                    "closet"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "You take a bath in it.",
+                  "options": [
+                    "shower",
+                    "sink",
+                    "toilet",
+                    "bathtub"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You stand under the water in it.",
+                  "options": [
+                    "bathtub",
+                    "shower",
+                    "closet",
+                    "toilet"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Let's have dinner in the living room. We can sit on the ___ and watch a movie.",
+                  "options": [
+                    "table",
+                    "stove",
+                    "sofa",
+                    "closet"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Shona has a big walk-in ___ for all her clothes.",
+                  "options": [
+                    "refrigerator",
+                    "window",
+                    "desk",
+                    "closet"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "My favorite room is my ___. I sleep there, and it's very quiet.",
+                  "options": [
+                    "bathroom",
+                    "bedroom",
+                    "kitchen",
+                    "office"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "After we make dinner, the ___ is very hot.",
+                  "options": [
+                    "refrigerator",
+                    "sofa",
+                    "stove",
+                    "bed"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "My bathroom is small, so I take a shower, but I don't have a ___.",
+                  "options": [
+                    "lamp",
+                    "toilet",
+                    "bathtub",
+                    "table"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Angie needs a lot of ___ because she has hundreds of books!",
+                  "options": [
+                    "shelves",
+                    "chairs",
+                    "stoves",
+                    "beds"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "It's hot in here. Can you open the ___?",
+                  "options": [
+                    "closet",
+                    "lamp",
+                    "window",
+                    "refrigerator"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Please put the milk and orange juice in the ___.",
+                  "options": [
+                    "desk",
+                    "refrigerator",
+                    "stove",
+                    "bathtub"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "We cook dinner in the kitchen.",
+                  "correct": true
+                },
+                {
+                  "sentence": "There is a big bed in my bedroom.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The shower and the toilet are in the bathroom.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We watch movies on the sofa in the living room.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My desk and my chair are in the office.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The milk is in the refrigerator.",
+                  "correct": true
+                },
+                {
+                  "sentence": "There are a lot of books on the shelves.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My clothes are in the closet.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The lamp is next to the sofa.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Open the window, please.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We cook on the stove.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We cook dinner in the bathroom.",
+                  "correct": false,
+                  "fix": "We cook dinner in the kitchen.",
+                  "explanation": "kitchen."
+                },
+                {
+                  "sentence": "I sleep in the kitchen.",
+                  "correct": false,
+                  "fix": "I sleep in the bedroom.",
+                  "explanation": "bedroom."
+                },
+                {
+                  "sentence": "Put the milk in the stove.",
+                  "correct": false,
+                  "fix": "Put the milk in the refrigerator.",
+                  "explanation": "refrigerator = cold."
+                },
+                {
+                  "sentence": "I take a shower in the closet.",
+                  "correct": false,
+                  "fix": "I take a shower in the bathroom.",
+                  "explanation": "bathroom."
+                },
+                {
+                  "sentence": "My clothes are in the refrigerator.",
+                  "correct": false,
+                  "fix": "My clothes are in the closet.",
+                  "explanation": "closet."
+                },
+                {
+                  "sentence": "We sit on the lamp.",
+                  "correct": false,
+                  "fix": "We sit on the sofa.",
+                  "explanation": "sofa."
+                },
+                {
+                  "sentence": "The books are on the bathtub.",
+                  "correct": false,
+                  "fix": "The books are on the shelves.",
+                  "explanation": "shelves."
+                },
+                {
+                  "sentence": "I work at my bed in the office.",
+                  "correct": false,
+                  "fix": "I work at my desk in the office.",
+                  "explanation": "desk."
+                },
+                {
+                  "sentence": "Open the closet to get fresh air.",
+                  "correct": false,
+                  "fix": "Open the window to get fresh air.",
+                  "explanation": "window."
+                },
+                {
+                  "sentence": "There is a shelve on the wall.",
+                  "correct": false,
+                  "fix": "There is a shelf on the wall.",
+                  "explanation": "shelf (singular) / shelves (plural)."
+                },
+                {
+                  "sentence": "The living is my favorite room.",
+                  "correct": false,
+                  "fix": "The living room is my favorite room.",
+                  "explanation": "living room."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "kitchen",
+                  "image": "/img/rooms/kitchen.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"kitchen\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Kitchen\" → Kitchen."
+                    },
+                    {
+                      "prompt": "What is \"kitchen\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Kitchen\" → A room."
+                    }
+                  ]
+                },
+                {
+                  "word": "bedroom",
+                  "image": "/img/rooms/bedroom.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"bedroom\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Bedroom\" → Bedroom."
+                    },
+                    {
+                      "prompt": "What is \"bedroom\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Bedroom\" → A room."
+                    }
+                  ]
+                },
+                {
+                  "word": "bathroom",
+                  "image": "/img/rooms/bathroom.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"bathroom\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Bathroom\" → Bathroom."
+                    },
+                    {
+                      "prompt": "What is \"bathroom\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Bathroom\" → A room."
+                    }
+                  ]
+                },
+                {
+                  "word": "living room",
+                  "image": "/img/rooms/living-room.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"living room\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Living room\" → Living room / office."
+                    },
+                    {
+                      "prompt": "What is \"living room\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Living room\" → A room."
+                    }
+                  ]
+                },
+                {
+                  "word": "office",
+                  "image": "/img/rooms/office.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"office\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Office\" → Living room / office."
+                    },
+                    {
+                      "prompt": "What is \"office\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Office\" → A room."
+                    }
+                  ]
+                },
+                {
+                  "word": "shower",
+                  "image": "/img/rooms/shower.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"shower\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Shower\" → Bathroom."
+                    },
+                    {
+                      "prompt": "What is \"shower\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Shower\" → An appliance or fixture."
+                    }
+                  ]
+                },
+                {
+                  "word": "toilet",
+                  "image": "/img/rooms/toilet.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"toilet\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Toilet\" → Bathroom."
+                    },
+                    {
+                      "prompt": "What is \"toilet\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Toilet\" → An appliance or fixture."
+                    }
+                  ]
+                },
+                {
+                  "word": "bathtub",
+                  "image": "/img/rooms/bathtub.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"bathtub\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Bathtub\" → Bathroom."
+                    },
+                    {
+                      "prompt": "What is \"bathtub\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Bathtub\" → An appliance or fixture."
+                    }
+                  ]
+                },
+                {
+                  "word": "shelves",
+                  "image": "/img/rooms/shelves.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"shelves\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Shelves\" → Bedroom."
+                    },
+                    {
+                      "prompt": "What is \"shelves\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Shelves\" → Furniture for storing or working."
+                    }
+                  ]
+                },
+                {
+                  "word": "closet",
+                  "image": "/img/rooms/closet.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"closet\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Closet\" → Bedroom."
+                    },
+                    {
+                      "prompt": "What is \"closet\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Closet\" → Furniture for storing or working."
+                    }
+                  ]
+                },
+                {
+                  "word": "bed",
+                  "image": "/img/rooms/bed.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"bed\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Bed\" → Bedroom."
+                    },
+                    {
+                      "prompt": "What is \"bed\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Bed\" → Furniture you sit or sleep on."
+                    }
+                  ]
+                },
+                {
+                  "word": "desk",
+                  "image": "/img/rooms/desk.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"desk\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Desk\" → Living room / office."
+                    },
+                    {
+                      "prompt": "What is \"desk\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Desk\" → Furniture for storing or working."
+                    }
+                  ]
+                },
+                {
+                  "word": "chair",
+                  "image": "/img/rooms/chair.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"chair\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Chair\" → Living room / office."
+                    },
+                    {
+                      "prompt": "What is \"chair\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Chair\" → Furniture you sit or sleep on."
+                    }
+                  ]
+                },
+                {
+                  "word": "refrigerator",
+                  "image": "/img/rooms/refrigerator.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"refrigerator\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Refrigerator\" → Kitchen."
+                    },
+                    {
+                      "prompt": "What is \"refrigerator\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Refrigerator\" → An appliance or fixture."
+                    }
+                  ]
+                },
+                {
+                  "word": "stove",
+                  "image": "/img/rooms/stove.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"stove\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Stove\" → Kitchen."
+                    },
+                    {
+                      "prompt": "What is \"stove\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Stove\" → An appliance or fixture."
+                    }
+                  ]
+                },
+                {
+                  "word": "table",
+                  "image": "/img/rooms/table.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"table\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Table\" → Kitchen."
+                    },
+                    {
+                      "prompt": "What is \"table\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Table\" → Furniture for storing or working."
+                    }
+                  ]
+                },
+                {
+                  "word": "window",
+                  "image": "/img/rooms/window.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"window\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Window\" → Living room / office."
+                    },
+                    {
+                      "prompt": "What is \"window\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Window\" → An appliance or fixture."
+                    }
+                  ]
+                },
+                {
+                  "word": "sofa",
+                  "image": "/img/rooms/sofa.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"sofa\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Sofa\" → Living room / office."
+                    },
+                    {
+                      "prompt": "What is \"sofa\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Sofa\" → Furniture you sit or sleep on."
+                    }
+                  ]
+                },
+                {
+                  "word": "lamp",
+                  "image": "/img/rooms/lamp.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which room do you usually find \"lamp\" in?",
+                      "options": [
+                        "Kitchen",
+                        "Bedroom",
+                        "Bathroom",
+                        "Living room / office"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Lamp\" → Living room / office."
+                    },
+                    {
+                      "prompt": "What is \"lamp\"?",
+                      "options": [
+                        "A room",
+                        "Furniture you sit or sleep on",
+                        "Furniture for storing or working",
+                        "An appliance or fixture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Lamp\" → An appliance or fixture."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "There is a big bed in my bedroom.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "The milk is in the refrigerator.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "We watch movies on the sofa in the living room.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "My clothes are in the closet.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Can you open the window, please?",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Angie has a lot of shelves for her books.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I cook on it every evening. After dinner it is very hot.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What is it?",
+                  "options": [
+                    "the refrigerator",
+                    "the stove",
+                    "the sofa",
+                    "the bed"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "I sleep in this room. It is small and very quiet.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Which room is it?",
+                  "options": [
+                    "the office",
+                    "the bedroom",
+                    "the kitchen",
+                    "the bathroom"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "My bathroom is small, so I take a shower. I don’t have a bathtub.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What does the speaker NOT have?",
+                  "options": [
+                    "a shower",
+                    "a toilet",
+                    "a bathtub",
+                    "a window"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Shona has a big walk-in closet for all her clothes.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What is big?",
+                  "options": [
+                    "the kitchen",
+                    "the bed",
+                    "the desk",
+                    "the closet"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "My office has a desk, a chair, a lamp and a big window.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What is NOT in the office?",
+                  "options": [
+                    "a lamp",
+                    "a sofa",
+                    "a desk",
+                    "a window"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Please put the milk and the orange juice in the refrigerator.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where does the milk go?",
+                  "options": [
+                    "on the shelves",
+                    "in the refrigerator",
+                    "in the closet",
+                    "on the stove"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "My House",
+                  "situation": "Describe the rooms in your house. Say what is in each room.",
+                  "mandatory": [
+                    "There is",
+                    "There are",
+                    "in the"
+                  ],
+                  "taboo": [
+                    "Spanish"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Favorite Room",
+                  "situation": "Tell your partner your favorite room and why.",
+                  "mandatory": [
+                    "My favorite room",
+                    "because",
+                    "quiet"
+                  ],
+                  "taboo": [
+                    "no"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Dream Bedroom",
+                  "situation": "Describe your dream bedroom: furniture, colors, window.",
+                  "mandatory": [
+                    "bed",
+                    "closet",
+                    "window"
+                  ],
+                  "taboo": [
+                    "big"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Real Estate Agent",
+                  "situation": "You sell a house. Describe the kitchen and living room to a buyer.",
+                  "mandatory": [
+                    "kitchen",
+                    "living room",
+                    "There is"
+                  ],
+                  "taboo": [
+                    "nice"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "What Is It?",
+                  "situation": "Describe a piece of furniture without saying its name. Your partner guesses.",
+                  "mandatory": [
+                    "You sit",
+                    "You put",
+                    "It is"
+                  ],
+                  "taboo": [
+                    "sofa",
+                    "bed"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Moving Day",
+                  "situation": "You move to a new apartment. Tell the movers where each piece of furniture goes.",
+                  "mandatory": [
+                    "in the",
+                    "bedroom",
+                    "sofa"
+                  ],
+                  "taboo": [
+                    "here"
+                  ],
+                  "seconds": 60
+                }
+              ]
+            },
+            {
+              "id": "L1U6T7",
+              "name": "6C - Grammar: Prepositions of Place",
+              "steal": [
+                {
+                  "prompt": "We use prepositions of place to say ___ an object or person is.",
+                  "options": [
+                    "when",
+                    "where",
+                    "why",
+                    "who"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "The phone is ___ the table. (on top)",
+                  "options": [
+                    "on",
+                    "in",
+                    "under",
+                    "behind"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "The phone is ___ the purse. (inside)",
+                  "options": [
+                    "in",
+                    "between",
+                    "on",
+                    "above"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "The shelves are ___ the table. (higher, not touching)",
+                  "options": [
+                    "under",
+                    "in",
+                    "above",
+                    "on"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "The purse is ___ the table. (lower)",
+                  "options": [
+                    "on",
+                    "in",
+                    "under",
+                    "above"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "The chair is ___ the table. (beside)",
+                  "options": [
+                    "above",
+                    "next to",
+                    "under",
+                    "in"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "The table is ___ the chair. (before it)",
+                  "options": [
+                    "in front of",
+                    "in",
+                    "on",
+                    "behind"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "The chair is ___ the window and the table.",
+                  "options": [
+                    "on",
+                    "in",
+                    "between",
+                    "behind"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "The lamp is ___ the sofa. (at the back)",
+                  "options": [
+                    "on",
+                    "in front of",
+                    "between",
+                    "behind"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "There's a table ___ the bed.",
+                  "options": [
+                    "in",
+                    "above",
+                    "on",
+                    "next to"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Your keys are ___ the sofa.",
+                  "options": [
+                    "above",
+                    "behind",
+                    "between",
+                    "in"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "My brother is ___ the kitchen.",
+                  "options": [
+                    "above",
+                    "under",
+                    "on",
+                    "in"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Simon is ___ Amy.",
+                  "options": [
+                    "above",
+                    "on",
+                    "next to",
+                    "in"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Exercise 1: The refrigerator is ___ the stove.",
+                  "options": [
+                    "above",
+                    "next to",
+                    "under",
+                    "in"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Exercise 1: The shelves are ___ the bed.",
+                  "options": [
+                    "in",
+                    "above",
+                    "under",
+                    "between"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Exercise 1: The cat is ___ the table.",
+                  "options": [
+                    "between",
+                    "under",
+                    "above",
+                    "in"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Exercise 1: The laptop is ___ the desk.",
+                  "options": [
+                    "on",
+                    "under",
+                    "behind",
+                    "in"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Exercise 1: The window is ___ the sofa.",
+                  "options": [
+                    "on",
+                    "in",
+                    "under",
+                    "behind"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Exercise 1: The table is ___ the sofa.",
+                  "options": [
+                    "in",
+                    "on",
+                    "above",
+                    "in front of"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "The opposite of \"above\" is ___.",
+                  "options": [
+                    "on",
+                    "under",
+                    "in",
+                    "behind"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "The opposite of \"in front of\" is ___.",
+                  "options": [
+                    "under",
+                    "next to",
+                    "behind",
+                    "between"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "We use \"between\" with ___ things.",
+                  "options": [
+                    "one",
+                    "two",
+                    "no",
+                    "three or more"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "The book is on table.",
+                    "The book is on the table.",
+                    "The book on the table.",
+                    "The book is the table on."
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "The lamp is next the sofa.",
+                    "The lamp is next to the sofa.",
+                    "The lamp is next of the sofa.",
+                    "The lamp is nexto the sofa."
+                  ],
+                  "answer": 1
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "The phone is on the table.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The phone is in the purse.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The shelves are above the table.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The purse is under the table.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The chair is next to the table.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The table is in front of the chair.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The chair is between the window and the table.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The lamp is behind the sofa.",
+                  "correct": true
+                },
+                {
+                  "sentence": "There's a table next to the bed.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Your keys are behind the sofa.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My brother is in the kitchen.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The phone is in the table.",
+                  "correct": false,
+                  "fix": "The phone is on the table.",
+                  "explanation": "On top → on."
+                },
+                {
+                  "sentence": "The phone is on the purse.",
+                  "correct": false,
+                  "fix": "The phone is in the purse.",
+                  "explanation": "Inside → in."
+                },
+                {
+                  "sentence": "The chair is next the table.",
+                  "correct": false,
+                  "fix": "The chair is next to the table.",
+                  "explanation": "next to."
+                },
+                {
+                  "sentence": "The table is in front the chair.",
+                  "correct": false,
+                  "fix": "The table is in front of the chair.",
+                  "explanation": "in front of."
+                },
+                {
+                  "sentence": "The chair is between the window.",
+                  "correct": false,
+                  "fix": "The chair is between the window and the table.",
+                  "explanation": "between X and Y."
+                },
+                {
+                  "sentence": "The lamp is behind of the sofa.",
+                  "correct": false,
+                  "fix": "The lamp is behind the sofa.",
+                  "explanation": "behind (no of)."
+                },
+                {
+                  "sentence": "The shelves are under the table, high on the wall.",
+                  "correct": false,
+                  "fix": "The shelves are above the table.",
+                  "explanation": "Higher → above."
+                },
+                {
+                  "sentence": "My brother is on the kitchen.",
+                  "correct": false,
+                  "fix": "My brother is in the kitchen.",
+                  "explanation": "Rooms → in."
+                },
+                {
+                  "sentence": "The cat is above the table, on the floor.",
+                  "correct": false,
+                  "fix": "The cat is under the table.",
+                  "explanation": "Lower → under."
+                },
+                {
+                  "sentence": "Simon is next to Amy and Amy is next to Simon.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The keys are in the sofa behind.",
+                  "correct": false,
+                  "fix": "The keys are behind the sofa.",
+                  "explanation": "Preposition before the noun."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "The phone is on the table.",
+                  "image": "/img/rooms/on.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The phone is on the table.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"The phone is on the table.\" → on / in."
+                    },
+                    {
+                      "prompt": "In \"The phone is on the table.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"The phone is on the table.\" → Yes, one is on top of the other."
+                    }
+                  ]
+                },
+                {
+                  "word": "The phone is in the purse.",
+                  "image": "/img/rooms/in.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The phone is in the purse.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"The phone is in the purse.\" → on / in."
+                    },
+                    {
+                      "prompt": "In \"The phone is in the purse.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"The phone is in the purse.\" → Yes, one is inside the other."
+                    }
+                  ]
+                },
+                {
+                  "word": "The shelves are above the table.",
+                  "image": "/img/rooms/above.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The shelves are above the table.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"The shelves are above the table.\" → above / under."
+                    },
+                    {
+                      "prompt": "In \"The shelves are above the table.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"The shelves are above the table.\" → No, there is space between them."
+                    }
+                  ]
+                },
+                {
+                  "word": "The purse is under the table.",
+                  "image": "/img/rooms/under.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The purse is under the table.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"The purse is under the table.\" → above / under."
+                    },
+                    {
+                      "prompt": "In \"The purse is under the table.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"The purse is under the table.\" → No, there is space between them."
+                    }
+                  ]
+                },
+                {
+                  "word": "The chair is next to the table.",
+                  "image": "/img/rooms/next-to.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The chair is next to the table.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"The chair is next to the table.\" → next to / between."
+                    },
+                    {
+                      "prompt": "In \"The chair is next to the table.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"The chair is next to the table.\" → No, there is space between them."
+                    }
+                  ]
+                },
+                {
+                  "word": "The table is in front of the chair.",
+                  "image": "/img/rooms/in-front-of.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The table is in front of the chair.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"The table is in front of the chair.\" → in front of / behind."
+                    },
+                    {
+                      "prompt": "In \"The table is in front of the chair.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"The table is in front of the chair.\" → No, one is in front or behind."
+                    }
+                  ]
+                },
+                {
+                  "word": "The chair is between the window and the table.",
+                  "image": "/img/rooms/between.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The chair is between the window and the table.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"The chair is between the window and the table.\" → next to / between."
+                    },
+                    {
+                      "prompt": "In \"The chair is between the window and the table.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"The chair is between the window and the table.\" → No, there is space between them."
+                    }
+                  ]
+                },
+                {
+                  "word": "The lamp is behind the sofa.",
+                  "image": "/img/rooms/behind.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The lamp is behind the sofa.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"The lamp is behind the sofa.\" → in front of / behind."
+                    },
+                    {
+                      "prompt": "In \"The lamp is behind the sofa.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"The lamp is behind the sofa.\" → No, one is in front or behind."
+                    }
+                  ]
+                },
+                {
+                  "word": "There's a table next to the bed.",
+                  "image": "/img/rooms/bed.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"There's a table next to the bed.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"There's a table next to the bed.\" → next to / between."
+                    },
+                    {
+                      "prompt": "In \"There's a table next to the bed.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"There's a table next to the bed.\" → No, there is space between them."
+                    }
+                  ]
+                },
+                {
+                  "word": "Your keys are behind the sofa.",
+                  "image": "/img/rooms/sofa.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"Your keys are behind the sofa.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Your keys are behind the sofa.\" → in front of / behind."
+                    },
+                    {
+                      "prompt": "In \"Your keys are behind the sofa.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Your keys are behind the sofa.\" → No, one is in front or behind."
+                    }
+                  ]
+                },
+                {
+                  "word": "My brother is in the kitchen.",
+                  "image": "/img/rooms/kitchen.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"My brother is in the kitchen.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"My brother is in the kitchen.\" → on / in."
+                    },
+                    {
+                      "prompt": "In \"My brother is in the kitchen.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"My brother is in the kitchen.\" → Yes, one is inside the other."
+                    }
+                  ]
+                },
+                {
+                  "word": "The lamp is on the desk.",
+                  "image": "/img/rooms/desk.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which preposition describes \"The lamp is on the desk.\"?",
+                      "options": [
+                        "on / in",
+                        "above / under",
+                        "next to / between",
+                        "in front of / behind"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"The lamp is on the desk.\" → on / in."
+                    },
+                    {
+                      "prompt": "In \"The lamp is on the desk.\", do the two things touch?",
+                      "options": [
+                        "Yes, one is on top of the other",
+                        "Yes, one is inside the other",
+                        "No, there is space between them",
+                        "No, one is in front or behind"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"The lamp is on the desk.\" → Yes, one is on top of the other."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "The phone is on the table.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "The shelves are above the table.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "The chair is next to the table.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "The lamp is behind the sofa.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "There’s a table next to the bed.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "The chair is between the window and the table.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Your keys? They’re behind the sofa, on the floor.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Where are the keys?",
+                  "options": [
+                    "on the sofa",
+                    "under the table",
+                    "behind the sofa",
+                    "in the purse"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "The cat is sleeping under the table, next to the chair.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where is the cat?",
+                  "options": [
+                    "on the table",
+                    "above the table",
+                    "behind the sofa",
+                    "under the table"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "My laptop is on the desk, in front of the window.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What is in front of the window?",
+                  "options": [
+                    "the bed",
+                    "the sofa",
+                    "the lamp",
+                    "the laptop"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "The refrigerator is next to the stove, and the shelves are above the stove.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What is above the stove?",
+                  "options": [
+                    "the shelves",
+                    "the refrigerator",
+                    "the window",
+                    "the table"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Simon is in the kitchen. He is between the table and the refrigerator.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Where is Simon?",
+                  "options": [
+                    "in the bedroom",
+                    "on the table",
+                    "between the table and the refrigerator",
+                    "behind the sofa"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "My phone is in my purse, and my purse is under the chair.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where is the purse?",
+                  "options": [
+                    "above the chair",
+                    "on the chair",
+                    "in the phone",
+                    "under the chair"
+                  ],
+                  "answer": 3
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Where Is It?",
+                  "situation": "Describe where five objects in the classroom are.",
+                  "mandatory": [
+                    "on",
+                    "next to",
+                    "under"
+                  ],
+                  "taboo": [
+                    "there"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Lost Keys",
+                  "situation": "You can’t find your keys. Your partner tells you where to look.",
+                  "mandatory": [
+                    "behind",
+                    "under",
+                    "in"
+                  ],
+                  "taboo": [
+                    "look"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "My Bedroom",
+                  "situation": "Describe your bedroom: where the bed, closet, desk and window are.",
+                  "mandatory": [
+                    "next to",
+                    "in front of",
+                    "between"
+                  ],
+                  "taboo": [
+                    "left",
+                    "right"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Picture Dictation",
+                  "situation": "Describe a room. Your partner draws it from your description.",
+                  "mandatory": [
+                    "on the",
+                    "above",
+                    "behind"
+                  ],
+                  "taboo": [
+                    "here"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Hide and Seek",
+                  "situation": "A cat is hiding in your house. Say three places where it can be.",
+                  "mandatory": [
+                    "under",
+                    "in",
+                    "behind"
+                  ],
+                  "taboo": [
+                    "cat"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "New Furniture",
+                  "situation": "Tell your partner where to put the new sofa, lamp and table.",
+                  "mandatory": [
+                    "Put",
+                    "next to",
+                    "in front of"
+                  ],
+                  "taboo": [
+                    "there"
+                  ],
+                  "seconds": 60
+                }
+              ]
             }
           ]
         },
