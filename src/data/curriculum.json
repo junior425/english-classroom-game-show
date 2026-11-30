@@ -9232,6 +9232,911 @@
               "pictures": [],
               "listening": [],
               "speaking": []
+            },
+            {
+              "id": "L1U3T5",
+              "name": "3A - Grammar: Simple Present (I, you, we, they)",
+              "steal": [
+                {
+                  "prompt": "We use the simple present to talk about ___.",
+                  "options": [
+                    "facts and routines",
+                    "the past",
+                    "future plans",
+                    "actions happening now"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "I ___ coffee for breakfast.",
+                  "options": [
+                    "drinking",
+                    "drinks",
+                    "am drink",
+                    "drink"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We ___ a lot of fruit.",
+                  "options": [
+                    "are eat",
+                    "eating",
+                    "eats",
+                    "eat"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We form negatives with ___ + base form of the verb.",
+                  "options": [
+                    "don't",
+                    "isn't",
+                    "not",
+                    "doesn't"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "My parents ___ like tea.",
+                  "options": [
+                    "aren't",
+                    "doesn't",
+                    "not",
+                    "don't"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "They ___ meat.",
+                  "options": [
+                    "don't eats",
+                    "don't eat",
+                    "not eat",
+                    "doesn't eat"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "We form questions with ___ + subject + base form.",
+                  "options": [
+                    "is",
+                    "does",
+                    "are",
+                    "do"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "___ you like fish?",
+                  "options": [
+                    "Do",
+                    "Are",
+                    "Does",
+                    "Is"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "___ they have breakfast?",
+                  "options": [
+                    "Do",
+                    "Are",
+                    "Does",
+                    "Have"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "I ___ a big breakfast.",
+                  "options": [
+                    "have",
+                    "having",
+                    "has",
+                    "am have"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You ___ a lot of fruit.",
+                  "options": [
+                    "eat",
+                    "is eat",
+                    "eats",
+                    "eating"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "We ___ drink coffee.",
+                  "options": [
+                    "don't",
+                    "aren't",
+                    "no",
+                    "doesn't"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "They ___ like cheese.",
+                  "options": [
+                    "doesn't",
+                    "isn't",
+                    "don't",
+                    "not"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Do you have a big breakfast? – Yes, I ___.",
+                  "options": [
+                    "does",
+                    "do",
+                    "am",
+                    "have"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Do you have a big breakfast? – No, I ___.",
+                  "options": [
+                    "don't",
+                    "doesn't",
+                    "haven't",
+                    "am not"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Do they eat fish? – Yes, they ___.",
+                  "options": [
+                    "does",
+                    "are",
+                    "do",
+                    "eat"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Do they eat fish? – No, they ___.",
+                  "options": [
+                    "don't",
+                    "aren't",
+                    "not",
+                    "doesn't"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "don't = ___",
+                  "options": [
+                    "is not",
+                    "does not",
+                    "do not",
+                    "did not"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "You like pizza?",
+                    "Do you like pizza?",
+                    "Like you pizza?",
+                    "Do you likes pizza?"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "I don't eats meat.",
+                    "I don't eat meat.",
+                    "I not eat meat.",
+                    "I doesn't eat meat."
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Look! We use the verb ___ with breakfast, lunch and dinner.",
+                  "options": [
+                    "do",
+                    "take",
+                    "make",
+                    "have"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "What do you ___ for breakfast?",
+                  "options": [
+                    "make",
+                    "do",
+                    "have",
+                    "take"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I ___ coffee for breakfast. I ___ a sandwich for lunch.",
+                  "options": [
+                    "have / have",
+                    "am / am",
+                    "do / do",
+                    "has / has"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "The base form of the verb never changes with I, you, we, ___.",
+                  "options": [
+                    "they",
+                    "she",
+                    "it",
+                    "he"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "I drink coffee for breakfast.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We eat a lot of fruit.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My parents don't like tea.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They don't eat meat.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Do you like fish?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Do they have breakfast?",
+                  "correct": true
+                },
+                {
+                  "sentence": "I have a big breakfast.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We don't drink coffee.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Yes, I do. / No, I don't.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Yes, they do. / No, they don't.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I have fish for dinner.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I drinks coffee for breakfast.",
+                  "correct": false,
+                  "fix": "I drink coffee for breakfast.",
+                  "explanation": "No -s with I."
+                },
+                {
+                  "sentence": "We eats a lot of fruit.",
+                  "correct": false,
+                  "fix": "We eat a lot of fruit.",
+                  "explanation": "No -s with we."
+                },
+                {
+                  "sentence": "My parents doesn't like tea.",
+                  "correct": false,
+                  "fix": "My parents don't like tea.",
+                  "explanation": "they → don't."
+                },
+                {
+                  "sentence": "They don't eats meat.",
+                  "correct": false,
+                  "fix": "They don't eat meat.",
+                  "explanation": "don't + base form."
+                },
+                {
+                  "sentence": "You like fish?",
+                  "correct": false,
+                  "fix": "Do you like fish?",
+                  "explanation": "Questions need Do."
+                },
+                {
+                  "sentence": "Does they have breakfast?",
+                  "correct": false,
+                  "fix": "Do they have breakfast?",
+                  "explanation": "they → Do."
+                },
+                {
+                  "sentence": "Do you have a big breakfast? – Yes, I have.",
+                  "correct": false,
+                  "fix": "Yes, I do.",
+                  "explanation": "Short answer with do."
+                },
+                {
+                  "sentence": "Do they eat fish? – No, they not.",
+                  "correct": false,
+                  "fix": "No, they don't.",
+                  "explanation": "Use don't."
+                },
+                {
+                  "sentence": "I not drink coffee.",
+                  "correct": false,
+                  "fix": "I don't drink coffee.",
+                  "explanation": "Negative: don't."
+                },
+                {
+                  "sentence": "I take breakfast at 8:00.",
+                  "correct": false,
+                  "fix": "I have breakfast at 8:00.",
+                  "explanation": "have breakfast / lunch / dinner."
+                },
+                {
+                  "sentence": "Are you like pizza?",
+                  "correct": false,
+                  "fix": "Do you like pizza?",
+                  "explanation": "Do, not are."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "I drink coffee for breakfast.",
+                  "image": "/img/food/coffee.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"I drink coffee for breakfast.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I drink coffee for breakfast.\" → Affirmative (+)."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"I drink coffee for breakfast.\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I drink coffee for breakfast.\" → I."
+                    }
+                  ]
+                },
+                {
+                  "word": "We eat a lot of fruit.",
+                  "image": "/img/food/fruit.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"We eat a lot of fruit.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"We eat a lot of fruit.\" → Affirmative (+)."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"We eat a lot of fruit.\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"We eat a lot of fruit.\" → we."
+                    }
+                  ]
+                },
+                {
+                  "word": "My parents don't like tea.",
+                  "image": "/img/food/tea.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"My parents don't like tea.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"My parents don't like tea.\" → Negative (− don't)."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"My parents don't like tea.\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"My parents don't like tea.\" → they."
+                    }
+                  ]
+                },
+                {
+                  "word": "They don't eat meat.",
+                  "image": "/img/food/meat.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"They don't eat meat.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"They don't eat meat.\" → Negative (− don't)."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"They don't eat meat.\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"They don't eat meat.\" → they."
+                    }
+                  ]
+                },
+                {
+                  "word": "Do you like fish?",
+                  "image": "/img/food/fish.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"Do you like fish?\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do you like fish?\" → Question (Do…?)."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"Do you like fish?\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Do you like fish?\" → you."
+                    }
+                  ]
+                },
+                {
+                  "word": "We don't drink coffee.",
+                  "image": "/img/simple-present/negative.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"We don't drink coffee.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"We don't drink coffee.\" → Negative (− don't)."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"We don't drink coffee.\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"We don't drink coffee.\" → we."
+                    }
+                  ]
+                },
+                {
+                  "word": "Do you have a big breakfast?",
+                  "image": "/img/simple-present/question.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"Do you have a big breakfast?\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do you have a big breakfast?\" → Question (Do…?)."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"Do you have a big breakfast?\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Do you have a big breakfast?\" → you."
+                    }
+                  ]
+                },
+                {
+                  "word": "Yes, I do. / No, I don't.",
+                  "image": "/img/simple-present/short-answer.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"Yes, I do. / No, I don't.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Yes, I do. / No, I don't.\" → Short answer / subject."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"Yes, I do. / No, I don't.\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Yes, I do. / No, I don't.\" → I."
+                    }
+                  ]
+                },
+                {
+                  "word": "I have a big breakfast.",
+                  "image": "/img/simple-present/affirmative.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"I have a big breakfast.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I have a big breakfast.\" → Affirmative (+)."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"I have a big breakfast.\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I have a big breakfast.\" → I."
+                    }
+                  ]
+                },
+                {
+                  "word": "I",
+                  "image": "/img/simple-present/i.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"I\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"I\" → Short answer / subject."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"I\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I\" → I."
+                    }
+                  ]
+                },
+                {
+                  "word": "we",
+                  "image": "/img/simple-present/we.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"we\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"We\" → Short answer / subject."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"we\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"We\" → we."
+                    }
+                  ]
+                },
+                {
+                  "word": "they",
+                  "image": "/img/simple-present/they.svg",
+                  "sorts": [
+                    {
+                      "prompt": "What kind of sentence is \"they\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (− don't)",
+                        "Question (Do…?)",
+                        "Short answer / subject"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"They\" → Short answer / subject."
+                    },
+                    {
+                      "prompt": "Which subject goes with \"they\"?",
+                      "options": [
+                        "I",
+                        "you",
+                        "we",
+                        "they"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"They\" → they."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "I drink coffee for breakfast.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "We eat a lot of fruit.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "My parents don’t like tea.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Do you have a big breakfast?",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I have a big breakfast. I have coffee and a sandwich.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What does the speaker have for breakfast?",
+                  "options": [
+                    "Fish",
+                    "Tea and cake",
+                    "Coffee and a sandwich",
+                    "Rice"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "We don’t drink coffee. We drink tea.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What do they drink?",
+                  "options": [
+                    "Water",
+                    "Coffee",
+                    "Tea",
+                    "Milk"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Do you like fish? – Yes, I do. I have fish for dinner.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Does the speaker like fish?",
+                  "options": [
+                    "We don’t know",
+                    "Only for breakfast",
+                    "No",
+                    "Yes"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "Do they eat meat? – No, they don’t. They’re vegetarians.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Do they eat meat?",
+                  "options": [
+                    "Only on Sundays",
+                    "Only chicken",
+                    "Yes",
+                    "No"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "They don’t like cheese, but they love pizza.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What don’t they like?",
+                  "options": [
+                    "Pizza",
+                    "Bread",
+                    "Cheese",
+                    "Pasta"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Do you have lunch at 1:00? – No, I don’t. I have lunch at 2:00.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When does the speaker have lunch?",
+                  "options": [
+                    "At 1:00",
+                    "At 8:00",
+                    "At 12:00",
+                    "At 2:00"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "My friends and I eat a lot of fruit and vegetables.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Which subject did you hear?",
+                  "options": [
+                    "My friends and I (we)",
+                    "He",
+                    "They",
+                    "You"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Do you drink orange juice in the morning? – Yes, I do.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What is the short answer?",
+                  "options": [
+                    "Yes, I do.",
+                    "No, I don’t.",
+                    "Yes, I drink.",
+                    "Yes, I am."
+                  ],
+                  "answer": 0
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "My Breakfast",
+                  "situation": "Tell your partner what you have for breakfast, lunch and dinner.",
+                  "mandatory": [
+                    "I have",
+                    "for breakfast",
+                    "I drink"
+                  ],
+                  "taboo": [
+                    "he",
+                    "she"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Food Survey",
+                  "situation": "Ask your partner five Do you like…? questions about food.",
+                  "mandatory": [
+                    "Do you like",
+                    "Yes, I do",
+                    "No, I don't"
+                  ],
+                  "taboo": [
+                    "is",
+                    "are"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "We Don't",
+                  "situation": "Say five things you and your family don’t eat or drink.",
+                  "mandatory": [
+                    "We don't",
+                    "They don't",
+                    "eat"
+                  ],
+                  "taboo": [
+                    "doesn't"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Routines",
+                  "situation": "Talk about your daily routine: I get up, I have breakfast, I go…",
+                  "mandatory": [
+                    "I have",
+                    "I go",
+                    "every day"
+                  ],
+                  "taboo": [
+                    "yesterday"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Vegetarians",
+                  "situation": "Your partner is a vegetarian. Ask what they eat and don’t eat.",
+                  "mandatory": [
+                    "Do you eat",
+                    "I don't eat",
+                    "vegetables"
+                  ],
+                  "taboo": [
+                    "meat is"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Restaurant Order",
+                  "situation": "Order food at a restaurant and ask your friend what they want.",
+                  "mandatory": [
+                    "Do you want",
+                    "I have",
+                    "I don't like"
+                  ],
+                  "taboo": [
+                    "he",
+                    "she"
+                  ],
+                  "seconds": 60
+                }
+              ]
             }
           ]
         },
