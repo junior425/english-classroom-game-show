@@ -16561,6 +16561,1867 @@
                   "seconds": 60
                 }
               ]
+            },
+            {
+              "id": "L1U5T5",
+              "name": "5C - Vocabulary: Activities",
+              "steal": [
+                {
+                  "prompt": "You do this activity on a bicycle.",
+                  "options": [
+                    "bike riding",
+                    "running",
+                    "swimming",
+                    "hiking"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You do this activity in the water.",
+                  "options": [
+                    "swimming",
+                    "dancing",
+                    "cleaning",
+                    "running"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You do this activity in the mountains, on foot.",
+                  "options": [
+                    "cooking",
+                    "hiking",
+                    "shopping",
+                    "sleeping"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "You do this activity with your eyes closed, in bed.",
+                  "options": [
+                    "reading",
+                    "running",
+                    "dancing",
+                    "sleeping"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You do this activity in the kitchen.",
+                  "options": [
+                    "cooking",
+                    "hiking",
+                    "swimming",
+                    "shopping"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You do this activity with a book.",
+                  "options": [
+                    "running",
+                    "reading",
+                    "cleaning",
+                    "cooking"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "You do this activity in stores and buy things.",
+                  "options": [
+                    "hiking",
+                    "shopping",
+                    "reading",
+                    "sleeping"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "You do this activity with headphones.",
+                  "options": [
+                    "swimming",
+                    "cleaning",
+                    "cooking",
+                    "listening to music"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You do this activity with a TV or at the cinema.",
+                  "options": [
+                    "running",
+                    "hiking",
+                    "watching TV / movies",
+                    "shopping"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "You do this activity to music, moving your body.",
+                  "options": [
+                    "sleeping",
+                    "reading",
+                    "cleaning",
+                    "dancing"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You do this activity to make your house tidy.",
+                  "options": [
+                    "cleaning",
+                    "going out",
+                    "cooking",
+                    "hiking"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You do this activity fast, on foot, for exercise.",
+                  "options": [
+                    "reading",
+                    "sleeping",
+                    "swimming",
+                    "running"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "You do this activity with people you like, in cafés or parks.",
+                  "options": [
+                    "cooking",
+                    "meeting friends",
+                    "sleeping",
+                    "cleaning"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "You leave home to have fun in the evening. You are ___.",
+                  "options": [
+                    "reading",
+                    "cleaning",
+                    "going out",
+                    "sleeping"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Look! Activities ending in ___ are nouns after like, love and hate.",
+                  "options": [
+                    "-ing",
+                    "-ed",
+                    "-er",
+                    "-s"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "I like ___.",
+                  "options": [
+                    "to shopping",
+                    "shopping",
+                    "shop",
+                    "shops"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "I love ___!",
+                  "options": [
+                    "clothes",
+                    "clothing",
+                    "clothesing",
+                    "to clothes"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "I don't like ___.",
+                  "options": [
+                    "bikes riding",
+                    "bike riding",
+                    "bike rides",
+                    "ride bike"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "I hate ___.",
+                  "options": [
+                    "to bikes",
+                    "bikes",
+                    "bike riding it",
+                    "biking it"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Exercise 2: you need a bicycle pump for ___.",
+                  "options": [
+                    "bike riding",
+                    "reading",
+                    "swimming",
+                    "cooking"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Exercise 2: you need a wooden spoon for ___.",
+                  "options": [
+                    "cooking",
+                    "cleaning",
+                    "running",
+                    "sleeping"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Exercise 2: you need a bucket and a sponge for ___.",
+                  "options": [
+                    "cooking",
+                    "shopping",
+                    "hiking",
+                    "cleaning"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Exercise 2: you need sneakers for ___.",
+                  "options": [
+                    "running",
+                    "reading",
+                    "sleeping",
+                    "swimming"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Exercise 2: you need goggles for ___.",
+                  "options": [
+                    "shopping",
+                    "running",
+                    "swimming",
+                    "cooking"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Exercise 2: you need a sleep mask for ___.",
+                  "options": [
+                    "swimming",
+                    "cleaning",
+                    "reading",
+                    "sleeping"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Exercise 2: you need credit cards for ___.",
+                  "options": [
+                    "shopping",
+                    "sleeping",
+                    "cooking",
+                    "hiking"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Exercise 2: you need glasses for ___.",
+                  "options": [
+                    "reading",
+                    "dancing",
+                    "swimming",
+                    "running"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "I love swimming in the ocean.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She goes hiking in the mountains on Sundays.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We like meeting friends on Friday night.",
+                  "correct": true
+                },
+                {
+                  "sentence": "He hates cleaning the kitchen.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They like watching TV in the evening.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I love shopping. I love clothes!",
+                  "correct": true
+                },
+                {
+                  "sentence": "I don't like bike riding. I hate bikes.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My brother likes running in the park.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Listening to music is relaxing.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Reading is my favorite activity.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Cooking dinner for my family is fun.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I love to shopping.",
+                  "correct": false,
+                  "fix": "I love shopping.",
+                  "explanation": "like / love / hate + -ing noun."
+                },
+                {
+                  "sentence": "I like swim.",
+                  "correct": false,
+                  "fix": "I like swimming.",
+                  "explanation": "Use the -ing form."
+                },
+                {
+                  "sentence": "She hates clean the house.",
+                  "correct": false,
+                  "fix": "She hates cleaning the house.",
+                  "explanation": "Use the -ing form."
+                },
+                {
+                  "sentence": "We love dance salsa.",
+                  "correct": false,
+                  "fix": "We love dancing salsa.",
+                  "explanation": "dancing."
+                },
+                {
+                  "sentence": "He likes watch movies.",
+                  "correct": false,
+                  "fix": "He likes watching movies.",
+                  "explanation": "watching."
+                },
+                {
+                  "sentence": "I hate runing.",
+                  "correct": false,
+                  "fix": "I hate running.",
+                  "explanation": "Spelling: running (double n)."
+                },
+                {
+                  "sentence": "They like hikeing.",
+                  "correct": false,
+                  "fix": "They like hiking.",
+                  "explanation": "Drop the e: hiking."
+                },
+                {
+                  "sentence": "I like shoping.",
+                  "correct": false,
+                  "fix": "I like shopping.",
+                  "explanation": "Spelling: shopping (double p)."
+                },
+                {
+                  "sentence": "Do you like go out?",
+                  "correct": false,
+                  "fix": "Do you like going out?",
+                  "explanation": "going out."
+                },
+                {
+                  "sentence": "I love sleeping ing.",
+                  "correct": false,
+                  "fix": "I love sleeping.",
+                  "explanation": "Only one -ing."
+                },
+                {
+                  "sentence": "She likes swiming.",
+                  "correct": false,
+                  "fix": "She likes swimming.",
+                  "explanation": "Spelling: swimming (double m)."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "bike riding",
+                  "image": "/img/activities/bike-riding.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"bike riding\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Bike riding\" → Outdoors."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"bike riding\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Bike riding\" → Exercise / sport."
+                    }
+                  ]
+                },
+                {
+                  "word": "cleaning",
+                  "image": "/img/activities/cleaning.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"cleaning\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Cleaning\" → At home."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"cleaning\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Cleaning\" → Housework / chores."
+                    }
+                  ]
+                },
+                {
+                  "word": "cooking",
+                  "image": "/img/activities/cooking.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"cooking\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Cooking\" → At home."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"cooking\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Cooking\" → Housework / chores."
+                    }
+                  ]
+                },
+                {
+                  "word": "dancing",
+                  "image": "/img/activities/dancing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"dancing\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Dancing\" → Both inside and outside."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"dancing\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Dancing\" → Social (with people)."
+                    }
+                  ]
+                },
+                {
+                  "word": "going out",
+                  "image": "/img/activities/going-out.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"going out\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Going out\" → In town / in a shop."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"going out\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Going out\" → Social (with people)."
+                    }
+                  ]
+                },
+                {
+                  "word": "hiking",
+                  "image": "/img/activities/hiking.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"hiking\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Hiking\" → Outdoors."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"hiking\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Hiking\" → Exercise / sport."
+                    }
+                  ]
+                },
+                {
+                  "word": "listening to music",
+                  "image": "/img/activities/listening-to-music.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"listening to music\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Listening to music\" → Both inside and outside."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"listening to music\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Listening to music\" → Relaxing."
+                    }
+                  ]
+                },
+                {
+                  "word": "meeting friends",
+                  "image": "/img/activities/meeting-friends.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"meeting friends\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Meeting friends\" → Both inside and outside."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"meeting friends\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Meeting friends\" → Social (with people)."
+                    }
+                  ]
+                },
+                {
+                  "word": "reading",
+                  "image": "/img/activities/reading.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"reading\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Reading\" → Both inside and outside."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"reading\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Reading\" → Relaxing."
+                    }
+                  ]
+                },
+                {
+                  "word": "running",
+                  "image": "/img/activities/running.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"running\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Running\" → Outdoors."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"running\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Running\" → Exercise / sport."
+                    }
+                  ]
+                },
+                {
+                  "word": "shopping",
+                  "image": "/img/activities/shopping.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"shopping\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Shopping\" → In town / in a shop."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"shopping\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Shopping\" → Social (with people)."
+                    }
+                  ]
+                },
+                {
+                  "word": "sleeping",
+                  "image": "/img/activities/sleeping.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"sleeping\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Sleeping\" → At home."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"sleeping\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Sleeping\" → Relaxing."
+                    }
+                  ]
+                },
+                {
+                  "word": "swimming",
+                  "image": "/img/activities/swimming.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"swimming\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Swimming\" → Outdoors."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"swimming\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Swimming\" → Exercise / sport."
+                    }
+                  ]
+                },
+                {
+                  "word": "watching TV / movies",
+                  "image": "/img/activities/watching-tv-movies.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Where do people usually do \"watching TV / movies\"?",
+                      "options": [
+                        "Outdoors",
+                        "At home",
+                        "In town / in a shop",
+                        "Both inside and outside"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Watching TV / movies\" → At home."
+                    },
+                    {
+                      "prompt": "What kind of activity is \"watching TV / movies\"?",
+                      "options": [
+                        "Exercise / sport",
+                        "Relaxing",
+                        "Housework / chores",
+                        "Social (with people)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Watching TV / movies\" → Relaxing."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "I love swimming in the ocean.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "She goes hiking on Sundays.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "We like meeting friends on Friday night.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "He hates cleaning the kitchen.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I don’t like bike riding. I hate bikes.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "They like watching TV in the evening.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I need goggles and a swimsuit. I go every morning before work.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What activity is it?",
+                  "options": [
+                    "cooking",
+                    "running",
+                    "shopping",
+                    "swimming"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "I put on my sneakers and go to the park. Thirty minutes, every day.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What activity is it?",
+                  "options": [
+                    "cleaning",
+                    "sleeping",
+                    "reading",
+                    "running"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "I take my credit card and go to the mall. I love clothes!",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What activity is it?",
+                  "options": [
+                    "dancing",
+                    "hiking",
+                    "cooking",
+                    "shopping"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "Tom likes reading and listening to music, but he hates cleaning.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What does Tom hate?",
+                  "options": [
+                    "cleaning",
+                    "dancing",
+                    "reading",
+                    "listening to music"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "On Saturdays we go out, we dance salsa and we meet friends.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "When do they go out?",
+                  "options": [
+                    "On Saturdays",
+                    "Every morning",
+                    "On Mondays",
+                    "On Fridays"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "My sister loves cooking. She makes dinner for us every night.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What does the sister love?",
+                  "options": [
+                    "shopping",
+                    "cleaning",
+                    "swimming",
+                    "cooking"
+                  ],
+                  "answer": 3
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "My Weekend",
+                  "situation": "Tell your partner three activities you do on the weekend.",
+                  "mandatory": [
+                    "I like",
+                    "I love",
+                    "-ing"
+                  ],
+                  "taboo": [
+                    "Spanish"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Likes and Hates",
+                  "situation": "Say two activities you love and two you hate. Explain why.",
+                  "mandatory": [
+                    "love",
+                    "hate",
+                    "because"
+                  ],
+                  "taboo": [
+                    "no",
+                    "yes"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "What Do You Need?",
+                  "situation": "Your partner says an activity. Say what objects you need for it.",
+                  "mandatory": [
+                    "I need",
+                    "for",
+                    "and"
+                  ],
+                  "taboo": [
+                    "thing"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Free Afternoon",
+                  "situation": "Invite your partner to do an activity this afternoon. Agree on one.",
+                  "mandatory": [
+                    "Do you like",
+                    "Let’s",
+                    "OK"
+                  ],
+                  "taboo": [
+                    "maybe"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Guess the Activity",
+                  "situation": "Describe an activity without saying its name. Your partner guesses.",
+                  "mandatory": [
+                    "you do it",
+                    "with",
+                    "in"
+                  ],
+                  "taboo": [
+                    "swimming",
+                    "running"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Family Activities",
+                  "situation": "Say what each person in your family likes doing.",
+                  "mandatory": [
+                    "my mother",
+                    "my father",
+                    "likes"
+                  ],
+                  "taboo": [
+                    "they"
+                  ],
+                  "seconds": 60
+                }
+              ]
+            },
+            {
+              "id": "L1U5T6",
+              "name": "5C - Grammar: Object Pronouns",
+              "steal": [
+                {
+                  "prompt": "The object of a sentence comes ___ the verb.",
+                  "options": [
+                    "without",
+                    "after",
+                    "instead of",
+                    "before"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "\"I like cookies.\" The object is ___.",
+                  "options": [
+                    "I like",
+                    "cookies",
+                    "I",
+                    "like"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "\"Ana calls her sister every week.\" The object is ___.",
+                  "options": [
+                    "her sister",
+                    "Ana",
+                    "every week",
+                    "calls"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Emily is a really nice person. I like ___.",
+                  "options": [
+                    "him",
+                    "it",
+                    "she",
+                    "her"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Fruit juice is good for you. I drink ___ for breakfast.",
+                  "options": [
+                    "them",
+                    "they",
+                    "him",
+                    "it"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "I'm here. Can you see ___?",
+                  "options": [
+                    "my",
+                    "me",
+                    "us",
+                    "I"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "You're friendly. I like ___.",
+                  "options": [
+                    "your",
+                    "him",
+                    "me",
+                    "you"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Paul's a doctor. We work with ___.",
+                  "options": [
+                    "him",
+                    "her",
+                    "his",
+                    "he"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Who is Karen? I don't know ___.",
+                  "options": [
+                    "it",
+                    "she",
+                    "her",
+                    "him"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I love hiking. Do you like ___?",
+                  "options": [
+                    "them",
+                    "him",
+                    "she",
+                    "it"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We're at work. Call ___ if you have a problem.",
+                  "options": [
+                    "us",
+                    "our",
+                    "we",
+                    "them"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "You and Ben are only 12 years old. Your parents take care of ___.",
+                  "options": [
+                    "your",
+                    "him",
+                    "us",
+                    "you"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "I have three cats. I love ___!",
+                  "options": [
+                    "it",
+                    "they",
+                    "them",
+                    "him"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "The object pronoun for \"I\" is ___.",
+                  "options": [
+                    "me",
+                    "my",
+                    "mine",
+                    "I"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "The object pronoun for \"he\" is ___.",
+                  "options": [
+                    "he",
+                    "his",
+                    "him",
+                    "her"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "The object pronoun for \"she\" is ___.",
+                  "options": [
+                    "hers",
+                    "him",
+                    "her",
+                    "she"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "The object pronoun for \"we\" is ___.",
+                  "options": [
+                    "we",
+                    "us",
+                    "our",
+                    "them"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "The object pronoun for \"they\" is ___.",
+                  "options": [
+                    "their",
+                    "they",
+                    "them",
+                    "us"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Which pronouns are the same as subject and object?",
+                  "options": [
+                    "I and we",
+                    "they and we",
+                    "he and she",
+                    "you and it"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Look! After prepositions we always use ___ pronouns.",
+                  "options": [
+                    "subject",
+                    "object",
+                    "possessive",
+                    "no"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Can you come with ___?",
+                  "options": [
+                    "me",
+                    "I",
+                    "my",
+                    "we"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Where's Paul? I want to talk to ___.",
+                  "options": [
+                    "his",
+                    "her",
+                    "he",
+                    "him"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "Listen to I.",
+                    "Listen to me.",
+                    "Listen me to.",
+                    "Listen to my."
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "She calls they every week.",
+                    "She calls them every week.",
+                    "She calls their every week.",
+                    "She them calls every week."
+                  ],
+                  "answer": 1
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "Emily is a really nice person. I like her.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Fruit juice is good for you. I drink it for breakfast.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I'm here. Can you see me?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Paul's a doctor. We work with him.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Who is Karen? I don't know her.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We're at work. Call us if you have a problem.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Your parents take care of you.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I have three cats. I love them!",
+                  "correct": true
+                },
+                {
+                  "sentence": "Can you come with me?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Where's Paul? I want to talk to him.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I love hiking. Do you like it?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Emily is nice. I like she.",
+                  "correct": false,
+                  "fix": "I like her.",
+                  "explanation": "Object: her."
+                },
+                {
+                  "sentence": "Can you see I?",
+                  "correct": false,
+                  "fix": "Can you see me?",
+                  "explanation": "Object: me."
+                },
+                {
+                  "sentence": "We work with he.",
+                  "correct": false,
+                  "fix": "We work with him.",
+                  "explanation": "After a preposition: him."
+                },
+                {
+                  "sentence": "I don't know she.",
+                  "correct": false,
+                  "fix": "I don't know her.",
+                  "explanation": "Object: her."
+                },
+                {
+                  "sentence": "Call we if you have a problem.",
+                  "correct": false,
+                  "fix": "Call us if you have a problem.",
+                  "explanation": "Object: us."
+                },
+                {
+                  "sentence": "I have three cats. I love they!",
+                  "correct": false,
+                  "fix": "I love them!",
+                  "explanation": "Object: them."
+                },
+                {
+                  "sentence": "Can you come with I?",
+                  "correct": false,
+                  "fix": "Can you come with me?",
+                  "explanation": "Look! After prepositions: me."
+                },
+                {
+                  "sentence": "I want to talk to he.",
+                  "correct": false,
+                  "fix": "I want to talk to him.",
+                  "explanation": "After to: him."
+                },
+                {
+                  "sentence": "Fruit juice is good. I drink him for breakfast.",
+                  "correct": false,
+                  "fix": "I drink it for breakfast.",
+                  "explanation": "Things → it."
+                },
+                {
+                  "sentence": "Your parents take care of your.",
+                  "correct": false,
+                  "fix": "Your parents take care of you.",
+                  "explanation": "Object: you, not your."
+                },
+                {
+                  "sentence": "Me like cookies.",
+                  "correct": false,
+                  "fix": "I like cookies.",
+                  "explanation": "Subject: I."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "I → me: Can you see me?",
+                  "image": "/img/activities/me.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"I → me: Can you see me?\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I → me: Can you see me?\" → I / we."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"I → me: Can you see me?\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I → me: Can you see me?\" → After the verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "you → you: I like you.",
+                  "image": "/img/activities/you-obj.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"you → you: I like you.\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"You → you: I like you.\" → you."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"you → you: I like you.\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"You → you: I like you.\" → It is the same word (you / it)."
+                    }
+                  ]
+                },
+                {
+                  "word": "he → him: We work with him.",
+                  "image": "/img/activities/him.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"he → him: We work with him.\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"He → him: We work with him.\" → he / she / it."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"he → him: We work with him.\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"He → him: We work with him.\" → After a preposition."
+                    }
+                  ]
+                },
+                {
+                  "word": "she → her: I don't know her.",
+                  "image": "/img/activities/her.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"she → her: I don't know her.\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"She → her: I don't know her.\" → he / she / it."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"she → her: I don't know her.\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"She → her: I don't know her.\" → After the verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "it → it: Do you like it?",
+                  "image": "/img/activities/it.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"it → it: Do you like it?\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"It → it: Do you like it?\" → he / she / it."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"it → it: Do you like it?\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"It → it: Do you like it?\" → It is the same word (you / it)."
+                    }
+                  ]
+                },
+                {
+                  "word": "we → us: Call us if you have a problem.",
+                  "image": "/img/activities/us.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"we → us: Call us if you have a problem.\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"We → us: Call us if you have a problem.\" → I / we."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"we → us: Call us if you have a problem.\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"We → us: Call us if you have a problem.\" → After the verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "they → them: I love them!",
+                  "image": "/img/activities/them.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"they → them: I love them!\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"They → them: I love them!\" → they."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"they → them: I love them!\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"They → them: I love them!\" → After the verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "Can you come with me?",
+                  "image": "/img/activities/preposition.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"Can you come with me?\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Can you come with me?\" → I / we."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"Can you come with me?\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Can you come with me?\" → After a preposition."
+                    }
+                  ]
+                },
+                {
+                  "word": "I want to talk to him.",
+                  "image": "/img/activities/preposition.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"I want to talk to him.\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"I want to talk to him.\" → he / she / it."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"I want to talk to him.\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"I want to talk to him.\" → After a preposition."
+                    }
+                  ]
+                },
+                {
+                  "word": "Your parents take care of you.",
+                  "image": "/img/activities/you-obj.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"Your parents take care of you.\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Your parents take care of you.\" → you."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"Your parents take care of you.\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Your parents take care of you.\" → After a preposition."
+                    }
+                  ]
+                },
+                {
+                  "word": "Emily is nice. I like her.",
+                  "image": "/img/activities/her.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"Emily is nice. I like her.\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Emily is nice. I like her.\" → he / she / it."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"Emily is nice. I like her.\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Emily is nice. I like her.\" → After the verb."
+                    }
+                  ]
+                },
+                {
+                  "word": "They are my friends.",
+                  "image": "/img/activities/them.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which subject pronoun matches the object pronoun in \"They are my friends.\"?",
+                      "options": [
+                        "I / we",
+                        "you",
+                        "he / she / it",
+                        "they"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"They are my friends.\" → they."
+                    },
+                    {
+                      "prompt": "Where is the object pronoun in \"They are my friends.\"?",
+                      "options": [
+                        "After the verb",
+                        "After a preposition",
+                        "Subject (not object)",
+                        "It is the same word (you / it)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"They are my friends.\" → Subject (not object)."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "Emily is a really nice person. I like her.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I’m here. Can you see me?",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Paul’s a doctor. We work with him.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "We’re at work. Call us if you have a problem.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I have three cats. I love them!",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Where’s Paul? I want to talk to him.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Who is Karen? I don’t know her.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Which object pronoun did you hear?",
+                  "options": [
+                    "them",
+                    "her",
+                    "me",
+                    "him"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "I love hiking. Do you like it?",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What does \"it\" refer to?",
+                  "options": [
+                    "Paul",
+                    "Emily",
+                    "the cats",
+                    "hiking"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "You and Ben are only 12. Your parents take care of you.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Who takes care of them?",
+                  "options": [
+                    "the teacher",
+                    "their parents",
+                    "Ben",
+                    "Karen"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Fruit juice is good for you. I drink it for breakfast.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What does \"it\" refer to?",
+                  "options": [
+                    "breakfast",
+                    "you",
+                    "coffee",
+                    "fruit juice"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "Can you come with me? I want to buy a gift for my sister.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Which pronoun comes after \"with\"?",
+                  "options": [
+                    "me",
+                    "her",
+                    "us",
+                    "I"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "My brothers live in Lima. I call them every Sunday.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Who does the speaker call?",
+                  "options": [
+                    "his brothers",
+                    "his parents",
+                    "Paul",
+                    "his sister"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "People I Like",
+                  "situation": "Talk about three people you like and say why. Use him / her / them.",
+                  "mandatory": [
+                    "I like",
+                    "him",
+                    "her"
+                  ],
+                  "taboo": [
+                    "he",
+                    "she"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Lost Phone",
+                  "situation": "You can’t find your phone. Ask your partner to help you find it.",
+                  "mandatory": [
+                    "help me",
+                    "it",
+                    "Can you"
+                  ],
+                  "taboo": [
+                    "phone"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Talk to the Boss",
+                  "situation": "You want to talk to your boss. Ask the receptionist where he is.",
+                  "mandatory": [
+                    "talk to him",
+                    "Where is",
+                    "with me"
+                  ],
+                  "taboo": [
+                    "boss"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "My Pets",
+                  "situation": "Describe your pets or your favorite animals and what you do for them.",
+                  "mandatory": [
+                    "them",
+                    "take care of",
+                    "love"
+                  ],
+                  "taboo": [
+                    "they"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Come With Me",
+                  "situation": "Invite your partner to do something with you this weekend.",
+                  "mandatory": [
+                    "with me",
+                    "us",
+                    "Can you"
+                  ],
+                  "taboo": [
+                    "I"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Who Is That?",
+                  "situation": "Point to people in the class and say if you know them.",
+                  "mandatory": [
+                    "know him",
+                    "know her",
+                    "don’t know"
+                  ],
+                  "taboo": [
+                    "name"
+                  ],
+                  "seconds": 45
+                }
+              ]
             }
           ]
         },
