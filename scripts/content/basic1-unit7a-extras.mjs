@@ -1,0 +1,92 @@
+// Extra topic for Basic 1 / Unit 7 taken from the coursebook page 7A Simple past: be.
+// (7B / 7C live in basic1-unit7-extras.mjs and basic1-unit7c-extras.mjs.) Listening / speaking cards live in listening-speaking.mjs.
+const img = (name) => `/img/past-be/${name}.svg`
+
+const pictureSorts = {
+  form: {
+    prompt: 'Which form of be is in "{word}"?',
+    options: ['was', 'were', "wasn't", "weren't"],
+    explain: '"{Word}" → {value}.',
+  },
+  type: {
+    prompt: 'What kind of sentence is "{word}"?',
+    options: ['Affirmative (+)', 'Negative (−)', 'Question (?)', 'Short answer (Y/N)'],
+    explain: '"{Word}" → {value}.',
+  },
+}
+
+const pictures = [
+  ['Marilyn Monroe was an actor.', img('was'), { form: 'was', type: 'Affirmative (+)' }],
+  ['I was in New York yesterday.', img('was'), { form: 'was', type: 'Affirmative (+)' }],
+  ['The people were very friendly.', img('were'), { form: 'were', type: 'Affirmative (+)' }],
+  ['They were singers.', img('were'), { form: 'were', type: 'Affirmative (+)' }],
+  ["I wasn't at home last night.", img('wasnt'), { form: "wasn't", type: 'Negative (−)' }],
+  ["It wasn't a good movie.", img('wasnt'), { form: "wasn't", type: 'Negative (−)' }],
+  ["The Beatles weren't from Manchester.", img('werent'), { form: "weren't", type: 'Negative (−)' }],
+  ["We weren't at home yesterday.", img('werent'), { form: "weren't", type: 'Negative (−)' }],
+  ['Was the teacher late for class?', img('q-was'), { form: 'was', type: 'Question (?)' }],
+  ['Was she at school?', img('q-was'), { form: 'was', type: 'Question (?)' }],
+  ['Were you cold at work today?', img('q-were'), { form: 'were', type: 'Question (?)' }],
+  ['Were they Mexican?', img('q-were'), { form: 'were', type: 'Question (?)' }],
+  ['Yes, she was. / No, she wasn’t.', img('yes-no'), { form: 'was', type: 'Short answer (Y/N)' }],
+  ['Yes, they were. / No, they weren’t.', img('yes-no'), { form: 'were', type: 'Short answer (Y/N)' }],
+  ['yesterday, last night (past time)', img('past'), { form: 'was', type: 'Affirmative (+)' }],
+]
+
+export default {
+  '7A - Grammar: Simple Past: be (was / were)': {
+    pictureSorts,
+    pictures,
+    q: [
+      ['We use the simple past of be to talk about ___.', ['situations in the past', 'plans', 'routines', 'the future'], 0],
+      ['The affirmative simple past forms of be are ___.', ['was and were', 'am and is', 'is and are', 'did and do'], 0],
+      ['Marilyn Monroe ___ an actor. She ___ American.', ['was / was', 'were / were', 'is / is', 'was / were'], 0],
+      ['I ___ in New York yesterday.', ['was', 'were', 'am', 'did'], 0],
+      ['The people ___ very friendly.', ['were', 'was', 'are', 'did'], 0],
+      ['The negative forms are ___.', ["wasn't and weren't", "isn't and aren't", "didn't and don't", "not was and not were"], 0],
+      ["I ___ at home last night.", ["wasn't", "weren't", "didn't", "am not"], 0],
+      ["The Beatles ___ from Manchester.", ["weren't", "wasn't", "didn't", "aren't"], 0],
+      ['We form questions with ___ + subject.', ['was / were', 'do / does', 'did', 'is / are'], 0],
+      ['___ the teacher late for class?', ['Was', 'Were', 'Did', 'Is'], 0],
+      ['___ you cold at work today?', ['Were', 'Was', 'Did', 'Are'], 0],
+      ['I ___ happy.', ['was', 'were', 'am', 'did'], 0],
+      ['They ___ singers.', ['were', 'was', 'are', 'did'], 0],
+      ["It ___ a good movie.", ["wasn't", "weren't", "didn't", "isn't"], 0],
+      ["We ___ at home yesterday.", ["weren't", "wasn't", "didn't", "aren't"], 0],
+      ['___ she at school?', ['Was', 'Were', 'Did', 'Is'], 0],
+      ['___ they Mexican?', ['Were', 'Was', 'Did', 'Are'], 0],
+      ['Was she at school? — ___', ['Yes, she was.', 'Yes, she were.', 'Yes, she did.', 'Yes, she is.'], 0],
+      ['Were they Mexican? — ___', ["No, they weren't.", "No, they wasn't.", "No, they didn't.", "No, they aren't."], 0],
+      ['Which subjects use was?', ['I / he / she / it', 'you / we / they', 'you / they', 'we / they'], 0],
+      ['Which subjects use were?', ['you / we / they', 'I / he / she / it', 'I / you', 'he / she / it'], 0],
+      ["wasn't = ___", ['was not', 'were not', 'did not', 'is not'], 0],
+      ["weren't = ___", ['were not', 'was not', 'did not', 'are not'], 0],
+      ['Which is correct?', ['Were you tired yesterday?', 'Was you tired yesterday?', 'Did you were tired yesterday?', 'You were tired yesterday?'], 0],
+      ['Which is correct?', ["He wasn't at work.", "He weren't at work.", "He didn't was at work.", "He not was at work."], 0],
+    ],
+    s: [
+      ['Marilyn Monroe was an actor. She was American.', true],
+      ['I was in New York yesterday. The people were very friendly.', true],
+      ["I wasn't at home last night.", true],
+      ["The Beatles weren't from Manchester.", true],
+      ['Was the teacher late for class?', true],
+      ['Were you cold at work today?', true],
+      ['I was happy.', true],
+      ['They were singers.', true],
+      ["It wasn't a good movie.", true],
+      ["We weren't at home yesterday.", true],
+      ['Was she at school? Yes, she was.', true],
+      ["Were they Mexican? No, they weren't.", true],
+      ['Marilyn Monroe were an actor.', false, 'Marilyn Monroe was an actor.', 'she → was.'],
+      ['The people was very friendly.', false, 'The people were very friendly.', 'they → were.'],
+      ["I weren't at home last night.", false, "I wasn't at home last night.", "I → wasn't."],
+      ["The Beatles wasn't from Manchester.", false, "The Beatles weren't from Manchester.", "they → weren't."],
+      ['Did the teacher was late for class?', false, 'Was the teacher late for class?', 'Was + subject (no did).'],
+      ['You were cold at work today?', false, 'Were you cold at work today?', 'Were before the subject.'],
+      ['Was she at school? Yes, she were.', false, 'Was she at school? Yes, she was.', 'she → was.'],
+      ["Were they Mexican? No, they wasn't.", false, "Were they Mexican? No, they weren't.", "they → weren't."],
+      ['It not was a good movie.', false, "It wasn't a good movie.", "wasn't = was not."],
+      ['We was at home yesterday.', false, 'We were at home yesterday.', 'we → were.'],
+    ],
+  },
+}

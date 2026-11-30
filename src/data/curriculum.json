@@ -23919,6 +23919,984 @@
             },
             {
               "id": "L1U7T3",
+              "name": "7A - Grammar: Simple Past: be (was / were)",
+              "steal": [
+                {
+                  "prompt": "We use the simple past of be to talk about ___.",
+                  "options": [
+                    "routines",
+                    "plans",
+                    "the future",
+                    "situations in the past"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "The affirmative simple past forms of be are ___.",
+                  "options": [
+                    "was and were",
+                    "am and is",
+                    "is and are",
+                    "did and do"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Marilyn Monroe ___ an actor. She ___ American.",
+                  "options": [
+                    "is / is",
+                    "was / were",
+                    "was / was",
+                    "were / were"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I ___ in New York yesterday.",
+                  "options": [
+                    "was",
+                    "did",
+                    "were",
+                    "am"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "The people ___ very friendly.",
+                  "options": [
+                    "are",
+                    "were",
+                    "did",
+                    "was"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "The negative forms are ___.",
+                  "options": [
+                    "didn't and don't",
+                    "isn't and aren't",
+                    "not was and not were",
+                    "wasn't and weren't"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "I ___ at home last night.",
+                  "options": [
+                    "am not",
+                    "didn't",
+                    "weren't",
+                    "wasn't"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "The Beatles ___ from Manchester.",
+                  "options": [
+                    "aren't",
+                    "didn't",
+                    "wasn't",
+                    "weren't"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We form questions with ___ + subject.",
+                  "options": [
+                    "did",
+                    "was / were",
+                    "do / does",
+                    "is / are"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ the teacher late for class?",
+                  "options": [
+                    "Did",
+                    "Was",
+                    "Is",
+                    "Were"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ you cold at work today?",
+                  "options": [
+                    "Did",
+                    "Was",
+                    "Were",
+                    "Are"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I ___ happy.",
+                  "options": [
+                    "did",
+                    "were",
+                    "am",
+                    "was"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "They ___ singers.",
+                  "options": [
+                    "were",
+                    "was",
+                    "did",
+                    "are"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "It ___ a good movie.",
+                  "options": [
+                    "didn't",
+                    "isn't",
+                    "wasn't",
+                    "weren't"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "We ___ at home yesterday.",
+                  "options": [
+                    "aren't",
+                    "weren't",
+                    "wasn't",
+                    "didn't"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ she at school?",
+                  "options": [
+                    "Did",
+                    "Was",
+                    "Were",
+                    "Is"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ they Mexican?",
+                  "options": [
+                    "Was",
+                    "Did",
+                    "Are",
+                    "Were"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Was she at school? — ___",
+                  "options": [
+                    "Yes, she was.",
+                    "Yes, she is.",
+                    "Yes, she did.",
+                    "Yes, she were."
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Were they Mexican? — ___",
+                  "options": [
+                    "No, they wasn't.",
+                    "No, they didn't.",
+                    "No, they aren't.",
+                    "No, they weren't."
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Which subjects use was?",
+                  "options": [
+                    "I / he / she / it",
+                    "we / they",
+                    "you / we / they",
+                    "you / they"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Which subjects use were?",
+                  "options": [
+                    "he / she / it",
+                    "you / we / they",
+                    "I / you",
+                    "I / he / she / it"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "wasn't = ___",
+                  "options": [
+                    "was not",
+                    "is not",
+                    "were not",
+                    "did not"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "weren't = ___",
+                  "options": [
+                    "was not",
+                    "are not",
+                    "did not",
+                    "were not"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "Was you tired yesterday?",
+                    "Were you tired yesterday?",
+                    "Did you were tired yesterday?",
+                    "You were tired yesterday?"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Which is correct?",
+                  "options": [
+                    "He weren't at work.",
+                    "He wasn't at work.",
+                    "He didn't was at work.",
+                    "He not was at work."
+                  ],
+                  "answer": 1
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "Marilyn Monroe was an actor. She was American.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I was in New York yesterday. The people were very friendly.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I wasn't at home last night.",
+                  "correct": true
+                },
+                {
+                  "sentence": "The Beatles weren't from Manchester.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Was the teacher late for class?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Were you cold at work today?",
+                  "correct": true
+                },
+                {
+                  "sentence": "I was happy.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They were singers.",
+                  "correct": true
+                },
+                {
+                  "sentence": "It wasn't a good movie.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We weren't at home yesterday.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Was she at school? Yes, she was.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Were they Mexican? No, they weren't.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Marilyn Monroe were an actor.",
+                  "correct": false,
+                  "fix": "Marilyn Monroe was an actor.",
+                  "explanation": "she → was."
+                },
+                {
+                  "sentence": "The people was very friendly.",
+                  "correct": false,
+                  "fix": "The people were very friendly.",
+                  "explanation": "they → were."
+                },
+                {
+                  "sentence": "I weren't at home last night.",
+                  "correct": false,
+                  "fix": "I wasn't at home last night.",
+                  "explanation": "I → wasn't."
+                },
+                {
+                  "sentence": "The Beatles wasn't from Manchester.",
+                  "correct": false,
+                  "fix": "The Beatles weren't from Manchester.",
+                  "explanation": "they → weren't."
+                },
+                {
+                  "sentence": "Did the teacher was late for class?",
+                  "correct": false,
+                  "fix": "Was the teacher late for class?",
+                  "explanation": "Was + subject (no did)."
+                },
+                {
+                  "sentence": "You were cold at work today?",
+                  "correct": false,
+                  "fix": "Were you cold at work today?",
+                  "explanation": "Were before the subject."
+                },
+                {
+                  "sentence": "Was she at school? Yes, she were.",
+                  "correct": false,
+                  "fix": "Was she at school? Yes, she was.",
+                  "explanation": "she → was."
+                },
+                {
+                  "sentence": "Were they Mexican? No, they wasn't.",
+                  "correct": false,
+                  "fix": "Were they Mexican? No, they weren't.",
+                  "explanation": "they → weren't."
+                },
+                {
+                  "sentence": "It not was a good movie.",
+                  "correct": false,
+                  "fix": "It wasn't a good movie.",
+                  "explanation": "wasn't = was not."
+                },
+                {
+                  "sentence": "We was at home yesterday.",
+                  "correct": false,
+                  "fix": "We were at home yesterday.",
+                  "explanation": "we → were."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "Marilyn Monroe was an actor.",
+                  "image": "/img/past-be/was.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"Marilyn Monroe was an actor.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Marilyn Monroe was an actor.\" → was."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"Marilyn Monroe was an actor.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Marilyn Monroe was an actor.\" → Affirmative (+)."
+                    }
+                  ]
+                },
+                {
+                  "word": "I was in New York yesterday.",
+                  "image": "/img/past-be/was.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"I was in New York yesterday.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I was in New York yesterday.\" → was."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"I was in New York yesterday.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I was in New York yesterday.\" → Affirmative (+)."
+                    }
+                  ]
+                },
+                {
+                  "word": "The people were very friendly.",
+                  "image": "/img/past-be/were.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"The people were very friendly.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"The people were very friendly.\" → were."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"The people were very friendly.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"The people were very friendly.\" → Affirmative (+)."
+                    }
+                  ]
+                },
+                {
+                  "word": "They were singers.",
+                  "image": "/img/past-be/were.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"They were singers.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"They were singers.\" → were."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"They were singers.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"They were singers.\" → Affirmative (+)."
+                    }
+                  ]
+                },
+                {
+                  "word": "I wasn't at home last night.",
+                  "image": "/img/past-be/wasnt.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"I wasn't at home last night.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"I wasn't at home last night.\" → wasn't."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"I wasn't at home last night.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"I wasn't at home last night.\" → Negative (−)."
+                    }
+                  ]
+                },
+                {
+                  "word": "It wasn't a good movie.",
+                  "image": "/img/past-be/wasnt.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"It wasn't a good movie.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"It wasn't a good movie.\" → wasn't."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"It wasn't a good movie.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"It wasn't a good movie.\" → Negative (−)."
+                    }
+                  ]
+                },
+                {
+                  "word": "The Beatles weren't from Manchester.",
+                  "image": "/img/past-be/werent.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"The Beatles weren't from Manchester.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"The Beatles weren't from Manchester.\" → weren't."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"The Beatles weren't from Manchester.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"The Beatles weren't from Manchester.\" → Negative (−)."
+                    }
+                  ]
+                },
+                {
+                  "word": "We weren't at home yesterday.",
+                  "image": "/img/past-be/werent.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"We weren't at home yesterday.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"We weren't at home yesterday.\" → weren't."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"We weren't at home yesterday.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"We weren't at home yesterday.\" → Negative (−)."
+                    }
+                  ]
+                },
+                {
+                  "word": "Was the teacher late for class?",
+                  "image": "/img/past-be/q-was.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"Was the teacher late for class?\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Was the teacher late for class?\" → was."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"Was the teacher late for class?\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Was the teacher late for class?\" → Question (?)."
+                    }
+                  ]
+                },
+                {
+                  "word": "Was she at school?",
+                  "image": "/img/past-be/q-was.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"Was she at school?\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Was she at school?\" → was."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"Was she at school?\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Was she at school?\" → Question (?)."
+                    }
+                  ]
+                },
+                {
+                  "word": "Were you cold at work today?",
+                  "image": "/img/past-be/q-were.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"Were you cold at work today?\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Were you cold at work today?\" → were."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"Were you cold at work today?\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Were you cold at work today?\" → Question (?)."
+                    }
+                  ]
+                },
+                {
+                  "word": "Were they Mexican?",
+                  "image": "/img/past-be/q-were.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"Were they Mexican?\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Were they Mexican?\" → were."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"Were they Mexican?\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Were they Mexican?\" → Question (?)."
+                    }
+                  ]
+                },
+                {
+                  "word": "Yes, she was. / No, she wasn’t.",
+                  "image": "/img/past-be/yes-no.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"Yes, she was. / No, she wasn’t.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Yes, she was. / No, she wasn’t.\" → was."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"Yes, she was. / No, she wasn’t.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Yes, she was. / No, she wasn’t.\" → Short answer (Y/N)."
+                    }
+                  ]
+                },
+                {
+                  "word": "Yes, they were. / No, they weren’t.",
+                  "image": "/img/past-be/yes-no.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"Yes, they were. / No, they weren’t.\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Yes, they were. / No, they weren’t.\" → were."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"Yes, they were. / No, they weren’t.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Yes, they were. / No, they weren’t.\" → Short answer (Y/N)."
+                    }
+                  ]
+                },
+                {
+                  "word": "yesterday, last night (past time)",
+                  "image": "/img/past-be/past.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of be is in \"yesterday, last night (past time)\"?",
+                      "options": [
+                        "was",
+                        "were",
+                        "wasn't",
+                        "weren't"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Yesterday, last night (past time)\" → was."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"yesterday, last night (past time)\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative (−)",
+                        "Question (?)",
+                        "Short answer (Y/N)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Yesterday, last night (past time)\" → Affirmative (+)."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "Marilyn Monroe was an actor.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "The people were very friendly.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I wasn’t at home last night.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "The Beatles weren’t from Manchester.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Was the teacher late for class?",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Were you cold at work today?",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I was in New York yesterday. The weather was cold, but the people were very friendly.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "How was the weather?",
+                  "options": [
+                    "Cold",
+                    "Hot",
+                    "Rainy",
+                    "Friendly"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Was the movie good? — No, it wasn’t. It was very long and the actors weren’t very good.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "How was the movie?",
+                  "options": [
+                    "Funny",
+                    "Long and not good",
+                    "Scary",
+                    "Short and good"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Were you at home last night? — No, I wasn’t. I was at my sister’s house for dinner.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Where was the speaker?",
+                  "options": [
+                    "At her sister’s house",
+                    "At a restaurant",
+                    "At work",
+                    "At home"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "My grandparents were teachers. My grandfather was from Mexico and my grandmother was from Spain.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where was the grandmother from?",
+                  "options": [
+                    "Mexico",
+                    "England",
+                    "Spain",
+                    "Italy"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Was she at school today? — Yes, she was, but she was late because the bus was slow.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Why was she late?",
+                  "options": [
+                    "She was at home",
+                    "The bus was slow",
+                    "The teacher was late",
+                    "She was sick"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "The Beatles were from Liverpool. They weren’t from London or Manchester.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where were the Beatles from?",
+                  "options": [
+                    "London",
+                    "New York",
+                    "Manchester",
+                    "Liverpool"
+                  ],
+                  "answer": 3
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Yesterday",
+                  "situation": "Tell your partner where you were yesterday at three times of the day.",
+                  "mandatory": [
+                    "I was",
+                    "at",
+                    "yesterday"
+                  ],
+                  "taboo": [
+                    "today"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Famous People",
+                  "situation": "Describe two famous people from the past: job, nationality and why they were famous.",
+                  "mandatory": [
+                    "was",
+                    "were",
+                    "famous"
+                  ],
+                  "taboo": [
+                    "is"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Detective",
+                  "situation": "Ask your partner where they were last night and who they were with.",
+                  "mandatory": [
+                    "Were you",
+                    "Where were",
+                    "last night"
+                  ],
+                  "taboo": [
+                    "did"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Bad Movie",
+                  "situation": "Talk about a movie or party that wasn’t good. Say three reasons.",
+                  "mandatory": [
+                    "wasn't",
+                    "weren't",
+                    "because"
+                  ],
+                  "taboo": [
+                    "bad"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "When I Was a Child",
+                  "situation": "Say three things about your childhood: school, friends and favorite things.",
+                  "mandatory": [
+                    "When I was",
+                    "my friends were",
+                    "favorite"
+                  ],
+                  "taboo": [
+                    "now"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Quiz Master",
+                  "situation": "Ask your partner three Was / Were questions about history or celebrities.",
+                  "mandatory": [
+                    "Was",
+                    "Were",
+                    "Yes"
+                  ],
+                  "taboo": [
+                    "answer"
+                  ],
+                  "seconds": 45
+                }
+              ]
+            },
+            {
+              "id": "L1U7T4",
               "name": "7B - Vocabulary: Transportation",
               "steal": [
                 {
@@ -24998,7 +25976,7 @@
               ]
             },
             {
-              "id": "L1U7T4",
+              "id": "L1U7T5",
               "name": "7C - Grammar: Simple Past: Regular Verbs",
               "steal": [
                 {
@@ -26077,7 +27055,7 @@
               ]
             },
             {
-              "id": "L1U7T5",
+              "id": "L1U7T6",
               "name": "7C - Vocabulary: Time Expressions",
               "steal": [
                 {

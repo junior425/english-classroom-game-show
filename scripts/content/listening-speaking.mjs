@@ -860,6 +860,30 @@ export default {
           ['traveled', 'stayed', 'tried'], ['trip', 'vacation'], 60),
       ],
     },
+    '7A - Grammar: Simple Past: be (was / were)': {
+      listening: [
+        dict('Marilyn Monroe was an actor.'),
+        dict('The people were very friendly.', 'en-GB'),
+        dict('I wasn’t at home last night.'),
+        dict('The Beatles weren’t from Manchester.', 'en-GB'),
+        dict('Was the teacher late for class?'),
+        dict('Were you cold at work today?', 'en-GB'),
+        comp('I was in New York yesterday. The weather was cold, but the people were very friendly.', 'en-US', 'How was the weather?', ['Cold', 'Hot', 'Friendly', 'Rainy'], 0),
+        comp('Was the movie good? — No, it wasn’t. It was very long and the actors weren’t very good.', 'en-GB', 'How was the movie?', ['Long and not good', 'Short and good', 'Funny', 'Scary'], 0),
+        comp('Were you at home last night? — No, I wasn’t. I was at my sister’s house for dinner.', 'en-US', 'Where was the speaker?', ['At her sister’s house', 'At home', 'At work', 'At a restaurant'], 0),
+        comp('My grandparents were teachers. My grandfather was from Mexico and my grandmother was from Spain.', 'en-GB', 'Where was the grandmother from?', ['Spain', 'Mexico', 'Italy', 'England'], 0),
+        comp('Was she at school today? — Yes, she was, but she was late because the bus was slow.', 'en-US', 'Why was she late?', ['The bus was slow', 'She was sick', 'She was at home', 'The teacher was late'], 0),
+        comp('The Beatles were from Liverpool. They weren’t from London or Manchester.', 'en-GB', 'Where were the Beatles from?', ['Liverpool', 'London', 'Manchester', 'New York'], 0),
+      ],
+      speaking: [
+        role('Yesterday', 'Tell your partner where you were yesterday at three times of the day.', ['I was', 'at', 'yesterday'], ['today'], 45),
+        role('Famous People', 'Describe two famous people from the past: job, nationality and why they were famous.', ['was', 'were', 'famous'], ['is'], 60),
+        role('Detective', 'Ask your partner where they were last night and who they were with.', ['Were you', 'Where were', 'last night'], ['did'], 60),
+        role('Bad Movie', 'Talk about a movie or party that wasn’t good. Say three reasons.', ["wasn't", "weren't", 'because'], ['bad'], 45),
+        role('When I Was a Child', 'Say three things about your childhood: school, friends and favorite things.', ['When I was', 'my friends were', 'favorite'], ['now'], 60),
+        role('Quiz Master', 'Ask your partner three Was / Were questions about history or celebrities.', ['Was', 'Were', 'Yes'], ['answer'], 45),
+      ],
+    },
     '7C - Vocabulary: Time Expressions': {
       listening: [
         dict('We enjoyed your party last night.'),
