@@ -35309,6 +35309,2094 @@
                   "seconds": 60
                 }
               ]
+            },
+            {
+              "id": "L1U10T5",
+              "name": "10C - Vocabulary: Sports and Games",
+              "steal": [
+                {
+                  "prompt": "We use ___ with sports that use a ball and with games.",
+                  "options": [
+                    "do",
+                    "make",
+                    "go",
+                    "play"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We use ___ with activities that end in -ing.",
+                  "options": [
+                    "have",
+                    "do",
+                    "play",
+                    "go"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "We use ___ with individual activities and sports that don’t use a ball.",
+                  "options": [
+                    "play",
+                    "make",
+                    "do",
+                    "go"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I ___ golf.",
+                  "options": [
+                    "make",
+                    "do",
+                    "play",
+                    "go"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "I ___ sailing.",
+                  "options": [
+                    "do",
+                    "go",
+                    "have",
+                    "play"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "I ___ judo.",
+                  "options": [
+                    "make",
+                    "play",
+                    "go",
+                    "do"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "He usually ___ tennis on the weekend.",
+                  "options": [
+                    "does",
+                    "plays",
+                    "goes",
+                    "makes"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "It’s a beautiful sunny day. Why don’t we ___ hiking?",
+                  "options": [
+                    "do",
+                    "make",
+                    "play",
+                    "go"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "They ___ gymnastics every Monday after school.",
+                  "options": [
+                    "make",
+                    "play",
+                    "go",
+                    "do"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Do you want to ___ chess later?",
+                  "options": [
+                    "play",
+                    "go",
+                    "make",
+                    "do"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Did you ___ bike riding last weekend?",
+                  "options": [
+                    "go",
+                    "do",
+                    "play",
+                    "make"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "She often ___ pilates to relax.",
+                  "options": [
+                    "makes",
+                    "goes",
+                    "plays",
+                    "does"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "I ___ skiing with my parents every winter.",
+                  "options": [
+                    "play",
+                    "do",
+                    "make",
+                    "go"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Do your children ___ a lot of videogames?",
+                  "options": [
+                    "go",
+                    "make",
+                    "do",
+                    "play"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "___ karate (martial art, no ball)",
+                  "options": [
+                    "make",
+                    "do",
+                    "go",
+                    "play"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ yoga (individual, no ball)",
+                  "options": [
+                    "play",
+                    "do",
+                    "make",
+                    "go"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ rock climbing (ends in -ing)",
+                  "options": [
+                    "make",
+                    "go",
+                    "do",
+                    "play"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ running (ends in -ing)",
+                  "options": [
+                    "go",
+                    "do",
+                    "make",
+                    "play"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "___ swimming (ends in -ing)",
+                  "options": [
+                    "go",
+                    "make",
+                    "play",
+                    "do"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "___ baseball (uses a ball)",
+                  "options": [
+                    "go",
+                    "play",
+                    "make",
+                    "do"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ basketball (uses a ball)",
+                  "options": [
+                    "do",
+                    "play",
+                    "go",
+                    "make"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ hockey (team game)",
+                  "options": [
+                    "make",
+                    "play",
+                    "go",
+                    "do"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "___ soccer (uses a ball)",
+                  "options": [
+                    "go",
+                    "do",
+                    "make",
+                    "play"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "___ volleyball (uses a ball)",
+                  "options": [
+                    "go",
+                    "do",
+                    "make",
+                    "play"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Which group is correct?",
+                  "options": [
+                    "go chess, do hockey, play videogames",
+                    "do chess, go hockey, go videogames",
+                    "make chess, make hockey, make videogames",
+                    "play chess, play hockey, play videogames"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Which group is correct?",
+                  "options": [
+                    "play gymnastics, go karate, play yoga",
+                    "go gymnastics, go karate, go yoga",
+                    "make gymnastics, make karate, make yoga",
+                    "do gymnastics, do karate, do yoga"
+                  ],
+                  "answer": 3
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "He usually plays tennis on the weekend.",
+                  "correct": true
+                },
+                {
+                  "sentence": "It’s a beautiful sunny day. Why don’t we go hiking?",
+                  "correct": true
+                },
+                {
+                  "sentence": "They do gymnastics every Monday after school.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Do you want to play chess later?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Did you go bike riding last weekend?",
+                  "correct": true
+                },
+                {
+                  "sentence": "She often does pilates to relax.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I go skiing with my parents every winter.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Do your children play a lot of videogames?",
+                  "correct": true
+                },
+                {
+                  "sentence": "I play golf on Saturdays.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We go sailing in the summer.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My brother does judo and karate.",
+                  "correct": true
+                },
+                {
+                  "sentence": "He usually does tennis on the weekend.",
+                  "correct": false,
+                  "fix": "He usually plays tennis on the weekend.",
+                  "explanation": "Ball sport → play."
+                },
+                {
+                  "sentence": "Why don’t we do hiking?",
+                  "correct": false,
+                  "fix": "Why don’t we go hiking?",
+                  "explanation": "Ends in -ing → go."
+                },
+                {
+                  "sentence": "They play gymnastics every Monday.",
+                  "correct": false,
+                  "fix": "They do gymnastics every Monday.",
+                  "explanation": "Individual, no ball → do."
+                },
+                {
+                  "sentence": "Do you want to go chess later?",
+                  "correct": false,
+                  "fix": "Do you want to play chess later?",
+                  "explanation": "Game → play."
+                },
+                {
+                  "sentence": "Did you play bike riding last weekend?",
+                  "correct": false,
+                  "fix": "Did you go bike riding last weekend?",
+                  "explanation": "Ends in -ing → go."
+                },
+                {
+                  "sentence": "She often makes pilates to relax.",
+                  "correct": false,
+                  "fix": "She often does pilates to relax.",
+                  "explanation": "do pilates."
+                },
+                {
+                  "sentence": "I do skiing with my parents every winter.",
+                  "correct": false,
+                  "fix": "I go skiing with my parents every winter.",
+                  "explanation": "Ends in -ing → go."
+                },
+                {
+                  "sentence": "Do your children do a lot of videogames?",
+                  "correct": false,
+                  "fix": "Do your children play a lot of videogames?",
+                  "explanation": "Games → play."
+                },
+                {
+                  "sentence": "I go yoga every morning.",
+                  "correct": false,
+                  "fix": "I do yoga every morning.",
+                  "explanation": "Individual, no ball → do."
+                },
+                {
+                  "sentence": "We play swimming at the beach.",
+                  "correct": false,
+                  "fix": "We go swimming at the beach.",
+                  "explanation": "Ends in -ing → go."
+                },
+                {
+                  "sentence": "He does soccer with his friends.",
+                  "correct": false,
+                  "fix": "He plays soccer with his friends.",
+                  "explanation": "Ball sport → play."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "do gymnastics",
+                  "image": "/img/sports-10c/do-gymnastics.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"do gymnastics\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do gymnastics\" → do."
+                    },
+                    {
+                      "prompt": "Why does \"do gymnastics\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do gymnastics\" → Individual, no ball → do."
+                    }
+                  ]
+                },
+                {
+                  "word": "do karate",
+                  "image": "/img/sports-10c/do-karate.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"do karate\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do karate\" → do."
+                    },
+                    {
+                      "prompt": "Why does \"do karate\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do karate\" → Individual, no ball → do."
+                    }
+                  ]
+                },
+                {
+                  "word": "do pilates",
+                  "image": "/img/sports-10c/do-pilates.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"do pilates\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do pilates\" → do."
+                    },
+                    {
+                      "prompt": "Why does \"do pilates\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do pilates\" → Individual, no ball → do."
+                    }
+                  ]
+                },
+                {
+                  "word": "do yoga",
+                  "image": "/img/sports-10c/do-yoga.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"do yoga\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do yoga\" → do."
+                    },
+                    {
+                      "prompt": "Why does \"do yoga\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do yoga\" → Individual, no ball → do."
+                    }
+                  ]
+                },
+                {
+                  "word": "do judo",
+                  "image": "/img/sports-10c/judo.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"do judo\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do judo\" → do."
+                    },
+                    {
+                      "prompt": "Why does \"do judo\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Do judo\" → Individual, no ball → do."
+                    }
+                  ]
+                },
+                {
+                  "word": "go bike riding",
+                  "image": "/img/sports-10c/go-bike-riding.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"go bike riding\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go bike riding\" → go."
+                    },
+                    {
+                      "prompt": "Why does \"go bike riding\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go bike riding\" → Ends in -ing → go."
+                    }
+                  ]
+                },
+                {
+                  "word": "go skiing",
+                  "image": "/img/sports-10c/go-skiing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"go skiing\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go skiing\" → go."
+                    },
+                    {
+                      "prompt": "Why does \"go skiing\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go skiing\" → Ends in -ing → go."
+                    }
+                  ]
+                },
+                {
+                  "word": "go rock climbing",
+                  "image": "/img/sports-10c/go-rock-climbing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"go rock climbing\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go rock climbing\" → go."
+                    },
+                    {
+                      "prompt": "Why does \"go rock climbing\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go rock climbing\" → Ends in -ing → go."
+                    }
+                  ]
+                },
+                {
+                  "word": "go running",
+                  "image": "/img/sports-10c/go-running.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"go running\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go running\" → go."
+                    },
+                    {
+                      "prompt": "Why does \"go running\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go running\" → Ends in -ing → go."
+                    }
+                  ]
+                },
+                {
+                  "word": "go swimming",
+                  "image": "/img/sports-10c/go-swimming.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"go swimming\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go swimming\" → go."
+                    },
+                    {
+                      "prompt": "Why does \"go swimming\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go swimming\" → Ends in -ing → go."
+                    }
+                  ]
+                },
+                {
+                  "word": "go sailing",
+                  "image": "/img/sports-10c/go-sailing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"go sailing\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go sailing\" → go."
+                    },
+                    {
+                      "prompt": "Why does \"go sailing\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go sailing\" → Ends in -ing → go."
+                    }
+                  ]
+                },
+                {
+                  "word": "go golfing",
+                  "image": "/img/sports-10c/go-golf.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"go golfing\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go golfing\" → go."
+                    },
+                    {
+                      "prompt": "Why does \"go golfing\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go golfing\" → Ends in -ing → go."
+                    }
+                  ]
+                },
+                {
+                  "word": "play baseball",
+                  "image": "/img/sports-10c/play-baseball.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"play baseball\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play baseball\" → play."
+                    },
+                    {
+                      "prompt": "Why does \"play baseball\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play baseball\" → Ball or game → play."
+                    }
+                  ]
+                },
+                {
+                  "word": "play basketball",
+                  "image": "/img/sports-10c/play-basketball.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"play basketball\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play basketball\" → play."
+                    },
+                    {
+                      "prompt": "Why does \"play basketball\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play basketball\" → Ball or game → play."
+                    }
+                  ]
+                },
+                {
+                  "word": "play chess",
+                  "image": "/img/sports-10c/play-chess.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"play chess\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play chess\" → play."
+                    },
+                    {
+                      "prompt": "Why does \"play chess\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play chess\" → Ball or game → play."
+                    }
+                  ]
+                },
+                {
+                  "word": "play hockey",
+                  "image": "/img/sports-10c/play-hockey.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"play hockey\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play hockey\" → play."
+                    },
+                    {
+                      "prompt": "Why does \"play hockey\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play hockey\" → Ball or game → play."
+                    }
+                  ]
+                },
+                {
+                  "word": "play soccer",
+                  "image": "/img/sports-10c/play-soccer.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"play soccer\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play soccer\" → play."
+                    },
+                    {
+                      "prompt": "Why does \"play soccer\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play soccer\" → Ball or game → play."
+                    }
+                  ]
+                },
+                {
+                  "word": "play tennis",
+                  "image": "/img/sports-10c/play-tennis.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"play tennis\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play tennis\" → play."
+                    },
+                    {
+                      "prompt": "Why does \"play tennis\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play tennis\" → Ball or game → play."
+                    }
+                  ]
+                },
+                {
+                  "word": "play videogames",
+                  "image": "/img/sports-10c/play-videogames.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"play videogames\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play videogames\" → play."
+                    },
+                    {
+                      "prompt": "Why does \"play videogames\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play videogames\" → Ball or game → play."
+                    }
+                  ]
+                },
+                {
+                  "word": "play volleyball",
+                  "image": "/img/sports-10c/play-volleyball.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb goes with \"play volleyball\"?",
+                      "options": [
+                        "go",
+                        "play",
+                        "do",
+                        "make"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play volleyball\" → play."
+                    },
+                    {
+                      "prompt": "Why does \"play volleyball\" take that verb?",
+                      "options": [
+                        "Ends in -ing → go",
+                        "Ball or game → play",
+                        "Individual, no ball → do",
+                        "None (not a sport)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play volleyball\" → Ball or game → play."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "He usually plays tennis on the weekend.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "They do gymnastics every Monday after school.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Did you go bike riding last weekend?",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I go skiing with my parents every winter.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Do you want to play chess later?",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "She often does pilates to relax.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I don’t like team sports. I do yoga in the morning and I go running in the evening.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What does the speaker do in the evening?",
+                  "options": [
+                    "play soccer",
+                    "do yoga",
+                    "go swimming",
+                    "go running"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "My brother plays basketball on Tuesdays and volleyball on Thursdays. On the weekend he goes rock climbing.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What does he do on the weekend?",
+                  "options": [
+                    "play basketball",
+                    "go rock climbing",
+                    "do karate",
+                    "play volleyball"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "It’s a beautiful sunny day. Let’s go hiking! — No, I’m tired. Let’s play videogames at home.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What does the second person want to do?",
+                  "options": [
+                    "go hiking",
+                    "play chess",
+                    "go swimming",
+                    "play videogames"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "When I was a child I did karate and judo. Now I only go swimming twice a week.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What does the speaker do now?",
+                  "options": [
+                    "play hockey",
+                    "do karate",
+                    "go swimming",
+                    "do judo"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Our kids play hockey in winter and baseball in summer. In the vacation we all go sailing.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What do they play in summer?",
+                  "options": [
+                    "tennis",
+                    "golf",
+                    "baseball",
+                    "hockey"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "I can’t play golf but I play tennis very well. Do you want to play on Saturday?",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What does the speaker play well?",
+                  "options": [
+                    "soccer",
+                    "tennis",
+                    "chess",
+                    "golf"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "My Sports",
+                  "situation": "Tell your partner three sports or games you do, play or go, and when.",
+                  "mandatory": [
+                    "play",
+                    "go",
+                    "do"
+                  ],
+                  "taboo": [
+                    "like"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Sports Interview",
+                  "situation": "Ask your partner about the sports they do and how often.",
+                  "mandatory": [
+                    "Do you",
+                    "How often",
+                    "play"
+                  ],
+                  "taboo": [
+                    "sport"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Gym Receptionist",
+                  "situation": "You work at a sports center. Offer three classes (yoga, karate, pilates…) with days and times.",
+                  "mandatory": [
+                    "do",
+                    "class",
+                    "on"
+                  ],
+                  "taboo": [
+                    "gym"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Weekend Plan",
+                  "situation": "Invite your partner to do two sports this weekend. Say where and when.",
+                  "mandatory": [
+                    "Why don’t we",
+                    "go",
+                    "weekend"
+                  ],
+                  "taboo": [
+                    "want"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Childhood Sports",
+                  "situation": "Say which sports you did or played as a child and which you do now.",
+                  "mandatory": [
+                    "played",
+                    "did",
+                    "now"
+                  ],
+                  "taboo": [
+                    "when"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Ball or No Ball",
+                  "situation": "Explain the go / play / do rule to a new student with two examples each.",
+                  "mandatory": [
+                    "play",
+                    "go",
+                    "do"
+                  ],
+                  "taboo": [
+                    "rule"
+                  ],
+                  "seconds": 60
+                }
+              ]
+            },
+            {
+              "id": "L1U10T6",
+              "name": "10C - Grammar: Question Review (be, do / does / did, can)",
+              "steal": [
+                {
+                  "prompt": "Yes/No questions start with ___.",
+                  "options": [
+                    "the auxiliary verb (be, do, did, can)",
+                    "the subject",
+                    "a question word",
+                    "the main verb"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "Wh- questions: question word + ___ + subject + main verb.",
+                  "options": [
+                    "object",
+                    "auxiliary verb",
+                    "main verb",
+                    "adjective"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Are you in Japan? — ___",
+                  "options": [
+                    "Yes, I did.",
+                    "Yes, I do.",
+                    "Yes, I am. / No, I’m not.",
+                    "Yes, I can."
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Where are you from? — ___",
+                  "options": [
+                    "Yes, I am.",
+                    "I do.",
+                    "I’m from Turkey.",
+                    "From Turkey I am."
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "___ Chris speak English?",
+                  "options": [
+                    "Does",
+                    "Is",
+                    "Do",
+                    "Did"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "What ___ you have for breakfast?",
+                  "options": [
+                    "do",
+                    "does",
+                    "are",
+                    "did"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "___ Lucy call you yesterday?",
+                  "options": [
+                    "Does",
+                    "Is",
+                    "Did",
+                    "Do"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "When ___ you arrive at the airport?",
+                  "options": [
+                    "did",
+                    "do",
+                    "are",
+                    "does"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "___ it snowing now?",
+                  "options": [
+                    "Do",
+                    "Does",
+                    "Is",
+                    "Did"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Where ___ they going next week?",
+                  "options": [
+                    "are",
+                    "did",
+                    "do",
+                    "is"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "___ Julia here?",
+                  "options": [
+                    "Does",
+                    "Did",
+                    "Do",
+                    "Is"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "Where ___ you from?",
+                  "options": [
+                    "did",
+                    "do",
+                    "are",
+                    "does"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "___ you late for work?",
+                  "options": [
+                    "Do",
+                    "Was",
+                    "Were",
+                    "Did"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "Who ___ Philip with?",
+                  "options": [
+                    "was",
+                    "does",
+                    "did",
+                    "were"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "___ you ride a motorcycle?",
+                  "options": [
+                    "Are",
+                    "Did",
+                    "Do",
+                    "Can"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "What sports ___ they play?",
+                  "options": [
+                    "did",
+                    "are",
+                    "can",
+                    "do"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "rock climbing / does / go / how often / he → ",
+                  "options": [
+                    "How often he does go rock climbing?",
+                    "How often he goes rock climbing?",
+                    "How often does he go rock climbing?",
+                    "Does how often he go rock climbing?"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "you / what / for / lunch / are / having → ",
+                  "options": [
+                    "What are you having for lunch?",
+                    "Are what you having for lunch?",
+                    "What having are you for lunch?",
+                    "What you are having for lunch?"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "prompt": "homework / when / she / did / do / her → ",
+                  "options": [
+                    "When did she did her homework?",
+                    "When did she do her homework?",
+                    "Did when she do her homework?",
+                    "When she did do her homework?"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "can / instrument / you / play / an → ",
+                  "options": [
+                    "You can play an instrument?",
+                    "Can play you an instrument?",
+                    "Play can you an instrument?",
+                    "Can you play an instrument?"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "prompt": "you / crying / why / are → ",
+                  "options": [
+                    "Why you are crying?",
+                    "Why are you crying?",
+                    "Are why you crying?",
+                    "Why crying are you?"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "did / where / he / on / go / vacation → ",
+                  "options": [
+                    "Where he did go on vacation?",
+                    "Where did he went on vacation?",
+                    "Where did he go on vacation?",
+                    "Did where he go on vacation?"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "they / were / home / night / last / at → ",
+                  "options": [
+                    "They were at home last night?",
+                    "Were they at home last night?",
+                    "Last night were at home they?",
+                    "Were at home they last night?"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "what / is / she / time / leaving → ",
+                  "options": [
+                    "What is time she leaving?",
+                    "What time is she leaving?",
+                    "What time she is leaving?",
+                    "Is what time she leaving?"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "prompt": "Simple present questions with he/she/it use ___.",
+                  "options": [
+                    "did",
+                    "is",
+                    "does",
+                    "do"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "prompt": "After did, the main verb is in the ___ form.",
+                  "options": [
+                    "past",
+                    "third person",
+                    "base",
+                    "-ing"
+                  ],
+                  "answer": 2
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "Are you in Japan? Yes, I do.",
+                  "correct": false,
+                  "fix": "Are you in Japan? Yes, I am.",
+                  "explanation": "be → Yes, I am."
+                },
+                {
+                  "sentence": "Where you are from?",
+                  "correct": false,
+                  "fix": "Where are you from?",
+                  "explanation": "Question word + be + subject."
+                },
+                {
+                  "sentence": "Does Chris speaks English?",
+                  "correct": false,
+                  "fix": "Does Chris speak English?",
+                  "explanation": "After does → base form."
+                },
+                {
+                  "sentence": "What do you have for breakfast?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Did Lucy called you yesterday?",
+                  "correct": false,
+                  "fix": "Did Lucy call you yesterday?",
+                  "explanation": "After did → base form."
+                },
+                {
+                  "sentence": "When did you arrive at the airport?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Is it snowing now?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Where are they going next week?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Is Julia here?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Were you late for work?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Who was Philip with?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Can you ride a motorcycle?",
+                  "correct": true
+                },
+                {
+                  "sentence": "What sports can they play?",
+                  "correct": true
+                },
+                {
+                  "sentence": "How often does he go rock climbing?",
+                  "correct": true
+                },
+                {
+                  "sentence": "What are you having for lunch?",
+                  "correct": true
+                },
+                {
+                  "sentence": "When did she do her homework?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Can you play an instrument?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Why you are crying?",
+                  "correct": false,
+                  "fix": "Why are you crying?",
+                  "explanation": "be before the subject."
+                },
+                {
+                  "sentence": "Where did he went on vacation?",
+                  "correct": false,
+                  "fix": "Where did he go on vacation?",
+                  "explanation": "After did → base form."
+                },
+                {
+                  "sentence": "They were at home last night?",
+                  "correct": false,
+                  "fix": "Were they at home last night?",
+                  "explanation": "Were before the subject."
+                },
+                {
+                  "sentence": "What time she is leaving?",
+                  "correct": false,
+                  "fix": "What time is she leaving?",
+                  "explanation": "Is before the subject."
+                },
+                {
+                  "sentence": "Can they to play tennis?",
+                  "correct": false,
+                  "fix": "Can they play tennis?",
+                  "explanation": "can + base form (no to)."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "Are you from Brazil?",
+                  "image": "/img/sports-10c/q-be.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Are you from Brazil?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Are you from Brazil?\" → am / is / are (be)."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Are you from Brazil?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Are you from Brazil?\" → Simple present."
+                    }
+                  ]
+                },
+                {
+                  "word": "Where are you from?",
+                  "image": "/img/sports-10c/q-be.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Where are you from?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Where are you from?\" → am / is / are (be)."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Where are you from?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Where are you from?\" → Simple present."
+                    }
+                  ]
+                },
+                {
+                  "word": "Is Julia here?",
+                  "image": "/img/sports-10c/q-be.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Is Julia here?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Is Julia here?\" → am / is / are (be)."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Is Julia here?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Is Julia here?\" → Simple present."
+                    }
+                  ]
+                },
+                {
+                  "word": "Were you late for work?",
+                  "image": "/img/sports-10c/q-did.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Were you late for work?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Were you late for work?\" → did."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Were you late for work?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Were you late for work?\" → Simple past."
+                    }
+                  ]
+                },
+                {
+                  "word": "Does Chris speak English?",
+                  "image": "/img/sports-10c/q-do.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Does Chris speak English?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Does Chris speak English?\" → do / does."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Does Chris speak English?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Does Chris speak English?\" → Simple present."
+                    }
+                  ]
+                },
+                {
+                  "word": "What do you have for breakfast?",
+                  "image": "/img/sports-10c/q-do.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"What do you have for breakfast?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"What do you have for breakfast?\" → do / does."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"What do you have for breakfast?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"What do you have for breakfast?\" → Simple present."
+                    }
+                  ]
+                },
+                {
+                  "word": "Did Lucy call you yesterday?",
+                  "image": "/img/sports-10c/q-did.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Did Lucy call you yesterday?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Did Lucy call you yesterday?\" → did."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Did Lucy call you yesterday?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Did Lucy call you yesterday?\" → Simple past."
+                    }
+                  ]
+                },
+                {
+                  "word": "When did you arrive at the airport?",
+                  "image": "/img/sports-10c/q-did.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"When did you arrive at the airport?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"When did you arrive at the airport?\" → did."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"When did you arrive at the airport?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"When did you arrive at the airport?\" → Simple past."
+                    }
+                  ]
+                },
+                {
+                  "word": "Is it snowing now?",
+                  "image": "/img/sports-10c/q-ing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Is it snowing now?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Is it snowing now?\" → am / is / are (be)."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Is it snowing now?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Is it snowing now?\" → Present continuous."
+                    }
+                  ]
+                },
+                {
+                  "word": "Where are they going next week?",
+                  "image": "/img/sports-10c/q-ing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Where are they going next week?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Where are they going next week?\" → am / is / are (be)."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Where are they going next week?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Where are they going next week?\" → Present continuous."
+                    }
+                  ]
+                },
+                {
+                  "word": "Can you ride a motorcycle?",
+                  "image": "/img/sports-10c/q-can.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Can you ride a motorcycle?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Can you ride a motorcycle?\" → can."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Can you ride a motorcycle?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Can you ride a motorcycle?\" → Ability (can)."
+                    }
+                  ]
+                },
+                {
+                  "word": "What sports can they play?",
+                  "image": "/img/sports-10c/q-can.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"What sports can they play?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"What sports can they play?\" → can."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"What sports can they play?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"What sports can they play?\" → Ability (can)."
+                    }
+                  ]
+                },
+                {
+                  "word": "Question word + auxiliary + subject + verb",
+                  "image": "/img/sports-10c/q-order.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Question word + auxiliary + subject + verb\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Question word + auxiliary + subject + verb\" → do / does."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Question word + auxiliary + subject + verb\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Question word + auxiliary + subject + verb\" → Simple present."
+                    }
+                  ]
+                },
+                {
+                  "word": "Who was Philip with?",
+                  "image": "/img/sports-10c/q-did.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary / verb does \"Who was Philip with?\" use?",
+                      "options": [
+                        "am / is / are (be)",
+                        "do / does",
+                        "did",
+                        "can"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Who was Philip with?\" → did."
+                    },
+                    {
+                      "prompt": "What tense or meaning is \"Who was Philip with?\"?",
+                      "options": [
+                        "Simple present",
+                        "Simple past",
+                        "Present continuous",
+                        "Ability (can)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Who was Philip with?\" → Simple past."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "Where are you from?",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Does Chris speak English?",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Did Lucy call you yesterday?",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Is it snowing now?",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Can you ride a motorcycle?",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "How often does he go rock climbing?",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Are you in Japan? — No, I’m not. I’m in Turkey for work.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Where is the speaker?",
+                  "options": [
+                    "In China",
+                    "In Japan",
+                    "At home",
+                    "In Turkey"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "When did you arrive at the airport? — At six, but the plane was late, so we left at nine.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When did the plane leave?",
+                  "options": [
+                    "At six",
+                    "At seven",
+                    "At midnight",
+                    "At nine"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "What are you having for lunch? — A salad. I’m not very hungry today.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What is the speaker having?",
+                  "options": [
+                    "A salad",
+                    "Nothing",
+                    "A sandwich",
+                    "Pizza"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Were you late for work? — Yes, I was. I missed the bus and walked for thirty minutes.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Why was the speaker late?",
+                  "options": [
+                    "They missed the bus",
+                    "They were sick",
+                    "They got lost",
+                    "The car broke down"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Can you play an instrument? — Yes, I can. I play the guitar, but I can’t sing.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What can’t the speaker do?",
+                  "options": [
+                    "Sing",
+                    "Dance",
+                    "Play the guitar",
+                    "Play the piano"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Where are they going next week? — To Cartagena. They’re staying for five days.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "How long are they staying?",
+                  "options": [
+                    "A month",
+                    "A week",
+                    "Two days",
+                    "Five days"
+                  ],
+                  "answer": 3
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Twenty Questions",
+                  "situation": "Ask your partner questions with be, do, did and can to find out about their life.",
+                  "mandatory": [
+                    "Are you",
+                    "Do you",
+                    "Did you"
+                  ],
+                  "taboo": [
+                    "what"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Job Interview",
+                  "situation": "You interview a new worker. Ask about experience, abilities and routines.",
+                  "mandatory": [
+                    "Can you",
+                    "Where did",
+                    "Do you"
+                  ],
+                  "taboo": [
+                    "job"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Lost Tourist",
+                  "situation": "Ask a stranger questions to find your hotel and a good restaurant.",
+                  "mandatory": [
+                    "Where is",
+                    "Can I",
+                    "Does it"
+                  ],
+                  "taboo": [
+                    "help"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Yesterday",
+                  "situation": "Ask your partner five questions about what they did yesterday.",
+                  "mandatory": [
+                    "Did you",
+                    "What time",
+                    "Where did"
+                  ],
+                  "taboo": [
+                    "today"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Right Now",
+                  "situation": "Describe a picture to your partner by asking what people are doing.",
+                  "mandatory": [
+                    "Is she",
+                    "Are they",
+                    "What is"
+                  ],
+                  "taboo": [
+                    "now"
+                  ],
+                  "seconds": 45
+                },
+                {
+                  "title": "Fix the Question",
+                  "situation": "Your partner says a wrong question; correct it and explain the word order.",
+                  "mandatory": [
+                    "first",
+                    "then",
+                    "subject"
+                  ],
+                  "taboo": [
+                    "wrong"
+                  ],
+                  "seconds": 60
+                }
+              ]
             }
           ]
         },
