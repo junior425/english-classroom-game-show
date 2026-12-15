@@ -44623,6 +44623,1790 @@
                   "seconds": 60
                 }
               ]
+            },
+            {
+              "id": "L2U11T5",
+              "name": "11C - Vocabulary: Vacation Activities",
+              "steal": [
+                {
+                  "prompt": "Looking at famous buildings and taking photos in a city is called going ___.",
+                  "options": [
+                    "hiking",
+                    "surfing",
+                    "camping",
+                    "sightseeing"
+                  ],
+                  "answer": 3,
+                  "explanation": "We say \"go sightseeing\"."
+                },
+                {
+                  "prompt": "Riding ocean waves on a board means going ___.",
+                  "options": [
+                    "sightseeing",
+                    "shopping",
+                    "surfing",
+                    "hiking"
+                  ],
+                  "answer": 2,
+                  "explanation": "We say \"go surfing\"."
+                },
+                {
+                  "prompt": "Walking long trails in the mountains and forests means going ___.",
+                  "options": [
+                    "surfing",
+                    "hiking",
+                    "swimming",
+                    "sightseeing"
+                  ],
+                  "answer": 1,
+                  "explanation": "We say \"go hiking\"."
+                },
+                {
+                  "prompt": "\"They're going ___ the beach with their kids and a kite.\"",
+                  "options": [
+                    "to",
+                    "by",
+                    "with",
+                    "at"
+                  ],
+                  "answer": 0,
+                  "explanation": "We say \"go to the beach\"."
+                },
+                {
+                  "prompt": "\"They're driving up a scenic road: they're going ___ the mountains.\"",
+                  "options": [
+                    "on",
+                    "by",
+                    "at",
+                    "to"
+                  ],
+                  "answer": 3,
+                  "explanation": "We say \"go to the mountains\"."
+                },
+                {
+                  "prompt": "\"She's sitting in a beach chair looking at the ocean. She's relaxing ___ the beach.\"",
+                  "options": [
+                    "on",
+                    "with",
+                    "by",
+                    "at"
+                  ],
+                  "answer": 0,
+                  "explanation": "We say \"relax on the beach\"."
+                },
+                {
+                  "prompt": "\"He's lying on a sun lounger next to the water. He's relaxing ___ the pool.\"",
+                  "options": [
+                    "by",
+                    "in",
+                    "with",
+                    "to"
+                  ],
+                  "answer": 0,
+                  "explanation": "We say \"relax by the pool\"."
+                },
+                {
+                  "prompt": "Checking in at a reception desk with suitcases means staying ___ a hotel.",
+                  "options": [
+                    "on",
+                    "with",
+                    "by",
+                    "at"
+                  ],
+                  "answer": 3,
+                  "explanation": "We say \"stay at a hotel\"."
+                },
+                {
+                  "prompt": "Renting a flat with a bedroom and kitchen on vacation means staying ___ an apartment.",
+                  "options": [
+                    "at",
+                    "on",
+                    "by",
+                    "with"
+                  ],
+                  "answer": 0,
+                  "explanation": "We say \"stay at an apartment\"."
+                },
+                {
+                  "prompt": "Sleeping in a tent outdoors means staying ___ a campsite.",
+                  "options": [
+                    "at",
+                    "with",
+                    "to",
+                    "on"
+                  ],
+                  "answer": 0,
+                  "explanation": "We say \"stay at a campsite\"."
+                },
+                {
+                  "prompt": "Sleeping at your friend's house during a trip means staying ___ friends.",
+                  "options": [
+                    "on",
+                    "at",
+                    "with",
+                    "by"
+                  ],
+                  "answer": 2,
+                  "explanation": "We say \"stay with friends\"."
+                },
+                {
+                  "prompt": "Looking at statues and paintings indoors means ___ a museum or an art gallery.",
+                  "options": [
+                    "going",
+                    "relaxing",
+                    "staying",
+                    "visiting"
+                  ],
+                  "answer": 3,
+                  "explanation": "We say \"visit a museum / an art gallery\"."
+                },
+                {
+                  "prompt": "Luis likes walking in different places, like mountains and forests. Best activity for Luis?",
+                  "options": [
+                    "stay at a hotel",
+                    "go hiking",
+                    "go surfing",
+                    "relax by the pool"
+                  ],
+                  "answer": 1,
+                  "explanation": "Walking in mountains and forests = go hiking."
+                },
+                {
+                  "prompt": "Shelley and Phil like visiting cities, but they don't like staying at hotels. Best choice?",
+                  "options": [
+                    "stay at an apartment",
+                    "go surfing",
+                    "stay at a campsite",
+                    "go hiking"
+                  ],
+                  "answer": 0,
+                  "explanation": "In a city without a hotel → stay at an apartment."
+                },
+                {
+                  "prompt": "Linus loves visiting cities. He always wants to see a lot of different places and take lots of photos. Best activity?",
+                  "options": [
+                    "go hiking",
+                    "go sightseeing",
+                    "stay at a campsite",
+                    "relax by the pool"
+                  ],
+                  "answer": 1,
+                  "explanation": "Seeing many city places and taking photos = go sightseeing."
+                },
+                {
+                  "prompt": "Fabio has three new books to read. He loves hot weather, but he doesn't like the sea. Best activity?",
+                  "options": [
+                    "relax by the pool",
+                    "go hiking",
+                    "relax on the beach",
+                    "go surfing"
+                  ],
+                  "answer": 0,
+                  "explanation": "Hot weather + reading + no sea = relax by the pool."
+                },
+                {
+                  "prompt": "Which phrase uses the verb \"go\" + -ing (no \"to\")?",
+                  "options": [
+                    "go to the beach",
+                    "go a museum",
+                    "go sightseeing",
+                    "go to the mountains"
+                  ],
+                  "answer": 2,
+                  "explanation": "go sightseeing / go surfing / go hiking."
+                },
+                {
+                  "prompt": "Which phrase uses \"stay WITH\" instead of \"stay AT\"?",
+                  "options": [
+                    "stay at an apartment",
+                    "stay with friends",
+                    "stay at a hotel",
+                    "stay at a campsite"
+                  ],
+                  "answer": 1,
+                  "explanation": "stay with + people; stay at + place."
+                },
+                {
+                  "prompt": "Which preposition completes: \"We're relaxing ___ the pool\"?",
+                  "options": [
+                    "by",
+                    "with",
+                    "to",
+                    "of"
+                  ],
+                  "answer": 0,
+                  "explanation": "relax by the pool."
+                },
+                {
+                  "prompt": "Which preposition completes: \"She's relaxing ___ the beach\"?",
+                  "options": [
+                    "to",
+                    "with",
+                    "on",
+                    "of"
+                  ],
+                  "answer": 2,
+                  "explanation": "relax on the beach."
+                },
+                {
+                  "prompt": "\"They're ___ a museum and an art gallery this morning.\"",
+                  "options": [
+                    "staying",
+                    "visiting",
+                    "relaxing",
+                    "going"
+                  ],
+                  "answer": 1,
+                  "explanation": "visit a museum / an art gallery."
+                },
+                {
+                  "prompt": "Which activity is an accommodation (where you sleep)?",
+                  "options": [
+                    "stay at a campsite",
+                    "visit a museum",
+                    "go surfing",
+                    "go sightseeing"
+                  ],
+                  "answer": 0,
+                  "explanation": "stay at a hotel / apartment / campsite / with friends."
+                },
+                {
+                  "prompt": "You love art and history. What should you do on vacation?",
+                  "options": [
+                    "relax by the pool",
+                    "visit a museum or an art gallery",
+                    "go surfing",
+                    "stay at a campsite"
+                  ],
+                  "answer": 1,
+                  "explanation": "Art and history → visit a museum / an art gallery."
+                },
+                {
+                  "prompt": "You want to save money and sleep in a tent in nature. What should you do?",
+                  "options": [
+                    "visit an art gallery",
+                    "stay at a hotel",
+                    "stay at a campsite",
+                    "go sightseeing"
+                  ],
+                  "answer": 2,
+                  "explanation": "Tent in nature → stay at a campsite."
+                },
+                {
+                  "prompt": "Choose the correct sentence:",
+                  "options": [
+                    "They're staying at an apartment.",
+                    "They're going an apartment.",
+                    "They're visiting at an apartment.",
+                    "They're staying with an apartment."
+                  ],
+                  "answer": 0,
+                  "explanation": "stay at an apartment."
+                },
+                {
+                  "prompt": "Choose the correct sentence:",
+                  "options": [
+                    "She's going hiking in the mountains.",
+                    "She's visiting hiking in the mountains.",
+                    "She's staying hiking in the mountains.",
+                    "She's going to hiking in the mountains."
+                  ],
+                  "answer": 0,
+                  "explanation": "go + -ing (no \"to\"): go hiking."
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "They're going sightseeing in the city.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She's going surfing this afternoon.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They're going to the beach.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They're going to the mountains.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She's going hiking in the forest.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She's relaxing on the beach.",
+                  "correct": true
+                },
+                {
+                  "sentence": "He's relaxing by the pool.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They're staying at a hotel.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She's staying at an apartment.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They're staying at a campsite.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She's staying with friends.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They're going to sightseeing.",
+                  "correct": false,
+                  "fix": "They're going sightseeing.",
+                  "explanation": "No \"to\" before -ing: go sightseeing."
+                },
+                {
+                  "sentence": "She's staying at friends.",
+                  "correct": false,
+                  "fix": "She's staying with friends.",
+                  "explanation": "Use \"stay with\" for people."
+                },
+                {
+                  "sentence": "He's relaxing with the pool.",
+                  "correct": false,
+                  "fix": "He's relaxing by the pool.",
+                  "explanation": "We say \"relax by the pool\"."
+                },
+                {
+                  "sentence": "They're staying with a hotel.",
+                  "correct": false,
+                  "fix": "They're staying at a hotel.",
+                  "explanation": "Use \"stay at\" for places."
+                },
+                {
+                  "sentence": "She's visiting to a museum.",
+                  "correct": false,
+                  "fix": "She's visiting a museum.",
+                  "explanation": "No \"to\" after \"visit\"."
+                },
+                {
+                  "sentence": "They're going beach tomorrow.",
+                  "correct": false,
+                  "fix": "They're going to the beach tomorrow.",
+                  "explanation": "We say \"go to the beach\"."
+                },
+                {
+                  "sentence": "She's going to surfing.",
+                  "correct": false,
+                  "fix": "She's going surfing.",
+                  "explanation": "go + -ing without \"to\"."
+                },
+                {
+                  "sentence": "They're relaxing at the beach chair on the mountains.",
+                  "correct": false,
+                  "fix": "They're relaxing on the beach.",
+                  "explanation": "We say \"relax on the beach\"."
+                },
+                {
+                  "sentence": "We're going a museum today.",
+                  "correct": false,
+                  "fix": "We're visiting a museum today.",
+                  "explanation": "Use \"visit\" with a museum / art gallery."
+                },
+                {
+                  "sentence": "She's staying in a campsite with a hotel.",
+                  "correct": false,
+                  "fix": "She's staying at a campsite.",
+                  "explanation": "We say \"stay at a campsite\"."
+                },
+                {
+                  "sentence": "Luis likes walking in mountains, so he should go surfing.",
+                  "correct": false,
+                  "fix": "Luis likes walking in mountains, so he should go hiking.",
+                  "explanation": "Mountains and forests → go hiking."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "go sightseeing",
+                  "image": "/img/vacation-11c/go-sightseeing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"go sightseeing\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go sightseeing\" uses \"go\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"go sightseeing\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Go sightseeing\" → City / Culture."
+                    }
+                  ]
+                },
+                {
+                  "word": "go surfing",
+                  "image": "/img/vacation-11c/go-surfing.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"go surfing\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go surfing\" uses \"go\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"go surfing\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go surfing\" → Active / Nature."
+                    }
+                  ]
+                },
+                {
+                  "word": "go to the beach",
+                  "image": "/img/vacation-11c/go-to-the-beach.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"go to the beach\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go to the beach\" uses \"go\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"go to the beach\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Go to the beach\" → Relaxing."
+                    }
+                  ]
+                },
+                {
+                  "word": "go to the mountains",
+                  "image": "/img/vacation-11c/go-to-the-mountains.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"go to the mountains\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go to the mountains\" uses \"go\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"go to the mountains\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go to the mountains\" → Active / Nature."
+                    }
+                  ]
+                },
+                {
+                  "word": "go hiking",
+                  "image": "/img/vacation-11c/go-hiking.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"go hiking\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go hiking\" uses \"go\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"go hiking\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Go hiking\" → Active / Nature."
+                    }
+                  ]
+                },
+                {
+                  "word": "relax on the beach",
+                  "image": "/img/vacation-11c/relax-on-the-beach.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"relax on the beach\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Relax on the beach\" uses \"relax\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"relax on the beach\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Relax on the beach\" → Relaxing."
+                    }
+                  ]
+                },
+                {
+                  "word": "relax by the pool",
+                  "image": "/img/vacation-11c/relax-by-the-pool.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"relax by the pool\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Relax by the pool\" uses \"relax\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"relax by the pool\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Relax by the pool\" → Relaxing."
+                    }
+                  ]
+                },
+                {
+                  "word": "stay at a hotel",
+                  "image": "/img/vacation-11c/stay-at-a-hotel.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"stay at a hotel\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Stay at a hotel\" uses \"stay\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"stay at a hotel\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Stay at a hotel\" → Accommodation (staying)."
+                    }
+                  ]
+                },
+                {
+                  "word": "stay at an apartment",
+                  "image": "/img/vacation-11c/stay-at-an-apartment.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"stay at an apartment\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Stay at an apartment\" uses \"stay\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"stay at an apartment\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Stay at an apartment\" → Accommodation (staying)."
+                    }
+                  ]
+                },
+                {
+                  "word": "stay at a campsite",
+                  "image": "/img/vacation-11c/stay-at-a-campsite.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"stay at a campsite\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Stay at a campsite\" uses \"stay\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"stay at a campsite\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Stay at a campsite\" → Accommodation (staying)."
+                    }
+                  ]
+                },
+                {
+                  "word": "stay with friends",
+                  "image": "/img/vacation-11c/stay-with-friends.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"stay with friends\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Stay with friends\" uses \"stay\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"stay with friends\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Stay with friends\" → Accommodation (staying)."
+                    }
+                  ]
+                },
+                {
+                  "word": "visit a museum",
+                  "image": "/img/vacation-11c/visit-a-museum.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which verb starts \"visit a museum\"?",
+                      "options": [
+                        "go",
+                        "relax",
+                        "stay",
+                        "visit"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Visit a museum\" uses \"visit\"."
+                    },
+                    {
+                      "prompt": "What kind of vacation activity is \"visit a museum\"?",
+                      "options": [
+                        "Active / Nature",
+                        "Relaxing",
+                        "Accommodation (staying)",
+                        "City / Culture"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Visit a museum\" → City / Culture."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "They’re going sightseeing in the city this morning.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "She’s relaxing on the beach while he’s relaxing by the pool.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "We’re staying at an apartment instead of a hotel.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "They’re visiting a museum and an art gallery today.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Luis likes walking in different places, especially mountains and forests, so he always packs hiking boots.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Which vacation activity is best for Luis?",
+                  "options": [
+                    "Go hiking",
+                    "Stay at a hotel",
+                    "Relax by the pool",
+                    "Go surfing"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Shelley and Phil love visiting big cities, but they don’t like staying at hotels because they prefer cooking their own meals.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where should Shelley and Phil stay?",
+                  "options": [
+                    "At a campsite",
+                    "At an apartment",
+                    "On the beach",
+                    "At a hotel"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Linus loves visiting cities. He always wants to see famous monuments and take lots of photos.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What does Linus love doing?",
+                  "options": [
+                    "Staying at a campsite",
+                    "Going surfing",
+                    "Going sightseeing",
+                    "Going hiking"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Fabio has three new books to read. He loves hot weather, but he really doesn’t like sand or the sea.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Which activity fits Fabio?",
+                  "options": [
+                    "Relaxing by the pool",
+                    "Relaxing on the beach",
+                    "Going to the mountains",
+                    "Going surfing"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "We’re staying with friends in Madrid this week, so we don’t have to pay for a hotel.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Where are they staying?",
+                  "options": [
+                    "At a hotel",
+                    "At a hostel",
+                    "At a campsite",
+                    "With friends"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "The kids are super excited because we’re sleeping in a big red tent at a campsite near the lake.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where are they staying?",
+                  "options": [
+                    "At an apartment",
+                    "With friends",
+                    "At a hotel",
+                    "At a campsite"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "She grabbed her surfboard early in the morning and walked down to the ocean waves.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What is she going to do?",
+                  "options": [
+                    "Go hiking",
+                    "Go surfing",
+                    "Visit a museum",
+                    "Go sightseeing"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Tomorrow we’re driving up into the mountains to breathe fresh air and enjoy the views.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where are they going tomorrow?",
+                  "options": [
+                    "To an art gallery",
+                    "To the beach",
+                    "To a hotel",
+                    "To the mountains"
+                  ],
+                  "answer": 3
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Travel Agent",
+                  "situation": "Your partner wants a relaxing vacation without the sea. Recommend activities and accommodation.",
+                  "mandatory": [
+                    "relax by the pool",
+                    "stay at a hotel",
+                    "visit a museum"
+                  ],
+                  "taboo": [
+                    "beach"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "City Break",
+                  "situation": "Plan a 3-day city trip with your partner: where to stay and what to see.",
+                  "mandatory": [
+                    "go sightseeing",
+                    "stay at an apartment",
+                    "art gallery"
+                  ],
+                  "taboo": [
+                    "hotel"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Nature Lover",
+                  "situation": "Convince your partner to choose an outdoor mountain trip instead of a beach trip.",
+                  "mandatory": [
+                    "go to the mountains",
+                    "go hiking",
+                    "stay at a campsite"
+                  ],
+                  "taboo": [
+                    "pool"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Beach Day",
+                  "situation": "Describe your perfect day at the coast: active in the morning, relaxing in the afternoon.",
+                  "mandatory": [
+                    "go to the beach",
+                    "go surfing",
+                    "relax on the beach"
+                  ],
+                  "taboo": [
+                    "cold"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Budget Trip",
+                  "situation": "Explain how to travel cheaply by staying with friends or at a campsite.",
+                  "mandatory": [
+                    "stay with friends",
+                    "stay at a campsite",
+                    "museum"
+                  ],
+                  "taboo": [
+                    "expensive"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Vacation Postcard",
+                  "situation": "Call a friend from your vacation and tell them three things you are doing today.",
+                  "mandatory": [
+                    "sightseeing",
+                    "relaxing",
+                    "staying at"
+                  ],
+                  "taboo": [
+                    "boring"
+                  ],
+                  "seconds": 60
+                }
+              ]
+            },
+            {
+              "id": "L2U11T6",
+              "name": "11C - Grammar: be going to & Future Time Expressions",
+              "steal": [
+                {
+                  "prompt": "We use \"be going to\" + ___ to talk about future plans.",
+                  "options": [
+                    "the base form",
+                    "the past form",
+                    "to + -ing",
+                    "the -ing form"
+                  ],
+                  "answer": 0,
+                  "explanation": "be going to + base form (e.g. going to visit)."
+                },
+                {
+                  "prompt": "\"I ___ going to visit friends in Mexico this year.\"",
+                  "options": [
+                    "'m",
+                    "'s",
+                    "be",
+                    "'re"
+                  ],
+                  "answer": 0,
+                  "explanation": "I → I'm going to."
+                },
+                {
+                  "prompt": "\"He ___ going to have pizza for dinner tonight.\"",
+                  "options": [
+                    "are",
+                    "'m",
+                    "'s",
+                    "'re"
+                  ],
+                  "answer": 2,
+                  "explanation": "he/she/it → 's / is going to."
+                },
+                {
+                  "prompt": "\"We ___ not going to stay at a hotel.\"",
+                  "options": [
+                    "'re",
+                    "'m",
+                    "'s",
+                    "is"
+                  ],
+                  "answer": 0,
+                  "explanation": "we → We're not / We aren't going to."
+                },
+                {
+                  "prompt": "\"What ___ you going to do this summer?\"",
+                  "options": [
+                    "are",
+                    "do",
+                    "am",
+                    "is"
+                  ],
+                  "answer": 0,
+                  "explanation": "you → What are you going to do?"
+                },
+                {
+                  "prompt": "\"My friends ___ going to visit me next year.\" (negative)",
+                  "options": [
+                    "don't",
+                    "aren't",
+                    "not",
+                    "isn't"
+                  ],
+                  "answer": 1,
+                  "explanation": "My friends (they) → aren't going to."
+                },
+                {
+                  "prompt": "\"___ she going to stay at a hostel?\"",
+                  "options": [
+                    "Are",
+                    "Is",
+                    "Do",
+                    "Does"
+                  ],
+                  "answer": 1,
+                  "explanation": "she → Is she going to…?"
+                },
+                {
+                  "prompt": "\"Are they going to eat out tonight?\" — \"Yes, they ___.\"",
+                  "options": [
+                    "do",
+                    "is",
+                    "going",
+                    "are"
+                  ],
+                  "answer": 3,
+                  "explanation": "Short answer: Yes, they are."
+                },
+                {
+                  "prompt": "\"Is she going to stay at a hostel?\" — \"No, she ___.\"",
+                  "options": [
+                    "not",
+                    "doesn't",
+                    "aren't",
+                    "isn't"
+                  ],
+                  "answer": 3,
+                  "explanation": "Short answer: No, she's not / No, she isn't."
+                },
+                {
+                  "prompt": "When the main verb is \"go\", we normally drop \"to go\": \"Are you ___ surfing tomorrow?\"",
+                  "options": [
+                    "going",
+                    "go",
+                    "going to",
+                    "to go"
+                  ],
+                  "answer": 0,
+                  "explanation": "Look! Are you going surfing tomorrow? (also correct: going to go surfing)."
+                },
+                {
+                  "prompt": "\"Camille ___ abroad next year.\" (natural short form)",
+                  "options": [
+                    "is going to",
+                    "going",
+                    "is going",
+                    "goes to"
+                  ],
+                  "answer": 2,
+                  "explanation": "Look! Camille is going abroad next year."
+                },
+                {
+                  "prompt": "Which time expression is WRONG in English?",
+                  "options": [
+                    "this night",
+                    "this evening",
+                    "tonight",
+                    "tomorrow night"
+                  ],
+                  "answer": 0,
+                  "explanation": "Look! We say \"tonight\", NOT \"this night\"."
+                },
+                {
+                  "prompt": "Which word goes with \"morning / afternoon / evening / night\" for the next day?",
+                  "options": [
+                    "last",
+                    "in",
+                    "tomorrow",
+                    "next"
+                  ],
+                  "answer": 2,
+                  "explanation": "tomorrow morning / afternoon / evening / night."
+                },
+                {
+                  "prompt": "Which word goes with \"week / month / year / summer / January\" for the following one?",
+                  "options": [
+                    "tomorrow",
+                    "at",
+                    "next",
+                    "tonight"
+                  ],
+                  "answer": 2,
+                  "explanation": "next week / month / year / summer / January."
+                },
+                {
+                  "prompt": "Which preposition goes with \"the morning / the afternoon / spring / January\"?",
+                  "options": [
+                    "at",
+                    "on",
+                    "in",
+                    "tomorrow"
+                  ],
+                  "answer": 2,
+                  "explanation": "in the morning / in spring / in January."
+                },
+                {
+                  "prompt": "Exercise 1: Mark / play / guitar / this evening →",
+                  "options": [
+                    "Mark are going to play the guitar this evening.",
+                    "Mark is going to play the guitar this evening.",
+                    "Mark is going to playing the guitar this evening.",
+                    "Mark going to play the guitar this evening."
+                  ],
+                  "answer": 1,
+                  "explanation": "Mark (he) → is going to + base form."
+                },
+                {
+                  "prompt": "Exercise 1: my sister / not run / a marathon / this summer →",
+                  "options": [
+                    "My sister aren't going to run a marathon this summer.",
+                    "My sister isn't going to run a marathon this summer.",
+                    "My sister not going to run a marathon this summer.",
+                    "My sister don't going to run a marathon this summer."
+                  ],
+                  "answer": 1,
+                  "explanation": "My sister (she) → isn't going to run."
+                },
+                {
+                  "prompt": "Exercise 1: we / not use / our car / this year →",
+                  "options": [
+                    "We aren't going to use our car this year.",
+                    "We not going to use our car this year.",
+                    "We don't going to use our car this year.",
+                    "We isn't going to use our car this year."
+                  ],
+                  "answer": 0,
+                  "explanation": "We → aren't going to use."
+                },
+                {
+                  "prompt": "Exercise 1: you / go / swimming / this afternoon? →",
+                  "options": [
+                    "Are you going swimming this afternoon?",
+                    "Do you going swimming this afternoon?",
+                    "You are going swimming this afternoon?",
+                    "Is you going swimming this afternoon?"
+                  ],
+                  "answer": 0,
+                  "explanation": "Question: Are you going (to go) swimming this afternoon?"
+                },
+                {
+                  "prompt": "Exercise 2: Jamie: \"What ___ you and Alfredo ___ tomorrow?\"",
+                  "options": [
+                    "do / going to do",
+                    "are / going to do",
+                    "is / going to do",
+                    "are / going do"
+                  ],
+                  "answer": 1,
+                  "explanation": "you and Alfredo (plural) → What are you and Alfredo going to do?"
+                },
+                {
+                  "prompt": "Exercise 2: Paola: \"We ___ the castle and go shopping.\"",
+                  "options": [
+                    "'s going to visit",
+                    "'re going to visit",
+                    "'re going visit",
+                    "going to visit"
+                  ],
+                  "answer": 1,
+                  "explanation": "we → 're going to visit."
+                },
+                {
+                  "prompt": "Exercise 2: Jamie: \"Fran ___ a surfing class, and I ___ my book on the beach.\"",
+                  "options": [
+                    "'re going to take / 's going to read",
+                    "going to take / going to read",
+                    "is taking to / am reading to",
+                    "'s going to take / 'm going to read"
+                  ],
+                  "answer": 3,
+                  "explanation": "Fran → 's going to take; I → 'm going to read."
+                },
+                {
+                  "prompt": "Exercise 2: Jamie: \"No, I just want to relax. I ___ much this week.\"",
+                  "options": [
+                    "'m not going to do",
+                    "don't going to do",
+                    "isn't going to do",
+                    "not going to do"
+                  ],
+                  "answer": 0,
+                  "explanation": "I (negative) → 'm not going to do."
+                },
+                {
+                  "prompt": "Exercise 3: Today is Monday, March 10th. What is \"the morning of March 11th\"?",
+                  "options": [
+                    "this morning",
+                    "next morning",
+                    "tomorrow morning",
+                    "in morning"
+                  ],
+                  "answer": 2,
+                  "explanation": "March 11th is tomorrow → tomorrow morning."
+                },
+                {
+                  "prompt": "Exercise 3: Today is Monday, March 10th. What is \"March 17–23rd\"?",
+                  "options": [
+                    "next week",
+                    "this weekend",
+                    "tomorrow week",
+                    "this week"
+                  ],
+                  "answer": 0,
+                  "explanation": "March 10–16th is this week; March 17–23rd is next week."
+                },
+                {
+                  "prompt": "Exercise 3: Today is Monday, March 10th. What is \"April\" / \"Sat March 15th & Sun March 16th\"?",
+                  "options": [
+                    "tomorrow month / tonight",
+                    "next month / this weekend",
+                    "next week / tomorrow",
+                    "this month / next weekend"
+                  ],
+                  "answer": 1,
+                  "explanation": "April = next month; March 15–16th = this weekend."
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "I'm going to relax by the pool.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She's going to stay at a campsite.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We're going to visit a museum.",
+                  "correct": true
+                },
+                {
+                  "sentence": "I'm not going to study this weekend.",
+                  "correct": true
+                },
+                {
+                  "sentence": "My friends aren't going to visit me next year.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Is she going to stay at a hostel?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Are they going to eat out tonight?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Are you going surfing tomorrow?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Camille is going abroad next year.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We say \"tonight\", not \"this night\".",
+                  "correct": true
+                },
+                {
+                  "sentence": "Alfredo's going to play volleyball this evening.",
+                  "correct": true
+                },
+                {
+                  "sentence": "He's going to have pizza for dinner this night.",
+                  "correct": false,
+                  "fix": "He's going to have pizza for dinner tonight.",
+                  "explanation": "Say \"tonight\", NOT \"this night\"."
+                },
+                {
+                  "sentence": "She going to stay at a campsite.",
+                  "correct": false,
+                  "fix": "She's going to stay at a campsite.",
+                  "explanation": "Don't forget \"be\" (is / 's)."
+                },
+                {
+                  "sentence": "I'm going to relaxing by the pool.",
+                  "correct": false,
+                  "fix": "I'm going to relax by the pool.",
+                  "explanation": "be going to + base form (not -ing)."
+                },
+                {
+                  "sentence": "My parents is going on vacation tomorrow.",
+                  "correct": false,
+                  "fix": "My parents are going on vacation tomorrow.",
+                  "explanation": "My parents (they) → are."
+                },
+                {
+                  "sentence": "Do you going to visit a museum?",
+                  "correct": false,
+                  "fix": "Are you going to visit a museum?",
+                  "explanation": "Use \"Are\", not \"Do\", with going to."
+                },
+                {
+                  "sentence": "She doesn't going to stay at an apartment.",
+                  "correct": false,
+                  "fix": "She isn't going to stay at an apartment.",
+                  "explanation": "Negative uses isn't / 's not, not doesn't."
+                },
+                {
+                  "sentence": "Are they going to eat out? — Yes, they do.",
+                  "correct": false,
+                  "fix": "Are they going to eat out? — Yes, they are.",
+                  "explanation": "Short answer uses \"be\": Yes, they are."
+                },
+                {
+                  "sentence": "We aren't going use our car this year.",
+                  "correct": false,
+                  "fix": "We aren't going to use our car this year.",
+                  "explanation": "Need \"to\" before the base verb: going to use."
+                },
+                {
+                  "sentence": "What you are going to do this summer?",
+                  "correct": false,
+                  "fix": "What are you going to do this summer?",
+                  "explanation": "Question word order: What + are + subject + going to…?"
+                },
+                {
+                  "sentence": "We are going to visit friends tomorrow week.",
+                  "correct": false,
+                  "fix": "We are going to visit friends next week.",
+                  "explanation": "Use \"next\" with week / month / year."
+                },
+                {
+                  "sentence": "Today is Monday, March 10th, so April is this month.",
+                  "correct": false,
+                  "fix": "Today is Monday, March 10th, so April is next month.",
+                  "explanation": "March is this month; April is next month."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "I ___ cook dinner tonight.",
+                  "image": "/img/vacation-11c/tonight.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of \"be going to\" completes \"I ___ cook dinner tonight.\"?",
+                      "options": [
+                        "'m / am going to",
+                        "'s / is going to",
+                        "'re / are going to",
+                        "Negative (not going to)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I ___ cook dinner tonight.\" → 'm / am going to."
+                    },
+                    {
+                      "prompt": "Which future time word matches \"I ___ cook dinner tonight.\"?",
+                      "options": [
+                        "this …",
+                        "tomorrow …",
+                        "next …",
+                        "tonight"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"I ___ cook dinner tonight.\" → tonight."
+                    }
+                  ]
+                },
+                {
+                  "word": "My parents ___ go on vacation tomorrow morning.",
+                  "image": "/img/vacation-11c/tomorrow-morning.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of \"be going to\" completes \"My parents ___ go on vacation tomorrow morning.\"?",
+                      "options": [
+                        "'m / am going to",
+                        "'s / is going to",
+                        "'re / are going to",
+                        "Negative (not going to)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"My parents ___ go on vacation tomorrow morning.\" → 're / are going to."
+                    },
+                    {
+                      "prompt": "Which future time word matches \"My parents ___ go on vacation tomorrow morning.\"?",
+                      "options": [
+                        "this …",
+                        "tomorrow …",
+                        "next …",
+                        "tonight"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"My parents ___ go on vacation tomorrow morning.\" → tomorrow …."
+                    }
+                  ]
+                },
+                {
+                  "word": "I'm not going to study this weekend.",
+                  "image": "/img/vacation-11c/this-weekend.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of \"be going to\" completes \"I'm not going to study this weekend.\"?",
+                      "options": [
+                        "'m / am going to",
+                        "'s / is going to",
+                        "'re / are going to",
+                        "Negative (not going to)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"I'm not going to study this weekend.\" → Negative (not going to)."
+                    },
+                    {
+                      "prompt": "Which future time word matches \"I'm not going to study this weekend.\"?",
+                      "options": [
+                        "this …",
+                        "tomorrow …",
+                        "next …",
+                        "tonight"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I'm not going to study this weekend.\" → this …."
+                    }
+                  ]
+                },
+                {
+                  "word": "We ___ visit a museum next week.",
+                  "image": "/img/vacation-11c/next-week.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of \"be going to\" completes \"We ___ visit a museum next week.\"?",
+                      "options": [
+                        "'m / am going to",
+                        "'s / is going to",
+                        "'re / are going to",
+                        "Negative (not going to)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"We ___ visit a museum next week.\" → 're / are going to."
+                    },
+                    {
+                      "prompt": "Which future time word matches \"We ___ visit a museum next week.\"?",
+                      "options": [
+                        "this …",
+                        "tomorrow …",
+                        "next …",
+                        "tonight"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"We ___ visit a museum next week.\" → next …."
+                    }
+                  ]
+                },
+                {
+                  "word": "She ___ stay at a campsite next month.",
+                  "image": "/img/vacation-11c/next-month.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of \"be going to\" completes \"She ___ stay at a campsite next month.\"?",
+                      "options": [
+                        "'m / am going to",
+                        "'s / is going to",
+                        "'re / are going to",
+                        "Negative (not going to)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"She ___ stay at a campsite next month.\" → 's / is going to."
+                    },
+                    {
+                      "prompt": "Which future time word matches \"She ___ stay at a campsite next month.\"?",
+                      "options": [
+                        "this …",
+                        "tomorrow …",
+                        "next …",
+                        "tonight"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"She ___ stay at a campsite next month.\" → next …."
+                    }
+                  ]
+                },
+                {
+                  "word": "Mark ___ play the guitar this evening.",
+                  "image": "/img/vacation-11c/guitar-plan.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of \"be going to\" completes \"Mark ___ play the guitar this evening.\"?",
+                      "options": [
+                        "'m / am going to",
+                        "'s / is going to",
+                        "'re / are going to",
+                        "Negative (not going to)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Mark ___ play the guitar this evening.\" → 's / is going to."
+                    },
+                    {
+                      "prompt": "Which future time word matches \"Mark ___ play the guitar this evening.\"?",
+                      "options": [
+                        "this …",
+                        "tomorrow …",
+                        "next …",
+                        "tonight"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Mark ___ play the guitar this evening.\" → this …."
+                    }
+                  ]
+                },
+                {
+                  "word": "We ___ use our car this year. (not)",
+                  "image": "/img/vacation-11c/no-car.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of \"be going to\" completes \"We ___ use our car this year. (not)\"?",
+                      "options": [
+                        "'m / am going to",
+                        "'s / is going to",
+                        "'re / are going to",
+                        "Negative (not going to)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"We ___ use our car this year. (not)\" → Negative (not going to)."
+                    },
+                    {
+                      "prompt": "Which future time word matches \"We ___ use our car this year. (not)\"?",
+                      "options": [
+                        "this …",
+                        "tomorrow …",
+                        "next …",
+                        "tonight"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"We ___ use our car this year. (not)\" → this …."
+                    }
+                  ]
+                },
+                {
+                  "word": "Fran ___ take a surfing class tomorrow afternoon.",
+                  "image": "/img/vacation-11c/surfing-class.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which form of \"be going to\" completes \"Fran ___ take a surfing class tomorrow afternoon.\"?",
+                      "options": [
+                        "'m / am going to",
+                        "'s / is going to",
+                        "'re / are going to",
+                        "Negative (not going to)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Fran ___ take a surfing class tomorrow afternoon.\" → 's / is going to."
+                    },
+                    {
+                      "prompt": "Which future time word matches \"Fran ___ take a surfing class tomorrow afternoon.\"?",
+                      "options": [
+                        "this …",
+                        "tomorrow …",
+                        "next …",
+                        "tonight"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Fran ___ take a surfing class tomorrow afternoon.\" → tomorrow …."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "I’m going to visit friends in Mexico this year.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "He’s going to have pizza for dinner tonight.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "We’re not going to stay at a hotel this weekend.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Are you going surfing tomorrow morning?",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Jamie asked Paola: What are you and Alfredo going to do tomorrow? Paola said: In the morning, we’re going sightseeing and visiting the castle.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What are Paola and Alfredo doing tomorrow morning?",
+                  "options": [
+                    "Playing volleyball",
+                    "Going running and relaxing by the pool",
+                    "Going sightseeing and visiting the castle",
+                    "Taking a surfing class"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "In the afternoon, Fran is going to take a surfing class, and Jamie is going to read a book on the beach.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What is Fran going to do in the afternoon?",
+                  "options": [
+                    "Visit the castle",
+                    "Take a surfing class",
+                    "Read a book on the beach",
+                    "Cook dinner"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Paola asked if Fran is going to take a surfing class every day. Jamie said: Yes, she is. She really wants to learn.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "How often is Fran taking a surfing class?",
+                  "options": [
+                    "Only tonight",
+                    "Every day",
+                    "Once a week",
+                    "Next month"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Jamie said: I just want to relax. I’m not going to do much this week, just a bit of running and swimming.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What is Jamie’s plan for this week?",
+                  "options": [
+                    "Run a marathon",
+                    "Study every night",
+                    "Relax, with a bit of running and swimming",
+                    "Take surfing classes every day"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "Alfredo is going to play volleyball this evening, and Paola invited Jamie to join them.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "When is Alfredo going to play volleyball?",
+                  "options": [
+                    "This evening",
+                    "This weekend",
+                    "Tomorrow morning",
+                    "Next week"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Today is Monday, March tenth. My parents are going on vacation tomorrow morning, on March eleventh.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When are the parents leaving?",
+                  "options": [
+                    "Tonight",
+                    "Next month",
+                    "This weekend",
+                    "Tomorrow morning"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "My sister isn’t going to run a marathon this summer, and we aren’t going to use our car this year.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What is the sister NOT going to do?",
+                  "options": [
+                    "Cook dinner",
+                    "Run a marathon",
+                    "Go swimming",
+                    "Drive a car"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Camille is going abroad next year, and Mark is going to play the guitar this evening.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When is Camille going abroad?",
+                  "options": [
+                    "This evening",
+                    "Next year",
+                    "Tomorrow night",
+                    "Tonight"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Tonight’s Plans",
+                  "situation": "Tell your partner three things you are going to do tonight and one thing you aren’t going to do.",
+                  "mandatory": [
+                    "going to",
+                    "tonight",
+                    "I'm not going to"
+                  ],
+                  "taboo": [
+                    "this night"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "This Weekend",
+                  "situation": "Ask your partner about their plans for this weekend using \"Are you going to…?\" and answer theirs.",
+                  "mandatory": [
+                    "Are you going to",
+                    "this weekend",
+                    "Yes, I am"
+                  ],
+                  "taboo": [
+                    "will"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Summer Vacation",
+                  "situation": "Describe your plans for this summer: where you are going, where you are going to stay and what you are going to do.",
+                  "mandatory": [
+                    "this summer",
+                    "going to stay",
+                    "going to visit"
+                  ],
+                  "taboo": [
+                    "last"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Next Year’s Goals",
+                  "situation": "Share three big plans for next year and one habit you are not going to keep.",
+                  "mandatory": [
+                    "next year",
+                    "going to",
+                    "aren't going to"
+                  ],
+                  "taboo": [
+                    "maybe"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Vacation Chat",
+                  "situation": "Roleplay Jamie and Paola: ask what your friend is going to do tomorrow morning, afternoon and evening.",
+                  "mandatory": [
+                    "tomorrow morning",
+                    "this evening",
+                    "going surfing"
+                  ],
+                  "taboo": [
+                    "yesterday"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Party Planner",
+                  "situation": "Plan a birthday party for next month: who is going to cook, play music and invite friends?",
+                  "mandatory": [
+                    "next month",
+                    "is going to",
+                    "are going to"
+                  ],
+                  "taboo": [
+                    "already"
+                  ],
+                  "seconds": 60
+                }
+              ]
             }
           ]
         },
