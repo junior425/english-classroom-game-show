@@ -46676,6 +46676,1790 @@
               "pictures": [],
               "listening": [],
               "speaking": []
+            },
+            {
+              "id": "L2U12T3",
+              "name": "12A - Vocabulary: Entertainment",
+              "steal": [
+                {
+                  "prompt": "A person who paints pictures or creates art is an ___.",
+                  "options": [
+                    "actor",
+                    "artist",
+                    "player",
+                    "opera singer"
+                  ],
+                  "answer": 1,
+                  "explanation": "artist ↔ exhibit."
+                },
+                {
+                  "prompt": "A person who performs in a theater play or on TV is an ___.",
+                  "options": [
+                    "artist",
+                    "dancer",
+                    "actor",
+                    "player"
+                  ],
+                  "answer": 2,
+                  "explanation": "actor ↔ play."
+                },
+                {
+                  "prompt": "A person who performs ballet or modern dance is a ___.",
+                  "options": [
+                    "player",
+                    "actor",
+                    "artist",
+                    "dancer"
+                  ],
+                  "answer": 3,
+                  "explanation": "dancer ↔ ballet."
+                },
+                {
+                  "prompt": "A group of musicians who play rock or jazz music together is a ___.",
+                  "options": [
+                    "ballet",
+                    "band",
+                    "exhibit",
+                    "play"
+                  ],
+                  "answer": 1,
+                  "explanation": "band / musician ↔ concert."
+                },
+                {
+                  "prompt": "A person who sings classical drama on stage in formal dress is an ___.",
+                  "options": [
+                    "actor",
+                    "artist",
+                    "player",
+                    "opera singer"
+                  ],
+                  "answer": 3,
+                  "explanation": "opera singer ↔ opera."
+                },
+                {
+                  "prompt": "A person on a soccer or hockey team is a ___.",
+                  "options": [
+                    "dancer",
+                    "musician",
+                    "actor",
+                    "player"
+                  ],
+                  "answer": 3,
+                  "explanation": "player ↔ game."
+                },
+                {
+                  "prompt": "A live music performance by a band or orchestra is a ___.",
+                  "options": [
+                    "play",
+                    "concert",
+                    "exhibit",
+                    "game"
+                  ],
+                  "answer": 1,
+                  "explanation": "band ↔ concert."
+                },
+                {
+                  "prompt": "A sports match in a stadium is a ___.",
+                  "options": [
+                    "game",
+                    "concert",
+                    "play",
+                    "ballet"
+                  ],
+                  "answer": 0,
+                  "explanation": "player ↔ game."
+                },
+                {
+                  "prompt": "A public display of paintings or sculptures at a gallery or City Hall is an ___.",
+                  "options": [
+                    "concert",
+                    "exhibit",
+                    "ballet",
+                    "opera"
+                  ],
+                  "answer": 1,
+                  "explanation": "artist ↔ exhibit."
+                },
+                {
+                  "prompt": "A dramatic performance by actors on stage (like Shakespeare's Hamlet) is a ___.",
+                  "options": [
+                    "concert",
+                    "exhibit",
+                    "play",
+                    "game"
+                  ],
+                  "answer": 2,
+                  "explanation": "actor ↔ play."
+                },
+                {
+                  "prompt": "A classical dance performance on stage with music is a ___.",
+                  "options": [
+                    "exhibit",
+                    "opera",
+                    "ballet",
+                    "game"
+                  ],
+                  "answer": 2,
+                  "explanation": "dancer ↔ ballet."
+                },
+                {
+                  "prompt": "A dramatic musical show where singers perform all the lines is an ___.",
+                  "options": [
+                    "exhibit",
+                    "opera",
+                    "ballet",
+                    "game"
+                  ],
+                  "answer": 1,
+                  "explanation": "opera singer ↔ opera."
+                },
+                {
+                  "prompt": "Exercise 2 chart: \"___ ↔ exhibit\". Which person matches?",
+                  "options": [
+                    "actor",
+                    "player",
+                    "dancer",
+                    "artist"
+                  ],
+                  "answer": 3,
+                  "explanation": "artist ↔ exhibit."
+                },
+                {
+                  "prompt": "Exercise 2 chart: \"band ↔ ___\". Which event matches?",
+                  "options": [
+                    "ballet",
+                    "play",
+                    "game",
+                    "concert"
+                  ],
+                  "answer": 3,
+                  "explanation": "band ↔ concert."
+                },
+                {
+                  "prompt": "Exercise 2 chart: \"___ ↔ ballet\". Which person matches?",
+                  "options": [
+                    "actor",
+                    "dancer",
+                    "artist",
+                    "player"
+                  ],
+                  "answer": 1,
+                  "explanation": "dancer ↔ ballet."
+                },
+                {
+                  "prompt": "Exercise 2 chart: \"___ ↔ game\". Which person matches?",
+                  "options": [
+                    "band",
+                    "player",
+                    "opera singer",
+                    "actor"
+                  ],
+                  "answer": 1,
+                  "explanation": "player ↔ game."
+                },
+                {
+                  "prompt": "Exercise 2 chart: \"actor ↔ ___\". Which event matches?",
+                  "options": [
+                    "exhibit",
+                    "game",
+                    "play",
+                    "concert"
+                  ],
+                  "answer": 2,
+                  "explanation": "actor ↔ play."
+                },
+                {
+                  "prompt": "Exercise 2 chart: \"opera singer ↔ ___\". Which event matches?",
+                  "options": [
+                    "opera",
+                    "ballet",
+                    "concert",
+                    "play"
+                  ],
+                  "answer": 0,
+                  "explanation": "opera singer ↔ opera."
+                },
+                {
+                  "prompt": "Exercise 3: \"I love this ___'s work. She uses beautiful colors.\"",
+                  "options": [
+                    "player",
+                    "actor",
+                    "dancer",
+                    "artist"
+                  ],
+                  "answer": 3,
+                  "explanation": "Colors & artwork → artist."
+                },
+                {
+                  "prompt": "Exercise 3: \"My friend's ___ are really good. They play rock music.\"",
+                  "options": [
+                    "ballet",
+                    "game",
+                    "band",
+                    "exhibit"
+                  ],
+                  "answer": 2,
+                  "explanation": "Rock music → band."
+                },
+                {
+                  "prompt": "Exercise 3: \"Do you like ___? Or do you prefer modern dance?\"",
+                  "options": [
+                    "game",
+                    "opera",
+                    "exhibit",
+                    "ballet"
+                  ],
+                  "answer": 3,
+                  "explanation": "Ballet vs modern dance."
+                },
+                {
+                  "prompt": "Exercise 3: \"How many ___ are there on a soccer team?\"",
+                  "options": [
+                    "artists",
+                    "players",
+                    "dancers",
+                    "actors"
+                  ],
+                  "answer": 1,
+                  "explanation": "Soccer team → players."
+                },
+                {
+                  "prompt": "Exercise 3: \"What's your favorite Shakespeare ___?\"",
+                  "options": [
+                    "game",
+                    "concert",
+                    "play",
+                    "exhibit"
+                  ],
+                  "answer": 2,
+                  "explanation": "Shakespeare wrote plays."
+                },
+                {
+                  "prompt": "Exercise 3: \"There's an art ___ at City Hall.\"",
+                  "options": [
+                    "ballet",
+                    "game",
+                    "opera",
+                    "exhibit"
+                  ],
+                  "answer": 3,
+                  "explanation": "Art exhibit at City Hall."
+                },
+                {
+                  "prompt": "Exercise 3: \"Did you go to the jazz ___ on Friday night?\"",
+                  "options": [
+                    "game",
+                    "exhibit",
+                    "ballet",
+                    "concert"
+                  ],
+                  "answer": 3,
+                  "explanation": "Jazz concert."
+                },
+                {
+                  "prompt": "Exercise 3: \"My cousin is an ___. He's been on TV a few times.\"",
+                  "options": [
+                    "actor",
+                    "opera",
+                    "exhibit",
+                    "artist"
+                  ],
+                  "answer": 0,
+                  "explanation": "On TV → actor."
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "An artist creates work for an exhibit.",
+                  "correct": true
+                },
+                {
+                  "sentence": "A band performs at a concert.",
+                  "correct": true
+                },
+                {
+                  "sentence": "A dancer performs in a ballet.",
+                  "correct": true
+                },
+                {
+                  "sentence": "A player competes in a game.",
+                  "correct": true
+                },
+                {
+                  "sentence": "An actor performs in a play.",
+                  "correct": true
+                },
+                {
+                  "sentence": "An opera singer sings in an opera.",
+                  "correct": true
+                },
+                {
+                  "sentence": "What's your favorite Shakespeare play?",
+                  "correct": true
+                },
+                {
+                  "sentence": "There's an art exhibit at City Hall.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Did you go to the jazz concert on Friday night?",
+                  "correct": true
+                },
+                {
+                  "sentence": "How many players are there on a soccer team?",
+                  "correct": true
+                },
+                {
+                  "sentence": "My cousin is an actor; he's been on TV a few times.",
+                  "correct": true
+                },
+                {
+                  "sentence": "An actor paints pictures for an art exhibit.",
+                  "correct": false,
+                  "fix": "An artist paints pictures for an art exhibit.",
+                  "explanation": "artist ↔ exhibit; actor ↔ play."
+                },
+                {
+                  "sentence": "A soccer team has eleven actors.",
+                  "correct": false,
+                  "fix": "A soccer team has eleven players.",
+                  "explanation": "Sports teams have players."
+                },
+                {
+                  "sentence": "What's your favorite Shakespeare game?",
+                  "correct": false,
+                  "fix": "What's your favorite Shakespeare play?",
+                  "explanation": "Shakespeare wrote plays, not games."
+                },
+                {
+                  "sentence": "There's a rock music exhibit at the stadium.",
+                  "correct": false,
+                  "fix": "There's a rock music concert at the stadium.",
+                  "explanation": "Bands play at a concert."
+                },
+                {
+                  "sentence": "Do you like exhibit, or do you prefer modern dance?",
+                  "correct": false,
+                  "fix": "Do you like ballet, or do you prefer modern dance?",
+                  "explanation": "Ballet is a style of dance."
+                },
+                {
+                  "sentence": "An opera singer performs in a sports game.",
+                  "correct": false,
+                  "fix": "An opera singer performs in an opera.",
+                  "explanation": "opera singer ↔ opera."
+                },
+                {
+                  "sentence": "A ballet is a person who dances.",
+                  "correct": false,
+                  "fix": "A dancer is a person who performs in a ballet.",
+                  "explanation": "dancer = person; ballet = event."
+                },
+                {
+                  "sentence": "A concert is a person who plays guitar.",
+                  "correct": false,
+                  "fix": "A musician / band plays at a concert.",
+                  "explanation": "concert = event; musician = person."
+                },
+                {
+                  "sentence": "A play is a person on TV.",
+                  "correct": false,
+                  "fix": "An actor is a person in a play or on TV.",
+                  "explanation": "actor = person; play = event."
+                },
+                {
+                  "sentence": "I love this player's paintings. She uses beautiful colors.",
+                  "correct": false,
+                  "fix": "I love this artist's work. She uses beautiful colors.",
+                  "explanation": "Paintings & colors → artist."
+                },
+                {
+                  "sentence": "Did you go to the jazz exhibit on Friday night?",
+                  "correct": false,
+                  "fix": "Did you go to the jazz concert on Friday night?",
+                  "explanation": "Jazz music → concert."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "actor",
+                  "image": "/img/entertainment-12a/actor.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"actor\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Actor\" → Person / People."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"actor\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Actor\" → Theater & Dance."
+                    }
+                  ]
+                },
+                {
+                  "word": "artist",
+                  "image": "/img/entertainment-12a/artist.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"artist\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Artist\" → Person / People."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"artist\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Artist\" → Visual Art."
+                    }
+                  ]
+                },
+                {
+                  "word": "dancer",
+                  "image": "/img/entertainment-12a/dancer.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"dancer\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Dancer\" → Person / People."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"dancer\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Dancer\" → Theater & Dance."
+                    }
+                  ]
+                },
+                {
+                  "word": "band / musician",
+                  "image": "/img/entertainment-12a/band-musician.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"band / musician\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Band / musician\" → Person / People."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"band / musician\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Band / musician\" → Music & Opera."
+                    }
+                  ]
+                },
+                {
+                  "word": "opera singer",
+                  "image": "/img/entertainment-12a/opera-singer.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"opera singer\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Opera singer\" → Person / People."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"opera singer\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Opera singer\" → Music & Opera."
+                    }
+                  ]
+                },
+                {
+                  "word": "player",
+                  "image": "/img/entertainment-12a/player.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"player\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Player\" → Person / People."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"player\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Player\" → Sports."
+                    }
+                  ]
+                },
+                {
+                  "word": "concert",
+                  "image": "/img/entertainment-12a/concert.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"concert\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Concert\" → Event (show / match)."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"concert\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Concert\" → Music & Opera."
+                    }
+                  ]
+                },
+                {
+                  "word": "game",
+                  "image": "/img/entertainment-12a/game.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"game\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Game\" → Event (show / match)."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"game\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Game\" → Sports."
+                    }
+                  ]
+                },
+                {
+                  "word": "opera",
+                  "image": "/img/entertainment-12a/opera.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"opera\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Opera\" → Event (show / match)."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"opera\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"Opera\" → Music & Opera."
+                    }
+                  ]
+                },
+                {
+                  "word": "play",
+                  "image": "/img/entertainment-12a/play.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"play\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play\" → Event (show / match)."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"play\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Play\" → Theater & Dance."
+                    }
+                  ]
+                },
+                {
+                  "word": "exhibit",
+                  "image": "/img/entertainment-12a/exhibit.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"exhibit\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Exhibit\" → Event (show / match)."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"exhibit\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"Exhibit\" → Visual Art."
+                    }
+                  ]
+                },
+                {
+                  "word": "ballet",
+                  "image": "/img/entertainment-12a/ballet.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Is \"ballet\" a person/people or an event?",
+                      "options": [
+                        "Person / People",
+                        "Event (show / match)",
+                        "Place / Building",
+                        "Instrument"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Ballet\" → Event (show / match)."
+                    },
+                    {
+                      "prompt": "Which entertainment area does \"ballet\" belong to?",
+                      "options": [
+                        "Music & Opera",
+                        "Theater & Dance",
+                        "Visual Art",
+                        "Sports"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"Ballet\" → Theater & Dance."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "I love this artist’s work. She uses beautiful colors.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "My friend’s band are really good. They play rock music.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "There’s an art exhibit at City Hall this weekend.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "My cousin is an actor. He’s been on TV a few times.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Did you go to the jazz concert on Friday night? Yes, the band and the saxophone player were amazing!",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What event did they talk about?",
+                  "options": [
+                    "An art exhibit",
+                    "A ballet",
+                    "A soccer game",
+                    "A jazz concert"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "Do you like ballet, or do you prefer modern dance? I love ballet because the dancers are so graceful.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Why does the speaker love ballet?",
+                  "options": [
+                    "The band is loud",
+                    "The dancers are graceful",
+                    "The players are fast",
+                    "The actors are funny"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "What’s your favorite Shakespeare play? I really love Hamlet, especially when a great actor plays the lead role.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What kind of event is Hamlet?",
+                  "options": [
+                    "A concert",
+                    "An opera",
+                    "A play",
+                    "A game"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "How many players are there on a soccer team? Eleven on the field, and the stadium was full for the big game.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Where did the game take place?",
+                  "options": [
+                    "In an art gallery",
+                    "At a hotel",
+                    "At City Hall",
+                    "In a stadium"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "Last night we went to the opera. The opera singer had such a powerful voice that the whole theater stood up.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Who impressed the audience?",
+                  "options": [
+                    "The dancer",
+                    "The opera singer",
+                    "The artist",
+                    "The soccer player"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "There’s a new sculpture exhibit at the museum. The artist spent three years making those pieces.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "What is at the museum?",
+                  "options": [
+                    "A rock concert",
+                    "A sculpture exhibit",
+                    "A Shakespeare play",
+                    "A ballet"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Lev has worked as a professional dancer for ten years, and he performs in a famous ballet company.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What is Lev’s job?",
+                  "options": [
+                    "An artist",
+                    "A dancer",
+                    "An opera singer",
+                    "A player"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "My brother is a musician in a rock band. They have a concert on Saturday night.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "When is the band’s concert?",
+                  "options": [
+                    "Saturday night",
+                    "Monday",
+                    "Friday night",
+                    "Sunday morning"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Night Out",
+                  "situation": "Choose an entertainment event for Friday night with your partner: a concert, a play, a ballet or a game.",
+                  "mandatory": [
+                    "concert",
+                    "play",
+                    "game"
+                  ],
+                  "taboo": [
+                    "movie"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Art Gallery",
+                  "situation": "You are an art critic at City Hall. Describe an exhibit and praise the artist’s colors and style.",
+                  "mandatory": [
+                    "artist",
+                    "exhibit",
+                    "colors"
+                  ],
+                  "taboo": [
+                    "boring"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Meet the Star",
+                  "situation": "Interview a famous actor or opera singer about their latest play or opera.",
+                  "mandatory": [
+                    "actor",
+                    "play",
+                    "opera singer"
+                  ],
+                  "taboo": [
+                    "rich"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Battle of Arts",
+                  "situation": "Debate with your partner: which is more exciting live, a rock concert or a sports game?",
+                  "mandatory": [
+                    "band",
+                    "concert",
+                    "players"
+                  ],
+                  "taboo": [
+                    "TV"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Dance Studio",
+                  "situation": "Explain the difference between ballet and modern dance, and what makes a great dancer.",
+                  "mandatory": [
+                    "dancer",
+                    "ballet",
+                    "music"
+                  ],
+                  "taboo": [
+                    "easy"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "City Guide",
+                  "situation": "Recommend three entertainment events in your city this weekend to a tourist.",
+                  "mandatory": [
+                    "exhibit",
+                    "concert",
+                    "opera"
+                  ],
+                  "taboo": [
+                    "cheap"
+                  ],
+                  "seconds": 60
+                }
+              ]
+            },
+            {
+              "id": "L2U12T4",
+              "name": "12A - Grammar: Present Perfect with ever & never",
+              "steal": [
+                {
+                  "prompt": "We use the present perfect to talk about ___ in our lives.",
+                  "options": [
+                    "routines every day",
+                    "actions right now",
+                    "experiences",
+                    "future plans next week"
+                  ],
+                  "answer": 2,
+                  "explanation": "Present perfect = life experiences up to now."
+                },
+                {
+                  "prompt": "We form the present perfect with ___ + the past participle.",
+                  "options": [
+                    "am / is / are",
+                    "have / has",
+                    "do / does",
+                    "did"
+                  ],
+                  "answer": 1,
+                  "explanation": "have / has + past participle."
+                },
+                {
+                  "prompt": "We often use \"ever\" in a ___ with the present perfect.",
+                  "options": [
+                    "question",
+                    "negative sentence",
+                    "past simple sentence",
+                    "command"
+                  ],
+                  "answer": 0,
+                  "explanation": "Have you ever…? = in your whole life up to now."
+                },
+                {
+                  "prompt": "We often use \"never\" to make a ___ sentence with the present perfect.",
+                  "options": [
+                    "imperative",
+                    "negative",
+                    "future",
+                    "question"
+                  ],
+                  "answer": 1,
+                  "explanation": "I've never tried Russian food."
+                },
+                {
+                  "prompt": "\"I ___ visited China.\"",
+                  "options": [
+                    "did",
+                    "'s",
+                    "am",
+                    "'ve"
+                  ],
+                  "answer": 3,
+                  "explanation": "I → I've / I have visited."
+                },
+                {
+                  "prompt": "\"He ___ been to Australia.\" (negative)",
+                  "options": [
+                    "didn't",
+                    "doesn't",
+                    "haven't",
+                    "hasn't"
+                  ],
+                  "answer": 3,
+                  "explanation": "He → hasn't been."
+                },
+                {
+                  "prompt": "\"___ you ever listened to classical music?\"",
+                  "options": [
+                    "Did",
+                    "Are",
+                    "Has",
+                    "Have"
+                  ],
+                  "answer": 3,
+                  "explanation": "you → Have you ever…?"
+                },
+                {
+                  "prompt": "\"___ your parents ever been to a festival?\"",
+                  "options": [
+                    "Have",
+                    "Do",
+                    "Has",
+                    "Are"
+                  ],
+                  "answer": 0,
+                  "explanation": "your parents (they) → Have."
+                },
+                {
+                  "prompt": "\"___ he worked in London?\" — \"Yes, he ___.\"",
+                  "options": [
+                    "Has / has",
+                    "Did / has",
+                    "Has / did",
+                    "Have / have"
+                  ],
+                  "answer": 0,
+                  "explanation": "he → Has he worked…? Yes, he has."
+                },
+                {
+                  "prompt": "\"Have you stayed in this hotel?\" — \"No, I ___.\"",
+                  "options": [
+                    "haven't",
+                    "hasn't",
+                    "didn't",
+                    "don't"
+                  ],
+                  "answer": 0,
+                  "explanation": "Short answer: No, I haven't."
+                },
+                {
+                  "prompt": "Exercise 1: \"Lev ___ worked as a professional dancer.\"",
+                  "options": [
+                    "have",
+                    "did",
+                    "has",
+                    "is"
+                  ],
+                  "answer": 2,
+                  "explanation": "Lev (he) → has worked."
+                },
+                {
+                  "prompt": "Exercise 1: \"I've ___ been to an opera.\"",
+                  "options": [
+                    "ever",
+                    "never",
+                    "always not",
+                    "not never"
+                  ],
+                  "answer": 1,
+                  "explanation": "Negative statement → never."
+                },
+                {
+                  "prompt": "Exercise 1: \"I ___ acted in a few plays.\"",
+                  "options": [
+                    "have",
+                    "has",
+                    "am",
+                    "did"
+                  ],
+                  "answer": 0,
+                  "explanation": "I → have acted."
+                },
+                {
+                  "prompt": "Exercise 1: \"___ listened to jazz?\"",
+                  "options": [
+                    "Has you ever",
+                    "Have ever you",
+                    "Have you ever",
+                    "Do you ever"
+                  ],
+                  "answer": 2,
+                  "explanation": "Word order: Have + subject + ever + past participle."
+                },
+                {
+                  "prompt": "Exercise 1: \"Tom doesn't work here. He's ___ to a different company.\"",
+                  "options": [
+                    "stayed",
+                    "moved",
+                    "been",
+                    "acted"
+                  ],
+                  "answer": 1,
+                  "explanation": "He's moved to a different company."
+                },
+                {
+                  "prompt": "Exercise 1: \"We've ___ visited the museum in my town.\"",
+                  "options": [
+                    "no",
+                    "never",
+                    "didn't",
+                    "ever"
+                  ],
+                  "answer": 1,
+                  "explanation": "Statement → never (not ever)."
+                },
+                {
+                  "prompt": "Exercise 2: \"I've never ___ a foreign language.\" (study)",
+                  "options": [
+                    "studyed",
+                    "studied",
+                    "study",
+                    "studying"
+                  ],
+                  "answer": 1,
+                  "explanation": "study → studied (-y → -ied)."
+                },
+                {
+                  "prompt": "Exercise 2: \"I've ___ in a restaurant, but I've never ___ in a store.\" (work)",
+                  "options": [
+                    "working / worked",
+                    "work / worked",
+                    "worked / worked",
+                    "worked / work"
+                  ],
+                  "answer": 2,
+                  "explanation": "Look! Use past participle (-ed) in affirmative AND negative."
+                },
+                {
+                  "prompt": "Exercise 2: \"Have you ever ___ volleyball?\" (play)",
+                  "options": [
+                    "plaied",
+                    "played",
+                    "playing",
+                    "play"
+                  ],
+                  "answer": 1,
+                  "explanation": "Look! Use past participle (-ed) in questions too: played."
+                },
+                {
+                  "prompt": "Exercise 2: \"Has your mother-in-law ever ___ with you?\" (stay)",
+                  "options": [
+                    "staied",
+                    "staying",
+                    "stay",
+                    "stayed"
+                  ],
+                  "answer": 3,
+                  "explanation": "stay → stayed."
+                },
+                {
+                  "prompt": "Exercise 2: \"I've never ___ to a classical concert.\" (be)",
+                  "options": [
+                    "be",
+                    "been",
+                    "was",
+                    "being"
+                  ],
+                  "answer": 1,
+                  "explanation": "Past participle of \"be\" → been."
+                },
+                {
+                  "prompt": "Exercise 2: \"We've never ___ a famous person.\" (see)",
+                  "options": [
+                    "seen",
+                    "seeing",
+                    "see",
+                    "saw"
+                  ],
+                  "answer": 0,
+                  "explanation": "Past participle of \"see\" → seen."
+                },
+                {
+                  "prompt": "Exercise 2: \"We've never ___ together.\" (act)",
+                  "options": [
+                    "acting",
+                    "act",
+                    "acted",
+                    "acts"
+                  ],
+                  "answer": 2,
+                  "explanation": "act → acted."
+                },
+                {
+                  "prompt": "Exercise 2: \"My sisters haven't ___ me in New York.\" (visit)",
+                  "options": [
+                    "visit",
+                    "visited",
+                    "visiting",
+                    "visits"
+                  ],
+                  "answer": 1,
+                  "explanation": "haven't + past participle → visited."
+                },
+                {
+                  "prompt": "Exercise 2: \"I've ___ a lot of Indian food.\" (cook)",
+                  "options": [
+                    "cooked",
+                    "cooks",
+                    "cooking",
+                    "cook"
+                  ],
+                  "answer": 0,
+                  "explanation": "cook → cooked."
+                },
+                {
+                  "prompt": "Look! Unlike simple past, present perfect uses the -ed past participle in ___.",
+                  "options": [
+                    "questions only",
+                    "negative sentences only",
+                    "affirmative sentences only",
+                    "affirmative, negative and questions"
+                  ],
+                  "answer": 3,
+                  "explanation": "Present perfect ALWAYS uses the past participle (+, −, ?)."
+                }
+              ],
+              "auction": [
+                {
+                  "sentence": "I've visited China and a lot of castles.",
+                  "correct": true
+                },
+                {
+                  "sentence": "He hasn't been to Australia.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Have you ever listened to classical music?",
+                  "correct": true
+                },
+                {
+                  "sentence": "Have your parents ever been to a festival?",
+                  "correct": true
+                },
+                {
+                  "sentence": "I've never tried Russian food.",
+                  "correct": true
+                },
+                {
+                  "sentence": "He's never been to Scotland.",
+                  "correct": true
+                },
+                {
+                  "sentence": "They haven't studied Italian.",
+                  "correct": true
+                },
+                {
+                  "sentence": "She hasn't played badminton.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Has he worked in London? — Yes, he has.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Lev has worked as a professional dancer.",
+                  "correct": true
+                },
+                {
+                  "sentence": "We've never seen a famous person.",
+                  "correct": true
+                },
+                {
+                  "sentence": "Have ever you listened to jazz?",
+                  "correct": false,
+                  "fix": "Have you ever listened to jazz?",
+                  "explanation": "Word order: Have + subject + ever + past participle."
+                },
+                {
+                  "sentence": "I've ever been to an opera.",
+                  "correct": false,
+                  "fix": "I've never been to an opera.",
+                  "explanation": "Use \"never\" in statements, \"ever\" in questions."
+                },
+                {
+                  "sentence": "Lev have worked as a professional dancer.",
+                  "correct": false,
+                  "fix": "Lev has worked as a professional dancer.",
+                  "explanation": "he/she/it → has."
+                },
+                {
+                  "sentence": "I has acted in a few plays.",
+                  "correct": false,
+                  "fix": "I have acted in a few plays.",
+                  "explanation": "I → have."
+                },
+                {
+                  "sentence": "Have you ever play volleyball?",
+                  "correct": false,
+                  "fix": "Have you ever played volleyball?",
+                  "explanation": "Present perfect questions still use the past participle (-ed)."
+                },
+                {
+                  "sentence": "They haven't study Italian.",
+                  "correct": false,
+                  "fix": "They haven't studied Italian.",
+                  "explanation": "Present perfect negatives still use the past participle (-ed)."
+                },
+                {
+                  "sentence": "I've never was to a classical concert.",
+                  "correct": false,
+                  "fix": "I've never been to a classical concert.",
+                  "explanation": "Past participle of \"be\" is \"been\"."
+                },
+                {
+                  "sentence": "We've never saw a famous person.",
+                  "correct": false,
+                  "fix": "We've never seen a famous person.",
+                  "explanation": "Past participle of \"see\" is \"seen\"."
+                },
+                {
+                  "sentence": "I haven't never tried Russian food.",
+                  "correct": false,
+                  "fix": "I've never tried Russian food.",
+                  "explanation": "Don't use double negative (haven't + never)."
+                },
+                {
+                  "sentence": "Has your parents ever been to a festival?",
+                  "correct": false,
+                  "fix": "Have your parents ever been to a festival?",
+                  "explanation": "your parents (plural) → Have."
+                },
+                {
+                  "sentence": "Have you stayed in this hotel? — Yes, I did.",
+                  "correct": false,
+                  "fix": "Have you stayed in this hotel? — Yes, I have.",
+                  "explanation": "Short answer uses have / haven't."
+                }
+              ],
+              "pictures": [
+                {
+                  "word": "I've visited China.",
+                  "image": "/img/entertainment-12a/china.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary fits \"I've visited China.\"?",
+                      "options": [
+                        "have / 've",
+                        "has / 's",
+                        "haven't / hasn't",
+                        "Have … ever / Has … ever"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I've visited China.\" → have / 've."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"I've visited China.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative with never",
+                        "Negative with haven't / hasn't",
+                        "Question with ever (?)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I've visited China.\" → Affirmative (+)."
+                    }
+                  ]
+                },
+                {
+                  "word": "He hasn't been to Australia.",
+                  "image": "/img/entertainment-12a/australia.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary fits \"He hasn't been to Australia.\"?",
+                      "options": [
+                        "have / 've",
+                        "has / 's",
+                        "haven't / hasn't",
+                        "Have … ever / Has … ever"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"He hasn't been to Australia.\" → haven't / hasn't."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"He hasn't been to Australia.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative with never",
+                        "Negative with haven't / hasn't",
+                        "Question with ever (?)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"He hasn't been to Australia.\" → Negative with haven't / hasn't."
+                    }
+                  ]
+                },
+                {
+                  "word": "I've never tried Russian food.",
+                  "image": "/img/entertainment-12a/russian-food.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary fits \"I've never tried Russian food.\"?",
+                      "options": [
+                        "have / 've",
+                        "has / 's",
+                        "haven't / hasn't",
+                        "Have … ever / Has … ever"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I've never tried Russian food.\" → have / 've."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"I've never tried Russian food.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative with never",
+                        "Negative with haven't / hasn't",
+                        "Question with ever (?)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"I've never tried Russian food.\" → Negative with never."
+                    }
+                  ]
+                },
+                {
+                  "word": "Have you ever listened to classical music?",
+                  "image": "/img/entertainment-12a/classical-music.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary fits \"Have you ever listened to classical music?\"?",
+                      "options": [
+                        "have / 've",
+                        "has / 's",
+                        "haven't / hasn't",
+                        "Have … ever / Has … ever"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Have you ever listened to classical music?\" → Have … ever / Has … ever."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"Have you ever listened to classical music?\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative with never",
+                        "Negative with haven't / hasn't",
+                        "Question with ever (?)"
+                      ],
+                      "answer": 3,
+                      "explanation": "\"Have you ever listened to classical music?\" → Question with ever (?)."
+                    }
+                  ]
+                },
+                {
+                  "word": "I've visited a lot of castles.",
+                  "image": "/img/entertainment-12a/castles.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary fits \"I've visited a lot of castles.\"?",
+                      "options": [
+                        "have / 've",
+                        "has / 's",
+                        "haven't / hasn't",
+                        "Have … ever / Has … ever"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I've visited a lot of castles.\" → have / 've."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"I've visited a lot of castles.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative with never",
+                        "Negative with haven't / hasn't",
+                        "Question with ever (?)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I've visited a lot of castles.\" → Affirmative (+)."
+                    }
+                  ]
+                },
+                {
+                  "word": "She hasn't played badminton.",
+                  "image": "/img/entertainment-12a/badminton.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary fits \"She hasn't played badminton.\"?",
+                      "options": [
+                        "have / 've",
+                        "has / 's",
+                        "haven't / hasn't",
+                        "Have … ever / Has … ever"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"She hasn't played badminton.\" → haven't / hasn't."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"She hasn't played badminton.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative with never",
+                        "Negative with haven't / hasn't",
+                        "Question with ever (?)"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"She hasn't played badminton.\" → Negative with haven't / hasn't."
+                    }
+                  ]
+                },
+                {
+                  "word": "We've never seen a famous person.",
+                  "image": "/img/entertainment-12a/famous-person.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary fits \"We've never seen a famous person.\"?",
+                      "options": [
+                        "have / 've",
+                        "has / 's",
+                        "haven't / hasn't",
+                        "Have … ever / Has … ever"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"We've never seen a famous person.\" → have / 've."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"We've never seen a famous person.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative with never",
+                        "Negative with haven't / hasn't",
+                        "Question with ever (?)"
+                      ],
+                      "answer": 1,
+                      "explanation": "\"We've never seen a famous person.\" → Negative with never."
+                    }
+                  ]
+                },
+                {
+                  "word": "I've cooked a lot of Indian food.",
+                  "image": "/img/entertainment-12a/indian-food.svg",
+                  "sorts": [
+                    {
+                      "prompt": "Which auxiliary fits \"I've cooked a lot of Indian food.\"?",
+                      "options": [
+                        "have / 've",
+                        "has / 's",
+                        "haven't / hasn't",
+                        "Have … ever / Has … ever"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I've cooked a lot of Indian food.\" → have / 've."
+                    },
+                    {
+                      "prompt": "What kind of sentence is \"I've cooked a lot of Indian food.\"?",
+                      "options": [
+                        "Affirmative (+)",
+                        "Negative with never",
+                        "Negative with haven't / hasn't",
+                        "Question with ever (?)"
+                      ],
+                      "answer": 0,
+                      "explanation": "\"I've cooked a lot of Indian food.\" → Affirmative (+)."
+                    }
+                  ]
+                }
+              ],
+              "listening": [
+                {
+                  "text": "I’ve visited China, and I’ve seen a lot of castles.",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "He hasn’t been to Australia, and he’s never been to Scotland.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Have you ever listened to classical music or jazz?",
+                  "voice": "en-US",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "I’ve never tried Russian food, but I’ve cooked a lot of Indian food.",
+                  "voice": "en-GB",
+                  "kind": "dictation"
+                },
+                {
+                  "text": "Lev has worked as a professional dancer, and he has acted in a few plays too.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What has Lev done?",
+                  "options": [
+                    "Moved to Australia",
+                    "Worked as a dancer and acted in plays",
+                    "Played badminton in Vietnam",
+                    "Cooked Indian food"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "Tom doesn’t work here anymore. He’s moved to a different company in London.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Why isn’t Tom at this company?",
+                  "options": [
+                    "He is on vacation",
+                    "He moved to a different company",
+                    "He retired",
+                    "He is sick"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "I’ve worked in a restaurant, but I’ve never worked in a store.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Where has the speaker NEVER worked?",
+                  "options": [
+                    "In a hotel",
+                    "In a museum",
+                    "In a restaurant",
+                    "In a store"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "Have your parents ever been to a music festival? No, they haven’t, and they’ve never been to an opera either.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Have the parents been to a festival?",
+                  "options": [
+                    "No, they haven’t",
+                    "Last summer",
+                    "Only to an opera",
+                    "Yes, they have"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "text": "Has your mother-in-law ever stayed with you? Yes, she has—twice! And my sisters haven’t visited me in New York yet.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "Who hasn’t visited the speaker in New York?",
+                  "options": [
+                    "Their mother-in-law",
+                    "Their friends",
+                    "Their sisters",
+                    "Their parents"
+                  ],
+                  "answer": 2
+                },
+                {
+                  "text": "We’ve never seen a famous person, and we’ve never acted together in a play.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Have they ever seen a famous person?",
+                  "options": [
+                    "Yes, in New York",
+                    "No, never",
+                    "Yes, once",
+                    "Yes, at an opera"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "text": "She hasn’t played badminton, and they haven’t studied Italian, so both are completely new to them.",
+                  "voice": "en-US",
+                  "kind": "comprehension",
+                  "question": "What haven’t they studied?",
+                  "options": [
+                    "English",
+                    "Russian",
+                    "Japanese",
+                    "Italian"
+                  ],
+                  "answer": 3
+                },
+                {
+                  "text": "Have you ever played volleyball? Yes, I have! I played it on the beach last summer.",
+                  "voice": "en-GB",
+                  "kind": "comprehension",
+                  "question": "Has the speaker ever played volleyball?",
+                  "options": [
+                    "No, never",
+                    "No, they haven’t",
+                    "Yes, they have",
+                    "Only badminton"
+                  ],
+                  "answer": 2
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Have You Ever…?",
+                  "situation": "Ask your partner four \"Have you ever…?\" questions about travel, food and entertainment.",
+                  "mandatory": [
+                    "Have you ever",
+                    "Yes, I have",
+                    "No, I haven't"
+                  ],
+                  "taboo": [
+                    "did"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Bucket List",
+                  "situation": "Tell your partner three countries you’ve never been to and three foods you’ve never tried.",
+                  "mandatory": [
+                    "I've never been",
+                    "I've never tried",
+                    "want to"
+                  ],
+                  "taboo": [
+                    "yesterday"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Job Interview",
+                  "situation": "Talk about your work experience: where you’ve worked, what you’ve studied and what you haven’t done.",
+                  "mandatory": [
+                    "I've worked",
+                    "I've studied",
+                    "I've never"
+                  ],
+                  "taboo": [
+                    "last year"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Entertainment Check",
+                  "situation": "Ask your partner if they’ve ever been to an opera, a ballet, a jazz concert or an art exhibit.",
+                  "mandatory": [
+                    "ever been to",
+                    "opera",
+                    "concert"
+                  ],
+                  "taboo": [
+                    "went"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Two Truths, One Lie",
+                  "situation": "Say two true \"I’ve…\" experiences and one false one. Your partner guesses the lie.",
+                  "mandatory": [
+                    "I've visited",
+                    "I've seen",
+                    "I've never"
+                  ],
+                  "taboo": [
+                    "ago"
+                  ],
+                  "seconds": 60
+                },
+                {
+                  "title": "Family Experiences",
+                  "situation": "Talk about what your family members have and haven’t done in their lives.",
+                  "mandatory": [
+                    "has worked",
+                    "hasn't been",
+                    "never"
+                  ],
+                  "taboo": [
+                    "did"
+                  ],
+                  "seconds": 60
+                }
+              ]
             }
           ]
         }
